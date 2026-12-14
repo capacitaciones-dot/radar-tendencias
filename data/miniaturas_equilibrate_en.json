@@ -1,32 +1,44 @@
 {
  "perfil": "equilibrate_en",
- "n": 17,
+ "n": 26,
  "promedio": {
-  "brillo": 122,
-  "pct_oscuro": 22,
-  "pct_amarillo": 10,
-  "pct_piel": 23,
-  "pct_saturado": 31
+  "brillo": 108,
+  "pct_oscuro": 31,
+  "pct_amarillo": 7,
+  "pct_piel": 21,
+  "pct_saturado": 23
  },
  "promedio_top10": {
-  "brillo": 130,
-  "pct_oscuro": 18,
-  "pct_amarillo": 10,
-  "pct_piel": 23,
-  "pct_saturado": 34
+  "brillo": 125,
+  "pct_oscuro": 24,
+  "pct_amarillo": 8,
+  "pct_piel": 18,
+  "pct_saturado": 29
  },
  "lectura": {
-  "pct_miniaturas_oscuras": 18,
-  "pct_con_rostro_probable": 100,
-  "pct_con_amarillo": 88
+  "pct_miniaturas_oscuras": 42,
+  "pct_con_rostro_probable": 92,
+  "pct_con_amarillo": 73
  },
- "recomendacion": "Predomina fondo claro: la variante CLARA compite bien",
+ "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
  "ejemplos": [
+  {
+   "video_id": "Ydt0LcA9nk4",
+   "titulo": "Women Can't Resist Men Over 60 Who Do This - Most Men Are Wasting It Female Psychology Secrets",
+   "vistas": 438330,
+   "ratio": 123.5,
+   "miniatura": "https://i.ytimg.com/vi/Ydt0LcA9nk4/maxresdefault.jpg",
+   "brillo": 75,
+   "pct_oscuro": 61,
+   "pct_amarillo": 0,
+   "pct_piel": 6,
+   "pct_saturado": 7
+  },
   {
    "video_id": "yft-0FySqgQ",
    "titulo": "Every Zodiac Sign’s Only True Match Explained in 15 Minutes (Is It Your Person?)",
-   "vistas": 105535,
-   "ratio": 43.1,
+   "vistas": 105931,
+   "ratio": 43.2,
    "miniatura": "https://i.ytimg.com/vi/yft-0FySqgQ/maxresdefault.jpg",
    "brillo": 160,
    "pct_oscuro": 13,
@@ -59,16 +71,16 @@
    "pct_saturado": 63
   },
   {
-   "video_id": "KPJWr05Gjqk",
-   "titulo": "How to Forgive What You Can't Forget (What the Bible Says)",
-   "vistas": 63114,
-   "ratio": 5.2,
-   "miniatura": "https://i.ytimg.com/vi/KPJWr05Gjqk/maxresdefault.jpg",
-   "brillo": 95,
-   "pct_oscuro": 31,
-   "pct_amarillo": 4,
-   "pct_piel": 37,
-   "pct_saturado": 5
+   "video_id": "jZr8tWcBi3c",
+   "titulo": "Women Are Saying 'I Like You' Right Now And You Don't See It",
+   "vistas": 56038,
+   "ratio": 15.8,
+   "miniatura": "https://i.ytimg.com/vi/jZr8tWcBi3c/maxresdefault.jpg",
+   "brillo": 101,
+   "pct_oscuro": 39,
+   "pct_amarillo": 0,
+   "pct_piel": 8,
+   "pct_saturado": 1
   },
   {
    "video_id": "nJ1twttltms",
@@ -129,18 +141,6 @@
    "pct_amarillo": 20,
    "pct_piel": 24,
    "pct_saturado": 53
-  },
-  {
-   "video_id": "yGNo8-p5Op8",
-   "titulo": "7 Ways God Introduces You to Your Soulmate After 40, 50, 60 (It's Not Too Late) :bible study. ",
-   "vistas": 33340,
-   "ratio": 15.7,
-   "miniatura": "https://i.ytimg.com/vi/yGNo8-p5Op8/maxresdefault.jpg",
-   "brillo": 132,
-   "pct_oscuro": 11,
-   "pct_amarillo": 17,
-   "pct_piel": 23,
-   "pct_saturado": 50
   }
  ]
 }

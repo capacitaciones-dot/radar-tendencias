@@ -1,293 +1,302 @@
 {
  "perfil": "equilibrate_es",
  "canal": "Equilíbrate · Amor",
- "generado": "2026-12-03T10:20:25",
+ "generado": "2026-12-14T16:44:02",
  "videos_leidos": 35,
- "comentarios_leidos": 1095,
+ "comentarios_leidos": 620,
  "temas": [
   {
-   "tema": "Silencio y contacto cero tras una ruptura: ¿sirve o es abandono?",
-   "menciones": 20,
-   "cita": "Crei que nos dabamos un tiempo para pensar pero el ya esta con otra",
+   "tema": "Estar solo vs. sentirse solo: la paz de vivir sin pareja",
+   "menciones": 45,
+   "cita": "Estar solo no es sentirse solo",
    "origen": "viral",
-   "titulo": "¿Contacto cero o silencio que duele? La diferencia",
-   "gancho": "Tu silencio puede ser cierre o puede ser espera disfrazada. Tu taza lo sabe.",
-   "reto": "Escribe en tu cuaderno: ¿callo para sanar o para que me busquen? Responde con una frase.",
+   "titulo": "Estar solo no es lo mismo que sentirte solo",
+   "gancho": "Hay quien vive solo y en paz, y quien vive acompañado y vacío: la diferencia no es la compañía.",
+   "reto": "Escribe en tu cuaderno tres momentos de hoy en que estuviste solo y en paz.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Ser elegida sin miedo: no ser la única que siente y sostiene el vínculo",
+   "tema": "Descentralizar el amor: vivir más de lo que imaginas",
+   "menciones": 6,
+   "cita": "Ya paso más tiempo imaginando que viviendo.",
+   "origen": "viral",
+   "titulo": "¿Imaginas tu amor más de lo que vives tu vida?",
+   "gancho": "Si tu mejor escena romántica ocurre solo en tu cabeza, tu taza está esperando que vivas.",
+   "reto": "Haz hoy una cosa real que habías dejado «para cuando tenga pareja».",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Soltar a alguien que ya no suma (y cuando regresa con manipulación)",
+   "menciones": 14,
+   "cita": "Solté algo que yo solo sostenía.",
+   "origen": "viral",
+   "titulo": "Soltar lo que solo tú sostienes",
+   "gancho": "Si cargas solo una relación, no es amor compartido: es un peso con nombre bonito.",
+   "reto": "Anota qué estás sosteniendo solo y qué pasaría si lo dejaras sobre la mesa.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "¿Existe el alma gemela? Esperar a «la persona correcta»",
    "menciones": 12,
-   "cita": "Merezco a alguien que me elija sin miedo",
+   "cita": "Pensar que va a llegar mágicamente es autosabotearnos.",
    "origen": "viral",
-   "titulo": "Si solo tú sostienes el vínculo, no es un vínculo",
-   "gancho": "Cuando solo uno carga la taza, el café se enfría rápido.",
-   "reto": "Anota tres veces esta semana en que tú diste el primer paso. ¿Y la otra persona?",
-   "formato": "short",
+   "titulo": "¿Y si el alma gemela no es lo que esperas?",
+   "gancho": "Esperar a que llegue «la persona» es una forma elegante de no empezar contigo.",
+   "reto": "Escribe tres cualidades que quieres encontrar en alguien y marca cuáles ya practicas tú.",
+   "formato": "largo",
    "urgencia": "alta"
   },
   {
-   "tema": "Traición y abandono: sanar sin volver al mismo lugar",
+   "tema": "Tras varias relaciones fallidas: ¿rendirse o volver a creer?",
    "menciones": 8,
-   "cita": "Tras una traición decidí que no iba a volver allí",
+   "cita": "Ya conocí a 4 que pensé que eran mi alma gemela, ya no tengo esperanzas.",
    "origen": "viral",
-   "titulo": "Cómo soltar una traición sin volver a buscarla",
-   "gancho": "No es orgullo irte de donde te rompieron. Es no repetir el mismo trago amargo.",
-   "reto": "Escribe una carta que no vas a enviar. Tres líneas. Guárdala en el cuaderno.",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Soltar el apego: quiero soltar pero a la vez no quiero",
-   "menciones": 7,
-   "cita": "Quiero soltar y a la vez no quiero, pero ya me cansé de sufrir",
-   "origen": "viral",
-   "titulo": "Quieres soltar pero no quieres: esto te pasa",
-   "gancho": "Soltar no es un clic. Es bajar una escalera, un escalón por día.",
-   "reto": "Hoy no revises su perfil por 24 horas. Marca el día en tu cuaderno.",
+   "titulo": "¿Cuatro relaciones y ninguna? Mira esto antes de rendirte",
+   "gancho": "Quizá no te falta suerte en el amor: te falta mirar qué se repite en las cuatro.",
+   "reto": "Escribe una cosa que se repitió en tus últimas relaciones, sin culpar a nadie.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Amor propio y estar sola sin sentirte incompleta",
-   "menciones": 12,
-   "cita": "No necesitamos tener a alguien a nuestro lado para ser feliz",
-   "origen": "viral",
-   "titulo": "Estar sola no es estar incompleta",
-   "gancho": "Puedes disfrutar tu café sin que nadie te lo sirva. Y también puedes querer compañía.",
-   "reto": "Hoy sírvete tu café favorito como si fuera una cita contigo. Cinco minutos.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Dejar de agradar a los demás para sentirte bien",
+   "tema": "El dolor de perder a quien amabas (¿es mejor no haber amado?)",
    "menciones": 5,
-   "cita": "Vivía pensando en agradar a los demás para sentirme bien",
+   "cita": "¿Es mejor no haber sentido amor que sufrir por siempre?",
    "origen": "viral",
-   "titulo": "Dejé de agradar a todos y esto pasó",
-   "gancho": "Si tu paz depende del aplauso ajeno, tu taza siempre estará vacía.",
-   "reto": "Di un no pequeño hoy, sin explicación larga. Anota cómo te sentiste.",
+   "titulo": "¿Mejor no haber amado que sufrir así?",
+   "gancho": "Duele porque fue real, pero el dolor no es el final de tu historia: es un capítulo.",
+   "reto": "Escribe una cosa que aprendiste de esa persona y que hoy te pertenece a ti.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Insistir y presionar a quien no te quiere: falta de amor propio",
-   "menciones": 4,
-   "cita": "Si una persona no te ama debes dejarla en paz",
+   "tema": "Esperar pareja con paciencia y fe (confío en el tiempo de Dios)",
+   "menciones": 30,
+   "cita": "Confío en el tiempo de Dios.",
    "origen": "viral",
-   "titulo": "Insistir no es amar: es miedo a quedarte contigo",
-   "gancho": "Quien persigue una respuesta ya la tiene. Solo falta aceptarla.",
-   "reto": "Pregúntate: ¿qué es lo que realmente temo si me quedo en silencio? Una línea.",
+   "titulo": "Esperar no es quedarse quieto",
+   "gancho": "Confiar en el tiempo no significa sentarte a mirar la puerta: significa prepararte mientras llega.",
+   "reto": "Elige una cosa pequeña para prepararte hoy, sea una charla, un hábito o una herida por sanar.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Dolor de ver que la otra persona ya siguió con su vida",
-   "menciones": 4,
-   "cita": "Ya esta con otra, soy la unica pensando y sintiendo",
+   "tema": "Dejar de buscar pareja y enfocarse en uno o en la fe",
+   "menciones": 8,
+   "cita": "Lo mejor es dejar de buscar pareja y centrarse en las cosas de Dios.",
    "origen": "viral",
-   "titulo": "Él ya siguió adelante y tú sigues aquí: ¿qué haces?",
-   "gancho": "No compares tu duelo con su prisa. Cada quien sana en su propia taza.",
-   "reto": "Escribe tres cosas que haces tú hoy que él no puede quitarte. Léelas en voz alta.",
+   "titulo": "¿Dejar de buscar pareja o dejar de huir?",
+   "gancho": "Enfocarte en ti sirve. Esconderte detrás de eso para no sentir, no tanto.",
+   "reto": "Pregúntate hoy: ¿esto lo hago por paz o por miedo? Escríbelo.",
    "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Dormir separados en pareja: ¿señal de problema o de cuidado?",
+   "menciones": 40,
+   "cita": "Dormimos separados y en el día hacemos muchas actividades juntos.",
+   "origen": "viral",
+   "titulo": "Dormir separados no siempre es mala señal",
+   "gancho": "Hay parejas que se cuidan más cuando duermen mejor, y el amor no se mide en colchones.",
+   "reto": "Pregúntale a tu pareja qué necesita para descansar mejor, sin juzgar la respuesta.",
+   "formato": "largo",
    "urgencia": "alta"
   },
   {
-   "tema": "Mujer fuerte: cómo se construye después de tanto conflicto",
+   "tema": "Cansancio de ser quien sostiene todo (cena, hogar, familia)",
    "menciones": 10,
-   "cita": "Tuve muchos conflictos, fue mi evolución, vivo sola y soy feliz",
+   "cita": "Una criada me sentía. Nunca más, se acabó la fiesta.",
    "origen": "viral",
-   "titulo": "No naciste fuerte: te hiciste. Y está bien",
-   "gancho": "La fuerza no es no llorar. Es volver a servirte el café cada mañana.",
-   "reto": "Escribe una cosa que hoy haces mejor que hace un año. Solo una.",
+   "titulo": "Cuando eres quien sostiene todo y nadie lo ve",
+   "gancho": "Dar sin que nadie lo note no es generosidad: es una invitación que nadie aceptó.",
+   "reto": "Pide hoy una ayuda concreta y pequeña a alguien de tu casa, con una frase clara.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Fidelidad y desgaste en el matrimonio (por qué se rompe la atención)",
+   "menciones": 8,
+   "cita": "Es de dos, no de uno solo.",
+   "origen": "viral",
+   "titulo": "La atención en pareja es de dos, no de uno",
+   "gancho": "Cuando una pareja se enfría, rara vez es por una sola persona ni por un solo motivo.",
+   "reto": "Hoy dedica cinco minutos a mirar a tu pareja sin pantallas y pregunta cómo está de verdad.",
    "formato": "largo",
    "urgencia": "media"
   },
   {
-   "tema": "Familia elegida vs familia de sangre: dónde está el amor de verdad",
-   "menciones": 9,
-   "cita": "¿La familia de verdad es la de la sangre o la que uno se gana con cariño?",
-   "origen": "ambos",
-   "titulo": "¿Familia de sangre o la que eliges?",
-   "gancho": "La sangre te da apellido. El cariño te da hogar. ¿Cuál te sostuvo a ti?",
-   "reto": "Nombra a una persona que fue familia sin serlo. Escríbele un mensaje de dos líneas.",
+   "tema": "Salir de una relación larga o tóxica y reconstruirse",
+   "menciones": 10,
+   "cita": "Me cansé de resistir desprecios. Entré al gym y mejoré mi relación con mi familia.",
+   "origen": "viral",
+   "titulo": "Después de años de desprecio: cómo volver a ti",
+   "gancho": "Salir de ahí no fue el final: fue el primer paso para volver a ti.",
+   "reto": "Elige una acción pequeña que sea solo tuya hoy, sea caminar, llamar a alguien o descansar.",
    "formato": "short",
    "urgencia": "alta"
-  },
-  {
-   "tema": "Límites con los hijos: no dar todo, conservar tu espacio y tu independencia",
-   "menciones": 18,
-   "cita": "Debemos pensar en nosotros mismos y conservar nuestro espacio",
-   "origen": "viral",
-   "titulo": "Amar a tus hijos sin entregarte entera",
-   "gancho": "Poner un límite no es egoísmo. Es no vaciar tu taza para llenar la de otros.",
-   "reto": "Hoy dedica 10 minutos solo a ti, sin que nadie te los pida. Anótalo.",
-   "formato": "largo",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Cuando te sientes usada o sirvienta por la propia familia",
-   "menciones": 4,
-   "cita": "Muchos hijos utilizan a sus padres como sirvientes",
-   "origen": "viral",
-   "titulo": "Cuando en casa solo te buscan para servir",
-   "gancho": "Dar sin que te vean también cansa. Y está bien decir que ya cansa.",
-   "reto": "Pide hoy una ayuda concreta en casa con una sola frase clara.",
-   "formato": "short",
-   "urgencia": "baja"
   }
  ],
  "objeciones_a_la_oferta": [
-  "Quiero soltar pero una parte de mí no quiere",
-  "Si dejo de escribirle, ya no me va a buscar nunca",
-  "El duelo es muy largo y no siento que avance",
-  "Si pongo límites van a pensar que soy egoísta o mala",
-  "Ya es muy tarde para cambiar, apenas escucho este mensaje",
-  "Me da miedo quedarme sola si dejo de agradar a todos"
+  "Ya no tengo esperanzas: conocí a varias personas y ninguna era la correcta.",
+  "Estoy mejor solo y en paz: no quiero volver a depender de nadie.",
+  "Duele soltar a alguien después de tantos años, y me da miedo extrañarla.",
+  "Si espero a que Dios me la presente, no sé cuánto tiempo más tendré que esperar.",
+  "Mi pareja y yo ya no somos los mismos: temo que dormir separados sea el principio del fin.",
+  "Doy todo en casa y nadie lo agradece, así que prefiero dejar de intentarlo.",
+  "No sé si lo que siento es amor o es esperanza de que cambie."
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Quiero soltar pero no quiero / ya me cansé de sufrir",
-   "respuesta": "Querer y no querer a la vez es humano. No sueltes todo hoy: suelta un gesto, como no mirar su perfil. Un escalón. Mañana otro."
+   "a": "Vivo solo y soy muy feliz, no necesito a nadie.",
+   "respuesta": "Qué bueno que estés en paz. Estar bien contigo es la base. Solo cuida que esa paz sea elección y no armadura. La taza se disfruta igual solo o acompañado."
   },
   {
-   "a": "Él ya está con otra y yo sigo pensando y sintiendo",
-   "respuesta": "Duele comparar tiempos. Tu duelo no tiene fecha ni competencia. Hoy cuídate a ti: agua, cuaderno, un café sin prisa. Tú sigues aquí contigo."
+   "a": "Confío en el tiempo de Dios.",
+   "respuesta": "Confiar es hermoso, pero no es sentarse a esperar. Mientras llega, ve construyendo a la persona que quieres ser. Tu reto de hoy: una acción pequeña para ti."
   },
   {
-   "a": "Merezco a alguien que me elija sin miedo",
-   "respuesta": "Y empieza por elegirte tú sin miedo. Hoy anota una cosa que elegiste por ti. El amor empieza por no abandonarte."
+   "a": "Ya conocí a varias personas y ninguna era mi alma gemela.",
+   "respuesta": "Cuatro historias no son cuatro fracasos: son cuatro espejos. ¿Qué se repite en todas? Ahí está la pista. Escríbelo hoy en tu cuaderno y mira qué te cuenta."
   },
   {
-   "a": "Son 2 años o 6 años de silencio y todavía me duele recordar",
-   "respuesta": "Recordar no es recaer. Puede doler y estar en paz a la vez. Respira, agradece lo aprendido y vuelve a tu taza. Estás más lejos de lo que crees."
-  },
-  {
-   "a": "Soy esa mujer fuerte, la vida me hizo así",
-   "respuesta": "Qué bonito reconocerlo. Hoy regálate un momento de calma sin demostrar nada. La fuerza también descansa. ¿Qué te agradeces hoy?"
+   "a": "Dormimos separados y estamos bien, pero tengo dudas.",
+   "respuesta": "Dormir separado puede ser cuidado, no distancia. Lo importante es hablarlo entre los dos. Hoy pregúntale a tu pareja qué necesita para descansar mejor."
   }
  ],
  "fuentes": [
   {
    "origen": "viral",
-   "video_id": "JJ4VYVYzxHw",
-   "titulo": "SI AMBOS DEJAN DE CONTACTARSE, ESTO TERMINARÁ PASANDO | Gabriel Rolon",
-   "n": 95
-  },
-  {
-   "origen": "viral",
-   "video_id": "qFtokbT3G3E",
-   "titulo": "NO SUFRAS POR NADIE: Aprende a Soltar el Apego y Recupera Tu Paz | Estoicismo ",
-   "n": 14
-  },
-  {
-   "origen": "viral",
-   "video_id": "TqSawW52wuA",
-   "titulo": "EL DÍA QUE APRENDAS A VALORARTE, TODO COMENZARÁ A CAMBIAR | Yokoi Kenji",
-   "n": 23
-  },
-  {
-   "origen": "viral",
-   "video_id": "KP6bAN7Nio4",
-   "titulo": "7 cosas que nunca debes darles a tus hijos en vida — Schopenhauer (Lee Nikita)",
-   "n": 56
-  },
-  {
-   "origen": "viral",
-   "video_id": "4aKJoCq-w1M",
-   "titulo": "SOLO EL 1% DE LAS PERSONAS SIGUE ESTA REGLA MATUTINA | Yokoi Kenji",
-   "n": 16
-  },
-  {
-   "origen": "viral",
-   "video_id": "CFLbXmb-bOs",
-   "titulo": "Cómo Convertirte en una Mujer Poderosa | Domina Tu Mente y Conoce Tu Valor",
-   "n": 20
-  },
-  {
-   "origen": "viral",
-   "video_id": "2ans_R6FP3k",
-   "titulo": "ASÍ VIVE UNA MUJER FUERTE | 15 Reglas de Amor Propio, Respeto y Poder || SHI HANG YI",
-   "n": 80
-  },
-  {
-   "origen": "viral",
-   "video_id": "TXUsVf7FdVc",
-   "titulo": "Cómo la Fe en Dios Puede Hacerte Más Fuerte Mentalmente - Reflexión Cristiana",
+   "video_id": "SpBUPfgkmG0",
+   "titulo": "Por Qué Muchas Parejas Mayores Duermen Separadas (y No Es Falta de Amor)",
    "n": 76
   },
   {
    "origen": "viral",
-   "video_id": "GRZRy7wB0-U",
-   "titulo": "¡Nadie soportaba a los 3 hijos del CEO hasta que ella se volvió su madrastra!  | Completo en español",
-   "n": 96
-  },
-  {
-   "origen": "viral",
-   "video_id": "wha1gcd7lls",
-   "titulo": "\"No quiero morir sola... le dejo todo\", dijo la anciana a la joven madre que buscaba trabajo",
-   "n": 98
-  },
-  {
-   "origen": "viral",
-   "video_id": "qmGwq01XOVo",
-   "titulo": "No Pienses Tanto, Solo Confía en Dios - Reflexión Cristiana",
+   "video_id": "aO_2mPLVSM8",
+   "titulo": "LA PSICOLOGÍA DE LOS HOMBRES QUE VIVEN SOLOS SIN NOVIA NI ESPOSA",
    "n": 100
   },
   {
    "origen": "viral",
-   "video_id": "hacu0f2f0PA",
-   "titulo": "VÍCTOR KÜPPERS ❤️ | Amor Propio, Actitud Positiva y Motivación",
-   "n": 4
+   "video_id": "L-cjHNREqZk",
+   "titulo": "3 Formas en las que Dios Te Presenta a Tu Alma Gemela",
+   "n": 99
   },
   {
    "origen": "viral",
-   "video_id": "mIPo6s6hyuI",
-   "titulo": "NUNCA MÁS VUELVAS A QUEDARTE SIN DINERO APRENDE A HACER LO BÁSICO Y CAMBIA TU VIDA | Yokoi Kenji",
-   "n": 28
+   "video_id": "xk2Ij2woymw",
+   "titulo": "Por Qué Tantas Abuelas Dejan de Hacer la Cena de Navidad (y No Es Desamor)",
+   "n": 33
   },
   {
    "origen": "viral",
-   "video_id": "DZ-AjMnbIHQ",
-   "titulo": "7 COSAS QUE NUNCA DEBES DAR A TUS HIJOS MIENTRAS ESTÉS VIVO — OMAR KHAYYAM",
-   "n": 72
+   "video_id": "gHO0bJWIcIw",
+   "titulo": "LA PSICOLOGÍA DE LOS HOMBRES QUE DEJAN IR A UNA MUJER",
+   "n": 53
   },
   {
    "origen": "viral",
-   "video_id": "t0832pw9bfk",
-   "titulo": "¡Desperté 10 Años Después y Mi Rival de la Escuela Era Mi Esposo Mafioso! | Completo en español",
-   "n": 37
+   "video_id": "722U5YLKbhs",
+   "titulo": "Las razones ocultas por las que las mujeres casadas son infieles pero nunca lo admiten",
+   "n": 36
   },
   {
    "origen": "viral",
-   "video_id": "F54TF2JNMLg",
-   "titulo": "Cambié mi dirección antes de mudarme con mi hijo… y el banquero descubrió algo increíble",
-   "n": 98
+   "video_id": "QD21ys9G00E",
+   "titulo": "Ella nunca lo admitirá, pero esto es lo que te hace destacar frente a otros hombres | Estoicismo",
+   "n": 10
   },
   {
    "origen": "viral",
-   "video_id": "hLuMuCYGbGA",
-   "titulo": "Tu Corazón Cambia Cuando Aprendes a Agradecer a Dios Aun Cuando NADA Va Bien - Reflexión Cristiana",
-   "n": 71
+   "video_id": "S9nPJdibxsw",
+   "titulo": "20 debilidades femeninas que la mayoría de los hombres no saben reconocer | Psicología femenina",
+   "n": 8
   },
   {
    "origen": "viral",
-   "video_id": "M792ZNlLS2A",
-   "titulo": "Esa Persona Hará El Próximo Movimiento, No Quiere Dejarte Ir | Gabriel Rolón",
-   "n": 43
+   "video_id": "tmYprX-gXGs",
+   "titulo": "descentralizar el amor romántico de tu vida // EP3 D&A",
+   "n": 33
   },
   {
    "origen": "viral",
-   "video_id": "5aDQNvuI4GQ",
-   "titulo": "NO TE RINDAS, MANTÉN LA CONSTANCIA, CONCÉNTRATE Y RECONSTRÚYETE A TI MISMO | Yokoi Kenji",
+   "video_id": "PiaeA66rvao",
+   "titulo": "9 Hábitos de un Hombre Maduro para Mejorar sus Relaciones | Psicología",
    "n": 1
   },
   {
    "origen": "viral",
-   "video_id": "iPQcHXKjwws",
-   "titulo": "Solo iba a ser su esposa un mes, pero él llevaba diez años esperándome | Completo en español",
-   "n": 67
+   "video_id": "QPc13lHA1CM",
+   "titulo": "Cómo recuperar la conexión cuando ella se aleja: 5 claves psicológicas",
+   "n": 0
+  },
+  {
+   "origen": "viral",
+   "video_id": "PuajRrAz2wM",
+   "titulo": "4 señales secretas de que una mujer te ama de verdad pero nunca lo dice | Psicología femenina",
+   "n": 14
+  },
+  {
+   "origen": "viral",
+   "video_id": "OV-1kWpE84Y",
+   "titulo": "4 señales de que una mujer te ama de verdad (¡la n.º 3 rara vez se nota!) | Psicología femenina",
+   "n": 7
+  },
+  {
+   "origen": "viral",
+   "video_id": "qB7ivqteIfI",
+   "titulo": "Las mujeres anhelan en secreto esta sensación por parte de un hombre | Psicología femenina",
+   "n": 5
+  },
+  {
+   "origen": "viral",
+   "video_id": "RrO0Pzz3--Q",
+   "titulo": "El Libro de 1925 Que Fue PROHIBIDO por Provocar Milagros Espontáneos",
+   "n": 36
+  },
+  {
+   "origen": "viral",
+   "video_id": "SW2elYT--g4",
+   "titulo": "Lo que las mujeres mayores de 60 años desean en secreto de los hombres mayores de 60 | Psicología",
+   "n": 4
+  },
+  {
+   "origen": "viral",
+   "video_id": "HdYOEzgDdL0",
+   "titulo": "El tipo de hombre que muchas mujeres admiran en secreto | Psicología femenina",
+   "n": 0
+  },
+  {
+   "origen": "viral",
+   "video_id": "WnWhPazp6oo",
+   "titulo": "¡Penny NUNCA existió! La oscura teoría de The Big Bang Theory",
+   "n": 86
+  },
+  {
+   "origen": "viral",
+   "video_id": "kjkkbGAYnE0",
+   "titulo": "7 señales de que le interesas a través del lenguaje corporal|¡la número 5 suele pasar desapercibida!",
+   "n": 3
+  },
+  {
+   "origen": "viral",
+   "video_id": "clsrJfebTX4",
+   "titulo": "LA PSICOLOGÍA DE LOS HOMBRES QUE SE ENAMORARON DE UNA MUJER EQUIVOCADA",
+   "n": 16
+  },
+  {
+   "origen": "propio",
+   "video_id": "zrOzwD9R37E",
+   "titulo": "Tu bebé NO llora porque esté malcriado 👶❤️ #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "nVaOd9-Y0ZQ",
+   "titulo": "Tomarle la mano a tu pareja hace lo que ningún regalo caro 🤝 #shorts",
+   "n": 0
   },
   {
    "origen": "propio",
@@ -365,18 +374,6 @@
    "origen": "propio",
    "video_id": "CQDq0pmEWCk",
    "titulo": "Si te sabes la pelea de memoria, no es por eso #shorts",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "45QtUJ3sDPY",
-   "titulo": "Anota 3 cosas que se repiten en tus relaciones #shorts",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "VEL8VV-VuEA",
-   "titulo": "3 «normales» de tu infancia que marcan cómo amas hoy #shorts",
    "n": 0
   }
  ]

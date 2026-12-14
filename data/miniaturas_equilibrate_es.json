@@ -1,56 +1,32 @@
 {
  "perfil": "equilibrate_es",
- "n": 30,
+ "n": 25,
  "promedio": {
-  "brillo": 112,
-  "pct_oscuro": 39,
-  "pct_amarillo": 4,
-  "pct_piel": 18,
-  "pct_saturado": 11
+  "brillo": 88,
+  "pct_oscuro": 52,
+  "pct_amarillo": 2,
+  "pct_piel": 14,
+  "pct_saturado": 7
  },
  "promedio_top10": {
-  "brillo": 132,
-  "pct_oscuro": 29,
+  "brillo": 101,
+  "pct_oscuro": 42,
   "pct_amarillo": 2,
-  "pct_piel": 19,
-  "pct_saturado": 10
+  "pct_piel": 21,
+  "pct_saturado": 6
  },
  "lectura": {
-  "pct_miniaturas_oscuras": 47,
-  "pct_con_rostro_probable": 70,
-  "pct_con_amarillo": 43
+  "pct_miniaturas_oscuras": 64,
+  "pct_con_rostro_probable": 64,
+  "pct_con_amarillo": 44
  },
- "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
+ "recomendacion": "Predomina fondo oscuro + rostro: usar variante OSCURA con rostro grande",
  "ejemplos": [
-  {
-   "video_id": "H2TclpwP0vU",
-   "titulo": "El Último Momento De Paz Antes De Que Todo Cambiara",
-   "vistas": 6978208,
-   "ratio": 114.4,
-   "miniatura": "https://i.ytimg.com/vi/H2TclpwP0vU/maxresdefault.jpg",
-   "brillo": 162,
-   "pct_oscuro": 4,
-   "pct_amarillo": 0,
-   "pct_piel": 51,
-   "pct_saturado": 0
-  },
-  {
-   "video_id": "LGOkeqD3dJw",
-   "titulo": "Esta Familia De Íbices Ya No Tiene A Dónde Ir",
-   "vistas": 4493040,
-   "ratio": 73.7,
-   "miniatura": "https://i.ytimg.com/vi/LGOkeqD3dJw/maxresdefault.jpg",
-   "brillo": 179,
-   "pct_oscuro": 1,
-   "pct_amarillo": 0,
-   "pct_piel": 31,
-   "pct_saturado": 0
-  },
   {
    "video_id": "aO_2mPLVSM8",
    "titulo": "LA PSICOLOGÍA DE LOS HOMBRES QUE VIVEN SOLOS SIN NOVIA NI ESPOSA",
-   "vistas": 704560,
-   "ratio": 155.5,
+   "vistas": 717291,
+   "ratio": 158.3,
    "miniatura": "https://i.ytimg.com/vi/aO_2mPLVSM8/maxresdefault.jpg",
    "brillo": 158,
    "pct_oscuro": 25,
@@ -59,21 +35,9 @@
    "pct_saturado": 5
   },
   {
-   "video_id": "oP6oL-k5Wuc",
-   "titulo": "La tent4c!0n que terminó en una separación de familia 😳😈",
-   "vistas": 678897,
-   "ratio": 53.5,
-   "miniatura": "https://i.ytimg.com/vi/oP6oL-k5Wuc/maxresdefault.jpg",
-   "brillo": 99,
-   "pct_oscuro": 37,
-   "pct_amarillo": 0,
-   "pct_piel": 28,
-   "pct_saturado": 0
-  },
-  {
    "video_id": "L-cjHNREqZk",
    "titulo": "3 Formas en las que Dios Te Presenta a Tu Alma Gemela",
-   "vistas": 551721,
+   "vistas": 551831,
    "ratio": 59.9,
    "miniatura": "https://i.ytimg.com/vi/L-cjHNREqZk/maxresdefault.jpg",
    "brillo": 157,
@@ -81,6 +45,18 @@
    "pct_amarillo": 0,
    "pct_piel": 9,
    "pct_saturado": 12
+  },
+  {
+   "video_id": "SpBUPfgkmG0",
+   "titulo": "Por Qué Muchas Parejas Mayores Duermen Separadas (y No Es Falta de Amor)",
+   "vistas": 445263,
+   "ratio": 408.5,
+   "miniatura": "https://i.ytimg.com/vi/SpBUPfgkmG0/maxresdefault.jpg",
+   "brillo": 91,
+   "pct_oscuro": 25,
+   "pct_amarillo": 2,
+   "pct_piel": 45,
+   "pct_saturado": 2
   },
   {
    "video_id": "RrO0Pzz3--Q",
@@ -95,18 +71,6 @@
    "pct_saturado": 11
   },
   {
-   "video_id": "V7HSXtyPvxU",
-   "titulo": "Perdonar en Silencio y No Volver a Hablarles Nunca Es una Señal de... | Psicología",
-   "vistas": 321501,
-   "ratio": 162.4,
-   "miniatura": "https://i.ytimg.com/vi/V7HSXtyPvxU/maxresdefault.jpg",
-   "brillo": 120,
-   "pct_oscuro": 31,
-   "pct_amarillo": 12,
-   "pct_piel": 21,
-   "pct_saturado": 28
-  },
-  {
    "video_id": "gHO0bJWIcIw",
    "titulo": "LA PSICOLOGÍA DE LOS HOMBRES QUE DEJAN IR A UNA MUJER",
    "vistas": 187064,
@@ -119,18 +83,6 @@
    "pct_saturado": 5
   },
   {
-   "video_id": "mAvhrpO7SfE",
-   "titulo": "Si Te Lastima y Luego Actúa Como Si Nada Pasara, Recuerda Estas 5 Cosas 😶🧠 | Mente Clara",
-   "vistas": 130482,
-   "ratio": 65.9,
-   "miniatura": "https://i.ytimg.com/vi/mAvhrpO7SfE/maxresdefault.jpg",
-   "brillo": 145,
-   "pct_oscuro": 26,
-   "pct_amarillo": 0,
-   "pct_piel": 7,
-   "pct_saturado": 26
-  },
-  {
    "video_id": "WnWhPazp6oo",
    "titulo": "¡Penny NUNCA existió! La oscura teoría de The Big Bang Theory",
    "vistas": 92864,
@@ -141,6 +93,54 @@
    "pct_amarillo": 3,
    "pct_piel": 28,
    "pct_saturado": 8
+  },
+  {
+   "video_id": "xk2Ij2woymw",
+   "titulo": "Por Qué Tantas Abuelas Dejan de Hacer la Cena de Navidad (y No Es Desamor)",
+   "vistas": 55028,
+   "ratio": 50.5,
+   "miniatura": "https://i.ytimg.com/vi/xk2Ij2woymw/maxresdefault.jpg",
+   "brillo": 114,
+   "pct_oscuro": 13,
+   "pct_amarillo": 1,
+   "pct_piel": 67,
+   "pct_saturado": 8
+  },
+  {
+   "video_id": "QD21ys9G00E",
+   "titulo": "Ella nunca lo admitirá, pero esto es lo que te hace destacar frente a otros hombres | Estoicismo",
+   "vistas": 40006,
+   "ratio": 22.7,
+   "miniatura": "https://i.ytimg.com/vi/QD21ys9G00E/maxresdefault.jpg",
+   "brillo": 63,
+   "pct_oscuro": 73,
+   "pct_amarillo": 1,
+   "pct_piel": 17,
+   "pct_saturado": 4
+  },
+  {
+   "video_id": "722U5YLKbhs",
+   "titulo": "Las razones ocultas por las que las mujeres casadas son infieles pero nunca lo admiten",
+   "vistas": 38701,
+   "ratio": 22.0,
+   "miniatura": "https://i.ytimg.com/vi/722U5YLKbhs/maxresdefault.jpg",
+   "brillo": 52,
+   "pct_oscuro": 63,
+   "pct_amarillo": 0,
+   "pct_piel": 27,
+   "pct_saturado": 4
+  },
+  {
+   "video_id": "S9nPJdibxsw",
+   "titulo": "20 debilidades femeninas que la mayoría de los hombres no saben reconocer | Psicología femenina",
+   "vistas": 36077,
+   "ratio": 20.5,
+   "miniatura": "https://i.ytimg.com/vi/S9nPJdibxsw/maxresdefault.jpg",
+   "brillo": 67,
+   "pct_oscuro": 60,
+   "pct_amarillo": 0,
+   "pct_piel": 9,
+   "pct_saturado": 5
   }
  ]
 }

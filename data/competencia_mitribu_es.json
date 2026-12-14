@@ -1,209 +1,349 @@
 {
  "perfil": "mitribu_es",
  "canal": "Mi Tribu · Dinero",
- "generado": "2026-11-29T17:03:13",
+ "generado": "2026-12-14T16:45:51",
  "canales": [
   {
-   "canal_id": "UCXyix2vTiatRV8xx0-2IY1A",
-   "canal": "Invierte con Cabeza",
-   "url": "https://www.youtube.com/channel/UCXyix2vTiatRV8xx0-2IY1A",
+   "canal_id": "UCUjHnN75baaXjwU9eJ9L0BA",
+   "canal": "leo casas orlando",
+   "url": "https://www.youtube.com/channel/UCUjHnN75baaXjwU9eJ9L0BA",
    "suscriptores": 1000,
-   "pais": "",
-   "n_virales_radar": 4,
+   "pais": "US",
+   "n_virales_radar": 7,
    "videos_analizados": 30,
-   "videos_por_semana": 6.2,
-   "pct_shorts": 100,
-   "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 35,
-   "mediana_vistas": 1500.5,
-   "vistas_top": 62164,
-   "outlier_top": 41.4,
-   "engagement_medio": 0.0348,
+   "videos_por_semana": 3.8,
+   "pct_shorts": 70,
+   "duracion_media_largos_min": 12.1,
+   "duracion_media_shorts_s": 58,
+   "mediana_vistas": 3941.0,
+   "vistas_top": 157586,
+   "outlier_top": 40.0,
+   "engagement_medio": 0.022,
    "horas_publicacion": [
-    "13:00",
-    "08:00",
-    "12:00"
+    "12:00",
+    "16:00",
+    "15:00"
    ],
    "dias_publicacion": [
-    "dom",
     "sáb",
+    "mar",
+    "dom"
+   ],
+   "pct_titulos_con_numero": 33,
+   "pct_videos_con_oferta": 13,
+   "ofertas": [
+    "comunidad",
+    "curso"
+   ],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "🚨 ¿Por qué podrían SUBIR las CASAS en FLORIDA en 2027? ¡Pocos te lo explican!",
+     "vistas": 157586,
+     "duracion_s": 58,
+     "url": "https://www.youtube.com/watch?v=yryUtzuUW6M",
+     "miniatura": "https://i.ytimg.com/vi/yryUtzuUW6M/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Cómo pagar tu HIPOTECA antes de tiempo y ahorrar miles en intereses 🏠💰",
+     "vistas": 73347,
+     "duracion_s": 58,
+     "url": "https://www.youtube.com/watch?v=egL27cwHJAY",
+     "miniatura": "https://i.ytimg.com/vi/egL27cwHJAY/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¡FORECLOSURES en Florida 2027! ¿La gran oportunidad para comprar?",
+     "vistas": 59766,
+     "duracion_s": 58,
+     "url": "https://www.youtube.com/watch?v=1G2rPwXGEk4",
+     "miniatura": "https://i.ytimg.com/vi/1G2rPwXGEk4/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿Préstamo FHA o CONVENCIONAL? Descubre cuál te puede ahorrar miles de dólares 🏠💰",
+     "vistas": 40796,
+     "duracion_s": 58,
+     "url": "https://www.youtube.com/watch?v=YsUTFnSpwjU",
+     "miniatura": "https://i.ytimg.com/vi/YsUTFnSpwjU/maxresdefault.jpg"
+    },
+    {
+     "titulo": "El secreto para comprar tu primera casa en Florida en 2027.",
+     "vistas": 27221,
+     "duracion_s": 58,
+     "url": "https://www.youtube.com/watch?v=-6m2WLtHX9I",
+     "miniatura": "https://i.ytimg.com/vi/-6m2WLtHX9I/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCKKICeQaZ1EHjaTWVcU8Bmg",
+   "canal": "Nexestates",
+   "url": "https://www.youtube.com/channel/UCKKICeQaZ1EHjaTWVcU8Bmg",
+   "suscriptores": 3530,
+   "pais": "",
+   "n_virales_radar": 6,
+   "videos_analizados": 30,
+   "videos_por_semana": 3.0,
+   "pct_shorts": 100,
+   "duracion_media_largos_min": 0,
+   "duracion_media_shorts_s": 52,
+   "mediana_vistas": 3777.0,
+   "vistas_top": 527024,
+   "outlier_top": 139.5,
+   "engagement_medio": 0.0093,
+   "horas_publicacion": [
+    "14:00",
+    "13:00",
+    "15:00"
+   ],
+   "dias_publicacion": [
+    "mar",
+    "jue",
+    "dom"
+   ],
+   "pct_titulos_con_numero": 30,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "Ranking de las mejores ciudades para vivir en España 🇪🇸",
+     "vistas": 527024,
+     "duracion_s": 70,
+     "url": "https://www.youtube.com/watch?v=sXR9Gn35gdo",
+     "miniatura": "https://i.ytimg.com/vi/sXR9Gn35gdo/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿Cuál es el mejor banco para pedir una hipoteca en España? 🏡💰",
+     "vistas": 147415,
+     "duracion_s": 44,
+     "url": "https://www.youtube.com/watch?v=C0J8NOZtjgc",
+     "miniatura": "https://i.ytimg.com/vi/C0J8NOZtjgc/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿Cuánto dinero necesitas para vivir en España en 2026? 💸🏙️",
+     "vistas": 124947,
+     "duracion_s": 54,
+     "url": "https://www.youtube.com/watch?v=4XTbU3tam3M",
+     "miniatura": "https://i.ytimg.com/vi/4XTbU3tam3M/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿Qué pueblo de la Costa Brava recomendarías y cuál evitarías?",
+     "vistas": 101711,
+     "duracion_s": 51,
+     "url": "https://www.youtube.com/watch?v=a7Gz_Q9ZPrU",
+     "miniatura": "https://i.ytimg.com/vi/a7Gz_Q9ZPrU/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿Quién paga las reparaciones en un piso de alquiler? 💡🏡",
+     "vistas": 77672,
+     "duracion_s": 50,
+     "url": "https://www.youtube.com/watch?v=Qy_ohXP2bco",
+     "miniatura": "https://i.ytimg.com/vi/Qy_ohXP2bco/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCtDZMvpk2Ka5RewZM2EM8gg",
+   "canal": "República AFAP",
+   "url": "https://www.youtube.com/channel/UCtDZMvpk2Ka5RewZM2EM8gg",
+   "suscriptores": 1470,
+   "pais": "UY",
+   "n_virales_radar": 6,
+   "videos_analizados": 30,
+   "videos_por_semana": 3.2,
+   "pct_shorts": 100,
+   "duracion_media_largos_min": 0,
+   "duracion_media_shorts_s": 29,
+   "mediana_vistas": 644.5,
+   "vistas_top": 285854,
+   "outlier_top": 443.5,
+   "engagement_medio": 0.0015,
+   "horas_publicacion": [
+    "12:00",
+    "11:00",
+    "10:00"
+   ],
+   "dias_publicacion": [
+    "jue",
+    "lun",
     "mar"
    ],
-   "pct_titulos_con_numero": 23,
+   "pct_titulos_con_numero": 3,
    "pct_videos_con_oferta": 0,
    "ofertas": [],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "El Tolerante que Elige a su Público",
-     "vistas": 62164,
-     "duracion_s": 29,
-     "url": "https://www.youtube.com/watch?v=OELO7PJbE9g",
-     "miniatura": "https://i.ytimg.com/vi/OELO7PJbE9g/maxresdefault.jpg"
+     "titulo": "República AFAP presentó “2x3 Ahorro”, una gira nacional que combinó educación financiera con humor",
+     "vistas": 285854,
+     "duracion_s": 57,
+     "url": "https://www.youtube.com/watch?v=9G167vCR8zk",
+     "miniatura": "https://i.ytimg.com/vi/9G167vCR8zk/maxresdefault.jpg"
     },
     {
-     "titulo": "Cuando no Tienes Argumentos, Todo es un Bulo",
-     "vistas": 18398,
-     "duracion_s": 32,
-     "url": "https://www.youtube.com/watch?v=w4giv_KaDvM",
-     "miniatura": "https://i.ytimg.com/vi/w4giv_KaDvM/maxresdefault.jpg"
+     "titulo": "Desmitifiquemos que hablar de plata no es bueno y organicemos nuestras finanzas",
+     "vistas": 182007,
+     "duracion_s": 25,
+     "url": "https://www.youtube.com/watch?v=U7221AAu_G0",
+     "miniatura": "https://i.ytimg.com/vi/U7221AAu_G0/maxresdefault.jpg"
     },
     {
-     "titulo": "La Doble Vara de Medir de Pablo Iglesias",
-     "vistas": 17796,
-     "duracion_s": 19,
-     "url": "https://www.youtube.com/watch?v=jNsGW_CB7yU",
-     "miniatura": "https://i.ytimg.com/vi/jNsGW_CB7yU/maxresdefault.jpg"
+     "titulo": "A veces no gastamos por necesidad, sino por lo que sentimos en ese momento",
+     "vistas": 167611,
+     "duracion_s": 24,
+     "url": "https://www.youtube.com/watch?v=Tq1w4l_7yOA",
+     "miniatura": "https://i.ytimg.com/vi/Tq1w4l_7yOA/hqdefault.jpg"
     },
     {
-     "titulo": "Trabajar para Otros",
-     "vistas": 15792,
-     "duracion_s": 34,
-     "url": "https://www.youtube.com/watch?v=KwjZjIWT0_k",
-     "miniatura": "https://i.ytimg.com/vi/KwjZjIWT0_k/maxresdefault.jpg"
+     "titulo": "Organizar nuestras deudas puede ser el comienzo para recuperar el control de las finanzas",
+     "vistas": 79401,
+     "duracion_s": 28,
+     "url": "https://www.youtube.com/watch?v=ED3RtgLge0o",
+     "miniatura": "https://i.ytimg.com/vi/ED3RtgLge0o/maxresdefault.jpg"
     },
     {
-     "titulo": "Cuando el Cargo te Queda Grande",
-     "vistas": 11662,
-     "duracion_s": 53,
-     "url": "https://www.youtube.com/watch?v=wVIYTM9t0EU",
-     "miniatura": "https://i.ytimg.com/vi/wVIYTM9t0EU/maxresdefault.jpg"
+     "titulo": "Aprendimos a guardar, pero ¿aprendimos realmente a manejar nuestras finanzas?",
+     "vistas": 73552,
+     "duracion_s": 30,
+     "url": "https://www.youtube.com/watch?v=0ZyaspZrrug",
+     "miniatura": "https://i.ytimg.com/vi/0ZyaspZrrug/maxresdefault.jpg"
     }
    ]
   },
   {
-   "canal_id": "UC_EdUmpr28JX3xJTEXbuqPw",
-   "canal": "Mentalidad Millonaria - Isabel Jiménez",
-   "url": "https://www.youtube.com/channel/UC_EdUmpr28JX3xJTEXbuqPw",
-   "suscriptores": 6000,
-   "pais": "",
-   "n_virales_radar": 3,
+   "canal_id": "UC4LT5IP-BWKiDT_hj_cCtaQ",
+   "canal": "EconomiaGlobal",
+   "url": "https://www.youtube.com/channel/UC4LT5IP-BWKiDT_hj_cCtaQ",
+   "suscriptores": 1080,
+   "pais": "AR",
+   "n_virales_radar": 5,
    "videos_analizados": 30,
-   "videos_por_semana": 26.2,
+   "videos_por_semana": 16.2,
    "pct_shorts": 100,
    "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 22,
-   "mediana_vistas": 18242.5,
-   "vistas_top": 831015,
-   "outlier_top": 45.6,
-   "engagement_medio": 0.0474,
+   "duracion_media_shorts_s": 59,
+   "mediana_vistas": 9187.0,
+   "vistas_top": 261350,
+   "outlier_top": 28.4,
+   "engagement_medio": 0.0012,
    "horas_publicacion": [
+    "10:00",
     "15:00",
-    "12:00",
-    "16:00"
+    "14:00"
    ],
    "dias_publicacion": [
-    "sáb",
-    "dom",
-    "vie"
+    "lun",
+    "mar",
+    "mié"
    ],
-   "pct_titulos_con_numero": 0,
+   "pct_titulos_con_numero": 7,
    "pct_videos_con_oferta": 0,
    "ofertas": [],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "¡DIOS salvó al hombre a través del  perro 🐕#protection #espiritualidad #diosesbueno #dios #god",
-     "vistas": 831015,
-     "duracion_s": 13,
-     "url": "https://www.youtube.com/watch?v=pisR7cYZ99Q",
-     "miniatura": "https://i.ytimg.com/vi/pisR7cYZ99Q/maxresdefault.jpg"
+     "titulo": "Cómo calcular cuánto dinero necesitas para vivir de inversiones seguras sin ser millonario",
+     "vistas": 261350,
+     "duracion_s": 54,
+     "url": "https://www.youtube.com/watch?v=_oGslBl7RrI",
+     "miniatura": "https://i.ytimg.com/vi/_oGslBl7RrI/maxresdefault.jpg"
     },
     {
-     "titulo": "¡DIOS nos enseña a amar a través de un perro!🐕#espiritualidad #protection #god #dios #diosteama #fe",
-     "vistas": 180278,
-     "duracion_s": 19,
-     "url": "https://www.youtube.com/watch?v=NiR9Yzt74Ws",
-     "miniatura": "https://i.ytimg.com/vi/NiR9Yzt74Ws/maxresdefault.jpg"
+     "titulo": "Acciones o ETF durante 30 años",
+     "vistas": 78965,
+     "duracion_s": 74,
+     "url": "https://www.youtube.com/watch?v=jdsTQTuEIKs",
+     "miniatura": "https://i.ytimg.com/vi/jdsTQTuEIKs/maxresdefault.jpg"
     },
     {
-     "titulo": "¡DIOS nos enseña a amar a través del burro‼️ 🫏#espiritualidad #protection #dios #god #diosteama",
-     "vistas": 133622,
-     "duracion_s": 19,
-     "url": "https://www.youtube.com/watch?v=HgCEmd8IhaQ",
-     "miniatura": "https://i.ytimg.com/vi/HgCEmd8IhaQ/maxresdefault.jpg"
+     "titulo": "Qué pasa si un país simplemente compra todo afuera cuando imprime más dinero",
+     "vistas": 78170,
+     "duracion_s": 49,
+     "url": "https://www.youtube.com/watch?v=_6VrrIGXl1Q",
+     "miniatura": "https://i.ytimg.com/vi/_6VrrIGXl1Q/maxresdefault.jpg"
     },
     {
-     "titulo": "¡DIOS ayuda a mujer a través de un perro!🐕#espiritualidad #protection #diosesamor #dios #god  #fe",
-     "vistas": 120391,
-     "duracion_s": 17,
-     "url": "https://www.youtube.com/watch?v=O-pMEbytULA",
-     "miniatura": "https://i.ytimg.com/vi/O-pMEbytULA/maxresdefault.jpg"
+     "titulo": "Formas legales en las que los ricos evitan pagar impuestos altos",
+     "vistas": 67619,
+     "duracion_s": 63,
+     "url": "https://www.youtube.com/watch?v=lLB1UIuGRjE",
+     "miniatura": "https://i.ytimg.com/vi/lLB1UIuGRjE/maxresdefault.jpg"
     },
     {
-     "titulo": "¡DIOS ayuda al hombre a través de un perro‼️🐕#espiritualidad #protection #diosesbueno #dios #god #fe",
-     "vistas": 76325,
-     "duracion_s": 18,
-     "url": "https://www.youtube.com/watch?v=yqtt4L5NTRs",
-     "miniatura": "https://i.ytimg.com/vi/yqtt4L5NTRs/maxresdefault.jpg"
+     "titulo": "Los BANCOS te MULTAN ¿Por Pagar?",
+     "vistas": 64147,
+     "duracion_s": 59,
+     "url": "https://www.youtube.com/watch?v=34DaX1_dQVQ",
+     "miniatura": "https://i.ytimg.com/vi/34DaX1_dQVQ/maxresdefault.jpg"
     }
    ]
   },
   {
-   "canal_id": "UCedPzyZyXdAU2Nnu1ZJ-M5w",
-   "canal": "ESENCIA FIRME ",
-   "url": "https://www.youtube.com/channel/UCedPzyZyXdAU2Nnu1ZJ-M5w",
-   "suscriptores": 3090,
+   "canal_id": "UCQJQGYlUZgxVsbXUOeVunNw",
+   "canal": "Rutina Stick",
+   "url": "https://www.youtube.com/channel/UCQJQGYlUZgxVsbXUOeVunNw",
+   "suscriptores": 7350,
    "pais": "ES",
-   "n_virales_radar": 2,
+   "n_virales_radar": 4,
    "videos_analizados": 30,
-   "videos_por_semana": 8.8,
-   "pct_shorts": 73,
-   "duracion_media_largos_min": 5.1,
-   "duracion_media_shorts_s": 7,
-   "mediana_vistas": 3712.0,
-   "vistas_top": 103537,
-   "outlier_top": 27.9,
-   "engagement_medio": 0.0154,
+   "videos_por_semana": 8.4,
+   "pct_shorts": 90,
+   "duracion_media_largos_min": 10.5,
+   "duracion_media_shorts_s": 43,
+   "mediana_vistas": 18593.0,
+   "vistas_top": 554596,
+   "outlier_top": 29.8,
+   "engagement_medio": 0.0393,
    "horas_publicacion": [
-    "08:00",
-    "16:00",
-    "12:00"
+    "11:00",
+    "10:00"
    ],
    "dias_publicacion": [
+    "mar",
     "vie",
-    "dom",
-    "mié"
+    "dom"
    ],
-   "pct_titulos_con_numero": 40,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
+   "pct_titulos_con_numero": 23,
+   "pct_videos_con_oferta": 3,
+   "ofertas": [
+    "comunidad"
+   ],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "La familia cambia con los años",
-     "vistas": 103537,
-     "duracion_s": 7,
-     "url": "https://www.youtube.com/watch?v=YK5Y7vhwTm4",
-     "miniatura": "https://i.ytimg.com/vi/YK5Y7vhwTm4/maxresdefault.jpg"
+     "titulo": "Negocios Aburridos que Dejan Mucho dinero. #stickman #negocios #dibujo #animación #finanzas #rico",
+     "vistas": 554596,
+     "duracion_s": 50,
+     "url": "https://www.youtube.com/watch?v=70_HuFrWRHM",
+     "miniatura": "https://i.ytimg.com/vi/70_HuFrWRHM/maxresdefault.jpg"
     },
     {
-     "titulo": "Qué esperaba mamá",
-     "vistas": 46892,
-     "duracion_s": 7,
-     "url": "https://www.youtube.com/watch?v=3pM6wY4ODKo",
-     "miniatura": "https://i.ytimg.com/vi/3pM6wY4ODKo/maxresdefault.jpg"
+     "titulo": "Negocios Aburridos que Dejan Mucho dinero #stickman #negocios #dinero #animación #dibujo #finanzas",
+     "vistas": 351295,
+     "duracion_s": 54,
+     "url": "https://www.youtube.com/watch?v=FVpIjwJfHCU",
+     "miniatura": "https://i.ytimg.com/vi/FVpIjwJfHCU/maxresdefault.jpg"
     },
     {
-     "titulo": "7 cosas que te quitan tiempo cada día",
-     "vistas": 37198,
-     "duracion_s": 7,
-     "url": "https://www.youtube.com/watch?v=4PYwDimvU8M",
-     "miniatura": "https://i.ytimg.com/vi/4PYwDimvU8M/maxresdefault.jpg"
+     "titulo": "Negocios Aburridos que Dejan Mucho dinero #stickman #negocios #dibujo #animación #finanzas #dinero",
+     "vistas": 185525,
+     "duracion_s": 40,
+     "url": "https://www.youtube.com/watch?v=C7v2jqoSqPA",
+     "miniatura": "https://i.ytimg.com/vi/C7v2jqoSqPA/maxresdefault.jpg"
     },
     {
-     "titulo": "Pequeñas decepciones de la vida | Reflexiones",
-     "vistas": 13106,
-     "duracion_s": 7,
-     "url": "https://www.youtube.com/watch?v=X7x9l0ofqiI",
-     "miniatura": "https://i.ytimg.com/vi/X7x9l0ofqiI/maxresdefault.jpg"
+     "titulo": "Negocios Que Siempre Funcionarán. #stickman #negocios #dinero #finazas #dibujo #animación #rico",
+     "vistas": 103261,
+     "duracion_s": 34,
+     "url": "https://www.youtube.com/watch?v=FXB-u88Zn5M",
+     "miniatura": "https://i.ytimg.com/vi/FXB-u88Zn5M/maxresdefault.jpg"
     },
     {
-     "titulo": "7 cosas que pasan al conversar",
-     "vistas": 8726,
-     "duracion_s": 7,
-     "url": "https://www.youtube.com/watch?v=AixqyRcpMvc",
-     "miniatura": "https://i.ytimg.com/vi/AixqyRcpMvc/maxresdefault.jpg"
+     "titulo": "Negocios Aburridos que Dejan Mucho dinero. #stickman #negocios #dibujo #animación #dinero #finanzas",
+     "vistas": 67583,
+     "duracion_s": 45,
+     "url": "https://www.youtube.com/watch?v=9kT_9_5_sgw",
+     "miniatura": "https://i.ytimg.com/vi/9kT_9_5_sgw/maxresdefault.jpg"
     }
    ]
   }
@@ -211,79 +351,79 @@
  "analisis": {
   "formulas_titulo": [
    {
-    "plantilla": "Cuánto/Cómo evolucionan [monto] en [plazo] invirtiendo [hábito]",
+    "plantilla": "¿Cuánto [dinero/ingreso] necesitas para [meta concreta]?",
     "ejemplos": [
-     "Cuánto tendrías a los 67 invirtiendo 200€ al mes",
-     "Cómo evolucionan 10.000€ en 10 años",
-     "3 inversores, 10.000 $ y 26 años: ¿quién ganó?"
+     "cuanto necesitas ganar para comprar una casa en florida",
+     "¿Cuánto dinero necesitas para vivir en España en 2026? 💸🏙️",
+     "¿Puedes permitirte una casa de $350,000 en Florida?"
     ]
    },
    {
-    "plantilla": "Pregunta directa o definición exprés con promesa de rapidez",
+    "plantilla": "[A] vs [B]: ¿cuál te conviene?",
     "ejemplos": [
-     "Qué es un ETF? En 30 segundos",
-     "Cómo empezar a ahorrar e invertir desde 0",
-     "Formas sencillas de dejar de vivir al día"
+     "Hipoteca de 15 vs. 30 años: ¿Cuánto dinero puedes ahorrar?",
+     "AUTO NUEVO o AUTO USADO?",
+     "Acciones o ETF durante 30 años"
     ]
    },
    {
-    "plantilla": "Contraste simple entre dos opciones o emociones",
+    "plantilla": "Pregunta íntima y cotidiana sobre tu relación con el dinero",
     "ejemplos": [
-     "Ahorro vs Inversión",
-     "Cuando sube, todos quieren entrar. Cuando baja, nadie.",
-     "Salirse cuando cae la bolsa"
+     "¿Nos enseñaron a ahorrar?",
+     "¿Lo necesitás o lo querés?",
+     "¿Qué es la plata para vos?"
     ]
    },
    {
-    "plantilla": "Alerta emocional con mayúsculas, exclamación y hashtags de fe (Isabel Jiménez)",
+    "plantilla": "No hagas X sin saber esto (miedo a perder)",
     "ejemplos": [
-     "¡DIOS protegió a la mujer a través de un perro‼️",
-     "¡DIOS salvó a mujer de un robo‼️",
-     "¡DIOS envía a sus ángeles para protegerte‼️"
+     "¡NO compres CASA en ORLANDO sin saber esto! Podrías perder $20,000 😱",
+     "¡El ERROR de esperar a que bajen los intereses hipotecarios!",
+     "Tener DINERO no significa que puedas comprar una CASA."
     ]
    },
    {
-    "plantilla": "[Número] señales/patrones/trucos de [tema psicológico] (Esencia Firme)",
+    "plantilla": "Mismo punto de partida, distinto final (mini historia con dos personajes)",
     "ejemplos": [
-     "3 señales de una relación sana",
-     "6 trucos de psicología que te voy a demostrar ahora mismo",
-     "Manipulación narcisista: 5 patrones ocultos"
+     "Mismo sueldo, distinto final",
+     "José y Miguel: ¿quién gana?",
+     "La mesada que se volvió un millón"
     ]
    }
   ],
-  "formato_y_cadencia": "Todo es Short vertical (100% en dos canales, 73% en el tercero) y publican a diario o casi: 6 a 26 videos por semana. Las horas repetidas son mediodía y primera hora de la tarde (12:00 a 16:00), con fines de semana fuertes (sáb y dom) y algo de 08:00. Con cadencia alta y series repetitivas, la mediana de vistas es 1.500 en el canal de inversión, 3.700 en el de psicología y 18.200 en el de contenido espiritual; el hit más grande llega a 28 a 46 veces la mediana, así que un solo Short puede romper la curva. Solo Esencia Firme mezcla largos de unos 5 min. El canal de inversión engancha con números concretos (23% de títulos con cifra) y el espiritual con emoción y repetición de una misma fórmula.",
-  "como_venden": "Nadie vende nada: 0% de videos con oferta, sin enlaces, plataformas ni productos detectados. Todos hacen audiencia pura y cierran con el contenido, sin llamada a la acción comercial visible. Para nosotros eso significa que el terreno está libre para construir confianza primero y cerrar con una invitación suave (el libro «Café con Propósito») sin empujar.",
-  "hueco": "Nadie conecta el dinero con el hábito y la conversación personal. Invierte con Cabeza mezcla números con política partidista, y los otros dos hablan de fe y psicología sin tocar el bolsillo. Falta el dinero cotidiano contado con calidez, un reto concreto de menos de 5 minutos al final y la mirada de coach (tu relación con el dinero, no el truco). Tampoco hay series de largos cortos sobre hábitos financieros ni un cierre accionable que invite a comentar.",
+  "formato_y_cadencia": "Dominan los Shorts: cuatro de los cinco canales publican 70-100% Shorts, y los dos que más vistas mueven (EconomiaGlobal, mediana 9.187; Rutina Stick, 18.593) apuestan por la frecuencia (8-16 videos por semana). Nexestates y Leo Casas logran picos grandes con 3-4 videos por semana, así que la cadencia no es lo único que cuenta. Rutina Stick, el que mejor engancha (engagement 3,9%), usa animación stickman y repite un mismo formato como serie. Los títulos cortos en forma de pregunta funcionan mejor que los informativos. Horario: publican entre 10:00 y 16:00, sobre todo martes y fines de semana. Los videos largos (10-12 min) son pocos y complementan, no sostienen el canal.",
+  "como_venden": "Casi nadie vende de frente. Solo Leo Casas (13% de sus videos) y Rutina Stick (3%) mencionan oferta, y es comunidad o curso, siempre como invitación al final. Nexestates, República AFAP y EconomiaGlobal no tienen oferta visible: su meta es construir audiencia y confianza, o vender un servicio local (inmuebles, una AFAP). El cierre típico es una pregunta o un llamado a seguir el canal, no una venta dura. Para nosotros, la oferta natural es una invitación suave a la comunidad o al libro, sin empujar.",
+  "hueco": "Todos hablan de dinero como cálculo, inversión o negocio (casas, ETF, millonarios, negocios aburridos). Nadie lo trata como hábito y conversación emocional, con una acción diaria y pequeña. República AFAP se acerca con preguntas como «¿Hablamos de plata?», pero lo hace desde la marca institucional, sin método ni cierre de acción. Tampoco hay nadie que cierre cada video con un reto concreto de menos de 5 minutos, ni que use la metáfora del café o del cuaderno. Ese es el terreno de Germancho: dinero sin promesas de riqueza rápida, con una acción para hacer hoy.",
   "plan_replica": [
-   "Días 1 a 3: grabar 10 Shorts con la plantilla de monto + plazo + hábito (ejemplo: cuánto sumas guardando el valor de un café al día) y cerrar todos con un Reto de hoy de menos de 5 minutos.",
-   "Publicar a diario, 7 Shorts por semana, en 12:00 y 16:00, con refuerzo sábado y domingo, que es donde coinciden los tres competidores.",
-   "Días 4 a 7: lanzar la serie fija Dinero en una taza con formato repetible (contraste tipo Gastar vs Guardar, o definición en 30 segundos) para ganar reconocimiento y probar cuál plantilla despega.",
-   "Semana 2: subir 2 videos largos de 5 a 6 minutos sobre hábitos y conversaciones con el dinero, y usar 3 Shorts como avance de cada uno, algo que ningún competidor hace.",
-   "Cierre de semana 2: revisar qué Short duplicó la mediana, replicar su fórmula 3 veces y añadir una invitación suave a «Café con Propósito» en el comentario fijado, sin vender de frente."
+   "Días 1-3: graba 6 Shorts con la plantilla de pregunta íntima («¿Cuándo fue la última vez que miraste tu cuenta sin miedo?») y cierra cada uno con Reto de hoy. Prueba el mismo formato visual en todos.",
+   "Días 4-7: lanza una mini serie de 4 Shorts con la fórmula de dos personajes con mismo sueldo y distinto final, pero con hábitos cotidianos (el café diario, el cuaderno de gastos) en lugar de inversiones.",
+   "Semana 2: publica 2 Shorts de tipo A vs B sobre hábitos (anotar gastos vs fiarte de la memoria, ahorrar al inicio vs al final del mes) y en el comentario fijado pide que cuenten su elección.",
+   "Semana 2: sube 1 video largo de 8-10 minutos, «Tu conversación con el dinero», y córtalo en 3 Shorts para reutilizarlo.",
+   "Todo el período: publica al menos 5 videos por semana, entre 10:00 y 14:00 (martes, jueves y domingo), y revisa a los 14 días cuáles tuvieron más comentarios con el reto, para duplicar esa plantilla."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "Cuánto tendrías en 5 años guardando lo que cuesta un café al día",
+    "titulo": "¿Sabes cuánto gastaste en café esta semana? Anótalo hoy",
     "formato": "short"
    },
    {
-    "titulo": "Ahorrar vs gastar: lo que tu taza dice de tu relación con el dinero",
+    "titulo": "Mismo sueldo, distinto hábito: ¿quién llega mejor a fin de mes?",
     "formato": "short"
    },
    {
-    "titulo": "3 hábitos con el dinero que tu yo de dentro de 10 años te agradece",
+    "titulo": "Cuaderno o app: ¿qué te conviene para ordenar tu dinero?",
     "formato": "short"
    },
    {
-    "titulo": "Cómo hablar de dinero con tu pareja sin discutir (Reto de hoy)",
+    "titulo": "¿Qué es el dinero para ti? Tu respuesta lo cambia todo",
     "formato": "short"
    },
    {
-    "titulo": "Qué es un presupuesto? Explicado en 30 segundos con una taza de café",
+    "titulo": "No empieces a ahorrar sin hacer esto antes (toma 3 minutos)",
     "formato": "short"
    },
    {
-    "titulo": "Dejar de vivir al día: el cuaderno de 5 minutos que ordena tu dinero",
+    "titulo": "Tu conversación con el dinero: 5 preguntas para una taza de café",
     "formato": "largo"
    }
   ]

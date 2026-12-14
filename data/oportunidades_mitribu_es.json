@@ -1,156 +1,146 @@
 {
  "perfil": "mitribu_es",
  "canal": "Mi Tribu · Dinero",
- "generado": "2026-12-03T10:20:47",
- "videos_leidos": 8,
- "comentarios_leidos": 218,
+ "generado": "2026-12-14T16:44:25",
+ "videos_leidos": 21,
+ "comentarios_leidos": 713,
  "temas": [
   {
-   "tema": "¿Dónde lo compro y cuánto cuesta? (mini cajero alcancía)",
-   "menciones": 30,
-   "cita": "Dónde lo venden yo lo quiero",
+   "tema": "Desconfianza ante promesas de dinero fácil (libros para colorear, negocios aburridos)",
+   "menciones": 55,
+   "cita": "Estos videos solo es para generar views y nadamas",
    "origen": "viral",
-   "titulo": "No necesitas cajero: ahorra con 3 sobres y una taza",
-   "gancho": "Todos preguntan dónde comprar la alcancía; la mayoría de los ahorros no empieza con un aparato.",
-   "reto": "Toma una taza o un frasco que ya tengas, ponle tu nombre y mete hoy la primera moneda.",
+   "titulo": "Si te prometen dinero fácil, haz esta pregunta",
+   "gancho": "Cada «gana mucho» esconde un costo que no te muestran: tiempo, permisos o plata inicial. Hoy te enseño a verlo.",
+   "reto": "Elige una promesa de dinero que viste esta semana y escribe en tu cuaderno 3 costos que no mencionaron.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Miedo a perder la tarjeta o la contraseña del ahorro",
-   "menciones": 8,
-   "cita": "Qué pasa si se le pierde la tarjeta",
+   "tema": "Costos ocultos y permisos antes de emprender (furgoneta, agua, licencias, impuestos)",
+   "menciones": 32,
+   "cita": "De dónde saco la furgoneta, el almacén y los insumos",
    "origen": "viral",
-   "titulo": "Tu ahorro no debería depender de una contraseña",
-   "gancho": "Si el ahorro depende de una tarjeta que puedes perder, tu sistema tiene un hueco. Lo arreglamos en un minuto.",
-   "reto": "Anota en tu cuaderno dónde está tu ahorro y quién más sabe cómo llegar a él.",
+   "titulo": "Emprender sin plata: 3 costos que nadie cuenta",
+   "gancho": "Antes de soñar con tu negocio, haz la cuenta aburrida: lo que cuesta empezar y lo que se come tu ganancia.",
+   "reto": "En una hoja anota tu idea de negocio y 5 gastos reales que tendría el primer mes.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Cuánto dinero se necesita para vivir y por qué no alcanza el sueldo",
+   "menciones": 22,
+   "cita": "Los que nos levantamos a las 6h sobrevivimos solos",
+   "origen": "viral",
+   "titulo": "¿Cuánto necesitas de verdad para vivir tranquilo?",
+   "gancho": "No es el número de otro, es el tuyo. Un café y un cuaderno bastan para sacar tu cifra real.",
+   "reto": "Suma tus 10 gastos fijos del mes y escribe el total en una nota del celular.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Vivir ahorrando vs. vivir de verdad (la hipoteca, el sacrificio)",
+   "menciones": 9,
+   "cita": "Pero sin contar los 20 años viviendo miserablemente",
+   "origen": "viral",
+   "titulo": "Ahorrar sin vivir amargado: ¿se puede?",
+   "gancho": "Ahorrar no es castigarte. Es decidir con calma a qué le dices sí y a qué no.",
+   "reto": "Escribe una cosa que sí te da alegría y define cuánto le asignas al mes.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Ahorrar sin caer en la tentación de romper la alcancía",
-   "menciones": 6,
-   "cita": "Yo al día siguiente con un martillo porque se me olvidó la contraseña",
-   "origen": "viral",
-   "titulo": "¿Por qué rompes tu alcancía al día siguiente?",
-   "gancho": "No es falta de voluntad: es que tu ahorro no tiene un propósito escrito. Un barista te lo explica con una taza.",
-   "reto": "Escribe en un papel para qué es tu ahorro y pégalo donde lo veas.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Desconfianza ante ofertas: precios inflados y «descuentos» falsos",
-   "menciones": 12,
+   "tema": "Comprar con cabeza: precios inflados, ofertas y cupones",
+   "menciones": 16,
    "cita": "Inflan los precios y después te dicen que están en ofertas",
    "origen": "viral",
-   "titulo": "Antes de comprar en oferta, haz esta pregunta",
-   "gancho": "Si el descuento te emociona más que el producto, quizá estás comprando la emoción. Ojo con esa taza.",
-   "reto": "Hoy, antes de comprar algo en oferta, espera 10 minutos y pregúntate: ¿lo necesitaba ayer?",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Comprar menos como forma de ahorrar (no comprar lo que no necesitas)",
-   "menciones": 5,
-   "cita": "Si no compras lo que no necesitas ahorras más",
-   "origen": "viral",
-   "titulo": "Ahorrar no es buscar cupones: es comprar menos",
-   "gancho": "El mejor descuento es el que no necesitas usar. Hablemos de la lista que te salva el mes.",
-   "reto": "Haz una lista de 3 compras que pospondrás esta semana y anótalas en tu cuaderno.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "¿Cuánto dinero se necesita para vivir bien? (España y ciudades caras)",
-   "menciones": 25,
-   "cita": "Que es eso de vivir bien???? Con 1200€ ,por eso no vivimos",
-   "origen": "viral",
-   "titulo": "¿Cuánto necesitas para vivir tranquilo? Empieza aquí",
-   "gancho": "Nadie coincide en la cifra porque «vivir bien» no se mide igual para todos. Defínelo tú primero.",
-   "reto": "Escribe tus 5 gastos fijos y súmalos: ese es tu número base real.",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Alquiler que se come el sueldo y sueldos que no alcanzan",
-   "menciones": 10,
-   "cita": "Barcelona 1800€?? Será con piso pagado, porque si tienes que pagar alquiler",
-   "origen": "viral",
-   "titulo": "Si el alquiler se come tu sueldo, haz esto primero",
-   "gancho": "Antes de culparte, mira qué porcentaje de tu ingreso se va en vivienda. Ese número manda.",
-   "reto": "Calcula hoy qué porcentaje de tu ingreso va a vivienda y anótalo.",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Dudas prácticas: ¿esto funciona en mi país? ¿cuál es la app o el cupón?",
-   "menciones": 10,
-   "cita": "Gracias por la información pero cuál es la aplicación de cupones???",
-   "origen": "viral",
-   "titulo": "Antes de seguir un truco de ahorro, revisa esto 3 veces",
-   "gancho": "Muchos trucos funcionan en un país y en otro no. Tu mejor herramienta es una pregunta antes de actuar.",
-   "reto": "Antes de probar un truco que viste, verifica en una segunda fuente si aplica donde vives.",
+   "titulo": "Antes de comprar en oferta, haz esta pausa",
+   "gancho": "El descuento más grande es no comprar lo que no necesitabas. Una pausa de 24 horas lo cambia todo.",
+   "reto": "Deja en el carrito algo que quieres y espera 24 horas antes de decidir.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Seguridad al comprar por internet y calidad real del producto barato",
-   "menciones": 7,
-   "cita": "Comprar por internet no es seguro ni práctico",
+   "tema": "Ser fiel a ti mismo sin ignorar a los demás (responsabilidad y vivir en sociedad)",
+   "menciones": 18,
+   "cita": "Vivimos en sociedad, hay que asumir los resultados",
    "origen": "viral",
-   "titulo": "Lo barato que sale caro: 3 señales antes de pagar",
-   "gancho": "El precio bajo no es el único dato. Hay tres señales que miro antes de pagar cualquier cosa online.",
-   "reto": "En tu próxima compra online, revisa vendedor, reseñas y política de devolución antes de pagar.",
+   "titulo": "Vivir para ti sin dejar de cuidar a los tuyos",
+   "gancho": "Poner límites no es egoísmo. Es ordenar tu taza antes de servirle a otros.",
+   "reto": "Di hoy un no amable a algo que no quieres hacer y anota cómo te sentiste.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Mercado saturado y copiar lo que hacen todos",
+   "menciones": 10,
+   "cita": "El problema es que cuando hay muchos que hacen lo mismo es difícil",
+   "origen": "viral",
+   "titulo": "Si todos lo hacen, ¿todavía vale la pena?",
+   "gancho": "Lo que todos copian se vuelve ruido. Tu ventaja es lo que solo tú sabes contar.",
+   "reto": "Escribe 1 cosa que haces distinto a los demás y cómo podrías mostrarla.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Escepticismo: «publicidad encubierta» y trucos que parecen trampa",
+   "tema": "Pedir ayuda concreta: recetas, asesoría, dónde comprar, cuánto cuesta",
+   "menciones": 14,
+   "cita": "Das asesoría personalizada para saber qué negocio empezar?",
+   "origen": "viral",
+   "titulo": "¿No sabes por dónde empezar con tu dinero?",
+   "gancho": "Empieza por lo más pequeño: saber a dónde se va hoy tu plata.",
+   "reto": "Revisa tus últimos 5 gastos y marca cuáles repetirías.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Lo que hacen otros mientras tú dudas: trabajar con constancia en lo simple",
    "menciones": 8,
-   "cita": "Publicidad encubierta de Amazon para que compres en Amazon",
+   "cita": "Empecé lavando carros casa por casa",
    "origen": "viral",
-   "titulo": "Cómo saber si un consejo de dinero es publicidad",
-   "gancho": "Si alguien gana cuando tú compras, hazle una pregunta extra. Así se filtra el ruido.",
-   "reto": "Hoy, ante un consejo de dinero que veas, pregúntate: ¿quién gana si le hago caso?",
-   "formato": "short",
-   "urgencia": "media"
+   "titulo": "El negocio simple que sí empezó con poco",
+   "gancho": "Pocos empiezan lavando carros o vendiendo bolis, pero esos pocos ya empezaron.",
+   "reto": "Anota un servicio pequeño que podrías ofrecer esta semana y a quién.",
+   "formato": "largo",
+   "urgencia": "baja"
   },
   {
-   "tema": "Ahorro como rasgo de identidad: «ser esa persona»",
-   "menciones": 3,
-   "cita": "Etiquetar esa persona: ❌ Ser esa persona: ✅",
+   "tema": "Miedo a perder el ahorro o a no poder usarlo (alcancía, tarjeta perdida)",
+   "menciones": 6,
+   "cita": "Qué pasa si se le pierde la tarjeta",
    "origen": "viral",
-   "titulo": "No etiquetes al que ahorra: conviértete en él",
-   "gancho": "Ahorrar no es un talento, es un hábito que se practica en pequeño. Y empieza hoy.",
-   "reto": "Aparta hoy una cantidad pequeña, la que sea, y decide que eso es lo que hace alguien que ahorra.",
+   "titulo": "Dónde guardar tus ahorros para dormir tranquilo",
+   "gancho": "Ahorrar también es un hábito de confianza: saber dónde está tu plata y poder verla.",
+   "reto": "Decide un lugar fijo para tu ahorro y mueve hoy una cantidad pequeña.",
    "formato": "short",
    "urgencia": "baja"
   }
  ],
  "objeciones_a_la_oferta": [
-  "No me alcanza el sueldo ni para empezar a ahorrar",
-  "No confío en las ofertas ni en lo que venden por internet",
-  "Tengo miedo de perder el dinero o la tarjeta donde lo guardo",
-  "Si lo guardo, termino gastándolo o rompiendo la alcancía",
-  "Los trucos que veo no funcionan en mi país o no sé dónde conseguirlos",
-  "Todo parece publicidad disfrazada de consejo"
+  "Ya probé y no gané nada, todo es mentira",
+  "No tengo capital, ni furgoneta, ni local para empezar",
+  "Los permisos, impuestos y trámites me ahogan",
+  "El sueldo no alcanza ni para vivir, menos para ahorrar",
+  "Si todos lo hacen, el mercado ya está saturado",
+  "Cuando la limosna es grande hasta el santo desconfía",
+  "No puedo ser yo mismo porque tengo responsabilidades y familia"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "¿Dónde lo venden / cuánto cuesta?",
-   "respuesta": "Ese aparato es lo de menos. Hoy empieza con una taza que ya tengas en casa. El hábito vale más que el cajero. ☕"
+   "a": "Esto es puro cuento, a mí no me funcionó",
+   "respuesta": "Te creo. El dinero es un hábito, no una suerte. Empieza pequeño: anota hoy tus gastos de la semana. Sin promesas, solo claridad."
   },
   {
-   "a": "Los precios están inflados, las ofertas son mentira",
-   "respuesta": "A veces sí. Por eso tu mejor descuento es esperar 10 minutos y preguntarte si lo necesitabas ayer."
+   "a": "No tengo plata para empezar nada",
+   "respuesta": "Normal. Antes de emprender, mira tu taza: ¿cuánto entra y cuánto sale? Con esa cifra clara, el siguiente paso se vuelve posible."
   },
   {
-   "a": "Con mi sueldo no se puede ahorrar / vivir bien",
-   "respuesta": "Te leo. Empieza por ver cuánto se va en vivienda. No es culpa tuya: primero mira el número."
+   "a": "Con mi sueldo no alcanza ni para vivir",
+   "respuesta": "Lo entiendo. No te voy a vender magia. Prueba esto: anota 10 gastos fijos y ve cuál puedes ajustar. Poquito, pero tuyo."
   },
   {
-   "a": "¿Qué pasa si pierdo la tarjeta o la contraseña?",
-   "respuesta": "Buena pregunta. Un ahorro sano tiene respaldo: anota en tu cuaderno dónde está y quién más puede ayudarte."
+   "a": "Vivir para ti suena egoísta si tienes hijos o familia",
+   "respuesta": "No es egoísmo: es llenar tu taza para servir mejor. Hoy prueba un límite pequeño y amable. Mira cómo cambia el día."
   }
  ],
  "fuentes": [
@@ -158,13 +148,61 @@
    "origen": "viral",
    "video_id": "LZdStuNPJHY",
    "titulo": "Formas de ahorrar en Amazon #amazoncoupon",
-   "n": 99
+   "n": 98
+  },
+  {
+   "origen": "viral",
+   "video_id": "9G167vCR8zk",
+   "titulo": "República AFAP presentó “2x3 Ahorro”, una gira nacional que combinó educación financiera con humor",
+   "n": 0
+  },
+  {
+   "origen": "viral",
+   "video_id": "70_HuFrWRHM",
+   "titulo": "Negocios Aburridos que Dejan Mucho dinero. #stickman #negocios #dibujo #animación #finanzas #rico",
+   "n": 67
+  },
+  {
+   "origen": "viral",
+   "video_id": "egL27cwHJAY",
+   "titulo": "Cómo pagar tu HIPOTECA antes de tiempo y ahorrar miles en intereses 🏠💰",
+   "n": 5
   },
   {
    "origen": "viral",
    "video_id": "JeAWVUNQpaA",
    "titulo": "Este mini cajero alcancía te dará ganas de ahorrar #ahorrointeligente #ahorros",
-   "n": 82
+   "n": 83
+  },
+  {
+   "origen": "viral",
+   "video_id": "1G2rPwXGEk4",
+   "titulo": "¡FORECLOSURES en Florida 2027! ¿La gran oportunidad para comprar?",
+   "n": 4
+  },
+  {
+   "origen": "viral",
+   "video_id": "5NMCMYjXENg",
+   "titulo": "\"Dios, bendice las manos que me dan este dinero y las manos que lo reciben. Que se multiplique seten",
+   "n": 96
+  },
+  {
+   "origen": "viral",
+   "video_id": "AKYW9qjupEo",
+   "titulo": "No se equivocó el actor de Pablo Escobar cuando dijo #emprender #tipsparaemprender #negociocreativo",
+   "n": 78
+  },
+  {
+   "origen": "viral",
+   "video_id": "FVpIjwJfHCU",
+   "titulo": "Negocios Aburridos que Dejan Mucho dinero #stickman #negocios #dinero #animación #dibujo #finanzas",
+   "n": 53
+  },
+  {
+   "origen": "viral",
+   "video_id": "vKEegvSxDpQ",
+   "titulo": "¡Este Scooter de Madera Es Esencial en el Congo! 😱🛴",
+   "n": 15
   },
   {
    "origen": "viral",
@@ -180,9 +218,33 @@
   },
   {
    "origen": "viral",
+   "video_id": "YsUTFnSpwjU",
+   "titulo": "¿Préstamo FHA o CONVENCIONAL? Descubre cuál te puede ahorrar miles de dólares 🏠💰",
+   "n": 2
+  },
+  {
+   "origen": "viral",
+   "video_id": "mfsq8bN7DuU",
+   "titulo": "GANA MUCHO CON LIBROS INFANTILES PARA COLOREAR🤑🎨 #tecnologia #InteligenciaArtificial #AppsIA",
+   "n": 97
+  },
+  {
+   "origen": "viral",
+   "video_id": "iIX320gKUqs",
+   "titulo": "La realidad de vender bolis / marcianos #emprendimiento  #reposteria  #frozen  #postres  #mujeres",
+   "n": 66
+  },
+  {
+   "origen": "viral",
    "video_id": "4XTbU3tam3M",
    "titulo": "¿Cuánto dinero necesitas para vivir en España en 2026? 💸🏙️",
    "n": 29
+  },
+  {
+   "origen": "viral",
+   "video_id": "C7v2jqoSqPA",
+   "titulo": "Negocios Aburridos que Dejan Mucho dinero #stickman #negocios #dibujo #animación #finanzas #dinero",
+   "n": 14
   },
   {
    "origen": "viral",
@@ -192,9 +254,15 @@
   },
   {
    "origen": "viral",
-   "video_id": "MQP17FvMjZc",
-   "titulo": "Trucos del repartidor de Amazon para ahorrar #amazoncoupon",
-   "n": 8
+   "video_id": "-6m2WLtHX9I",
+   "titulo": "El secreto para comprar tu primera casa en Florida en 2027.",
+   "n": 5
+  },
+  {
+   "origen": "viral",
+   "video_id": "3ecZ-XXEHzw",
+   "titulo": "👉🏻 El respeto se gana así y lo vas a necesitar con los amigos y en el trabajo #crecimientopersonal",
+   "n": 1
   },
   {
    "origen": "propio",
