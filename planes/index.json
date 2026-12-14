@@ -1,0 +1,832 @@
+{
+ "planes": [
+  {
+   "perfil": "barista_es",
+   "canal": "El Barista del Ser · Historias",
+   "plan": {
+    "modo": "principal",
+    "objetivo": "Canal principal de crecimiento: 1 historia real diaria + 1 en vivo semanal «Café con historias». Meta 1.000 subs en marzo de 2027",
+    "desde": "2026-11-20",
+    "hasta": "2027-03-31",
+    "largos_semana": 0,
+    "shorts_semana": 7,
+    "vivos_semana": 1,
+    "comunidad_semana": 2,
+    "dias_largos": [],
+    "hora_largos": "18:00",
+    "dias_shorts": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "hora_shorts": "12:00",
+    "dias_vivos": [
+     4
+    ],
+    "hora_vivos": "19:00",
+    "duracion_vivo_min": 60,
+    "minutos_largo": 0,
+    "series_activas": 0,
+    "subs_actuales": 91,
+    "horas_actuales": 0,
+    "modo_largo": "broll",
+    "historias_semana": 7,
+    "rostro_semana": 1,
+    "solo_historias": true
+   },
+   "desde": "2026-11-20",
+   "hasta": "2027-03-31",
+   "generado": "2026-11-19T20:02:11",
+   "series": null,
+   "vivos": [
+    {
+     "titulo": "Café con historias: la conversación que sigues aplazando",
+     "pregunta_abierta": "¿Qué conversación llevas semanas ensayando en tu cabeza y todavía no has tenido?",
+     "reto_colectivo": "Durante el vivo, cada uno escribe en el chat la primera frase que diría y se compromete a decirla (o escribirla) en las próximas 24 horas. Mañana volvemos a contar cómo nos fue en los comentarios."
+    },
+    {
+     "titulo": "Café con historias: salud, dinero y amor, ¿cuál descuidas hoy?",
+     "pregunta_abierta": "Si tu vida fuera una taza con tres sorbos, ¿cuál de los tres está más vacío ahora mismo?",
+     "reto_colectivo": "Cada persona elige uno de los tres y escribe una acción de menos de 5 minutos para esta semana. El que quiera la comparte en el chat y entre todos votamos la más simple de cumplir."
+    }
+   ],
+   "comunidad": [
+    {
+     "tipo": "encuesta",
+     "texto": "Personaliza tu Germancho: ¿con qué taza lo quieres hoy? A) Espresso: directo y corto. B) Con leche: suave y cercano. C) Filtrado: lento y reflexivo. D) Frío: para días de mucho calor mental."
+    },
+    {
+     "tipo": "encuesta",
+     "texto": "Personaliza tu Germancho: ¿de qué tema quieres la historia de mañana? A) Salud. B) Dinero. C) Amor. D) Algo que me pasó a mí y te cuento en comentarios."
+    },
+    {
+     "tipo": "reto",
+     "texto": "Reto de la semana: cada noche, antes de dormir, escribe en tu cuaderno una sola línea con lo que sí hiciste hoy. Siete noches, siete líneas. El domingo cuéntanos cuál fue la que más te sorprendió."
+    },
+    {
+     "tipo": "reto",
+     "texto": "Reto de la semana: tómate un café sin pantallas, una sola vez, con calma. Al terminar, comenta en una palabra cómo te sentiste."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "Cuéntame en comentarios: ¿cuál fue el café más importante de tu vida y por qué? Leo todos y elijo uno para convertirlo en historia."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "Pregunta de la semana: ¿qué decisión pequeña cambió algo grande en tu salud, tu dinero o tu amor? Te leo en los comentarios."
+    }
+   ],
+   "conversion": [
+    {
+     "titulo": "Qué pasa en la clase gratuita en vivo (sin pitch)",
+     "gancho": "Cuando oyes clase gratuita, esperas que te vendan algo. Aquí te cuento qué pasa de verdad.",
+     "formato": "Qué pasa en la clase gratuita"
+    },
+    {
+     "titulo": "Entras a la clase gratuita y esto es lo primero que hacemos",
+     "gancho": "Lo primero que hago no es hablar yo. Es preguntarte algo que casi nadie se pregunta.",
+     "formato": "Qué pasa en la clase gratuita"
+    },
+    {
+     "titulo": "¿Necesitas cámara o experiencia para la clase gratuita?",
+     "gancho": "Tranquilo: no necesitas cámara, ni libreta perfecta, ni saber de coaching.",
+     "formato": "Qué pasa en la clase gratuita"
+    },
+    {
+     "titulo": "3 cosas que te llevas de la clase gratuita, aunque no hagas nada más",
+     "gancho": "Si solo vienes una hora, esto es lo que te queda en las manos.",
+     "formato": "Qué pasa en la clase gratuita"
+    },
+    {
+     "titulo": "La clase gratuita no es para todos, y está bien",
+     "gancho": "Te digo para quién sí es y para quién no. Con honestidad.",
+     "formato": "Qué pasa en la clase gratuita"
+    },
+    {
+     "titulo": "Hizo el reto 7 días y esto fue lo que cambió en su taza",
+     "gancho": "Ella dijo que no tenía tiempo. Hizo el reto de hoy durante siete días. Mira lo que pasó.",
+     "formato": "Historia de alguien que hizo el reto 7 días"
+    },
+    {
+     "titulo": "7 días, 5 minutos al día: la historia de Camilo",
+     "gancho": "Camilo llevaba años postergando una conversación. El reto de hoy le dio cinco minutos para empezar.",
+     "formato": "Historia de alguien que hizo el reto 7 días"
+    },
+    {
+     "titulo": "Pensó que el reto de 7 días era una tontería. Hasta el día 4",
+     "gancho": "Al principio se rió. El día 4 dejó de reírse y me escribió.",
+     "formato": "Historia de alguien que hizo el reto 7 días"
+    },
+    {
+     "titulo": "Lo que descubrió una mamá en 7 días de cuaderno y café",
+     "gancho": "No buscaba cambiar su vida. Solo quería un rato para ella. Y el cuaderno hizo el resto.",
+     "formato": "Historia de alguien que hizo el reto 7 días"
+    },
+    {
+     "titulo": "Hizo el reto, no cambió su vida, y aun así volvió",
+     "gancho": "El reto no lo arregló todo. Y eso es justo lo que lo hizo valioso.",
+     "formato": "Historia de alguien que hizo el reto 7 días"
+    },
+    {
+     "titulo": "Cómo trabajo con la gente: sin fórmulas, con preguntas",
+     "gancho": "No te voy a dar un manual. Te voy a hacer preguntas que ya sabes responder.",
+     "formato": "Cómo trabajo con la gente"
+    },
+    {
+     "titulo": "Mi primera sesión con alguien nuevo, paso a paso",
+     "gancho": "Así empieza una primera sesión conmigo. Spoiler: casi no hablo.",
+     "formato": "Cómo trabajo con la gente"
+    },
+    {
+     "titulo": "Por qué siempre empiezo con un café (y no con un plan)",
+     "gancho": "Antes de cualquier plan, hay una taza. Te explico por qué.",
+     "formato": "Cómo trabajo con la gente"
+    },
+    {
+     "titulo": "Lo que NO hago cuando acompaño a alguien",
+     "gancho": "No te digo qué hacer, no te juzgo y no prometo milagros. Esto sí hago.",
+     "formato": "Cómo trabajo con la gente"
+    },
+    {
+     "titulo": "3 preguntas que me hacen siempre antes de la clase gratuita",
+     "gancho": "Me llegan casi todos los días. Hoy te las respondo sin rodeos.",
+     "formato": "3 preguntas que me hacen siempre"
+    },
+    {
+     "titulo": "¿Cuánto cuesta? y otras 2 preguntas que me hacen siempre",
+     "gancho": "La primera pregunta siempre es el precio. Te la contesto de frente.",
+     "formato": "3 preguntas que me hacen siempre"
+    },
+    {
+     "titulo": "¿Y si no soy constante? La pregunta que más me escriben",
+     "gancho": "Nadie empieza constante. Te cuento qué hago yo con eso.",
+     "formato": "3 preguntas que me hacen siempre"
+    },
+    {
+     "titulo": "¿Esto sirve si ya probé de todo? 3 respuestas honestas",
+     "gancho": "Si ya probaste mil cosas, esta pregunta es para ti.",
+     "formato": "3 preguntas que me hacen siempre"
+    },
+    {
+     "titulo": "Tu próximo paso no es un curso, es una conversación",
+     "gancho": "Antes de gastar un peso, ven y conversemos una hora. Gratis y en vivo.",
+     "formato": "3 preguntas que me hacen siempre"
+    }
+   ],
+   "rostro": [
+    {
+     "titulo": "Por qué hago una clase gratuita y no un curso",
+     "gancho": "Podría venderte un curso mañana, pero prefiero que primero me conozcas.",
+     "ideas": [
+      "Antes de comprometerte con algo, mereces ver cómo trabajo.",
+      "La clase es una hora real, en vivo, con preguntas tuyas.",
+      "Si al final no es para ti, te vas con algo útil de todas formas."
+     ],
+     "cierre": "Si quieres vivirla, la clase gratuita en vivo es la puerta. El enlace está en la descripción."
+    },
+    {
+     "titulo": "La historia que me hizo dejar de vender y empezar a escuchar",
+     "gancho": "Hubo una conversación que me cambió la forma de acompañar a la gente.",
+     "ideas": [
+      "Cuento el momento en que entendí que escuchar pesa más que explicar.",
+      "Eso es lo que pasa en mis clases: más preguntas que respuestas.",
+      "No hay fórmula mágica, hay presencia y un paso pequeño."
+     ],
+     "cierre": "Si quieres sentir cómo es, ven a la clase gratuita en vivo. Te dejo el enlace abajo."
+    },
+    {
+     "titulo": "Qué es la mentoría ∀normal (y qué no es)",
+     "gancho": "Te explico en un minuto qué es la mentoría y qué no te voy a prometer.",
+     "ideas": [
+      "No es un curso grabado ni una receta de éxito.",
+      "Es acompañamiento real, con conversación y retos pequeños.",
+      "La clase gratuita es la puerta: ahí decides con calma."
+     ],
+     "cierre": "Si te da curiosidad, empieza por la clase gratuita en vivo. Enlace en la descripción."
+    },
+    {
+     "titulo": "El error que cometí en mis primeros años de coach",
+     "gancho": "Durante años creí que mi trabajo era dar respuestas. Estaba equivocado.",
+     "ideas": [
+      "Cuento el error con honestidad y sin adornos.",
+      "Lo que aprendí: acompañar es preguntar bien, no hablar bonito.",
+      "Por eso mis espacios son conversaciones, no conferencias."
+     ],
+     "cierre": "Si quieres ver cómo lo hago hoy, te espero en la clase gratuita en vivo. Enlace abajo."
+    },
+    {
+     "titulo": "3 señales de que necesitas una conversación, no otro video",
+     "gancho": "Si llevas meses viendo videos y nada cambia, mira estas tres señales.",
+     "ideas": [
+      "Sabes qué hacer, pero no lo haces.",
+      "Consumes mucho contenido y actúas poco.",
+      "Lo que te falta no es información, es acompañamiento."
+     ],
+     "cierre": "Si te viste en alguna, ven a la clase gratuita en vivo. Es una conversación, no otro video."
+    },
+    {
+     "titulo": "Lo que le pasó a Laura después de venir a la clase",
+     "gancho": "Laura llegó escéptica y con los brazos cruzados. Te cuento cómo salió.",
+     "ideas": [
+      "Venía cansada de promesas grandes y resultados pequeños.",
+      "En la clase se dio permiso de hacer solo una cosa pequeña.",
+      "Esa cosa pequeña fue el principio de algo más grande."
+     ],
+     "cierre": "Si quieres vivir tu propia primera hora, la clase gratuita en vivo te espera. Enlace en la descripción."
+    },
+    {
+     "titulo": "Cómo se ve un día de reto de hoy en mi vida real",
+     "gancho": "Yo también hago el reto. Te muestro cómo se ve un día normal.",
+     "ideas": [
+      "Mi reto de hoy suele ser pequeño y hasta aburrido.",
+      "No siempre me sale, y cuento qué hago cuando falla.",
+      "La constancia no es perfección, es volver a la taza."
+     ],
+     "cierre": "Si quieres hacer el reto acompañado, ven a la clase gratuita en vivo. Te dejo el enlace."
+    },
+    {
+     "titulo": "Por qué tu café de la mañana dice más de ti de lo que crees",
+     "gancho": "La manera en que tomas tu primer café dice cómo empiezas tu día.",
+     "ideas": [
+      "Observa si lo tomas con prisa, con pantalla o con presencia.",
+      "Ese minuto es un laboratorio gratis de tu relación contigo.",
+      "Cambiar un detalle pequeño cambia el tono del día entero."
+     ],
+     "cierre": "Si quieres explorar esto conmigo, la clase gratuita en vivo es el lugar. Enlace abajo."
+    },
+    {
+     "titulo": "Lo que NO te voy a prometer si trabajas conmigo",
+     "gancho": "Hoy te cuento lo que no te voy a prometer, porque eso también es honestidad.",
+     "ideas": [
+      "No prometo resultados garantizados ni cambios de la noche a la mañana.",
+      "No diagnostico ni digo quién eres: pregunto y acompaño.",
+      "Sí prometo presencia, claridad y pasos pequeños y posibles."
+     ],
+     "cierre": "Si esto te suena honesto, ven a la clase gratuita en vivo. Enlace en la descripción."
+    },
+    {
+     "titulo": "La pregunta que me hago cada mañana antes de grabar",
+     "gancho": "Antes de encender la cámara me hago una sola pregunta. Te la comparto.",
+     "ideas": [
+      "La pregunta es sencilla y cabe en una servilleta.",
+      "Me ayuda a hablar desde la presencia, no desde la prisa.",
+      "Tú puedes usarla antes de cualquier conversación importante."
+     ],
+     "cierre": "Si quieres más preguntas así, ven a la clase gratuita en vivo. El enlace está abajo."
+    },
+    {
+     "titulo": "Por qué los fines de semana son clave para salud, dinero y amor",
+     "gancho": "Tu fin de semana define más de lo que piensas en tu salud, tu dinero y tu amor.",
+     "ideas": [
+      "Salud: cómo descansas de verdad, no cuánto duermes.",
+      "Dinero: la conversación que evitas tener contigo.",
+      "Amor: el tiempo sin pantalla con quien importa."
+     ],
+     "cierre": "Si quieres revisar tus tres áreas conmigo, la clase gratuita en vivo te espera. Enlace abajo."
+    },
+    {
+     "titulo": "Mi historia con el café y por qué me llaman el Barista del Ser",
+     "gancho": "Me llaman el Barista del Ser y no es por casualidad. Te cuento el origen.",
+     "ideas": [
+      "El café fue mi primera escuela de presencia.",
+      "Servir una taza es una forma de escuchar.",
+      "De ahí nacieron mis libros y esta forma de acompañar."
+     ],
+     "cierre": "Si quieres sentarte a esa mesa conmigo, ven a la clase gratuita en vivo. Enlace en la descripción."
+    }
+   ],
+   "mezcla": {
+    "atraccion": 132,
+    "nutricion": 56,
+    "conversion": 12
+   },
+   "piezas": null,
+   "proyeccion": {
+    "semanas": 18.7,
+    "largos": 0,
+    "shorts": 132,
+    "vivos": 19,
+    "horas_estimadas": 1520,
+    "horas_de_largos": 0,
+    "horas_de_vivos": 1520,
+    "subs_estimados": 2863,
+    "supuestos": {
+     "vistas_largo_promedio": 700,
+     "retencion_largo": 0.35,
+     "minutos_largo": 0,
+     "espectadores_vivo_promedio": 35,
+     "minutos_vivo": 60,
+     "repeticion_vivo_vistas": 150,
+     "vistas_short_promedio": 3500,
+     "conversion_subs_short": 0.006,
+     "conversion_subs_largo": 0.03
+    },
+    "nota": "Estimación con supuestos conservadores; se recalibra cada semana con datos reales del tablero."
+   }
+  },
+  {
+   "perfil": "equilibrate_es",
+   "canal": "Equilíbrate · Amor",
+   "plan": {
+    "modo": "crecimiento",
+    "objetivo": "Shorts de amor + en vivos; largos IA en pausa hasta 1.000 subs (auditoría 2026-11-19)",
+    "desde": "2026-11-20",
+    "hasta": "2027-01-31",
+    "largos_semana": 0,
+    "shorts_semana": 7,
+    "vivos_semana": 3,
+    "comunidad_semana": 3,
+    "dias_largos": [],
+    "hora_largos": "18:00",
+    "dias_shorts": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "hora_shorts": "12:00",
+    "dias_vivos": [
+     1,
+     3,
+     6
+    ],
+    "hora_vivos": "19:00",
+    "duracion_vivo_min": 75,
+    "minutos_largo": 15,
+    "series_activas": 2,
+    "subs_actuales": 325,
+    "horas_actuales": 0,
+    "modo_largo": "completo",
+    "historias_semana": 2
+   },
+   "desde": "2026-11-20",
+   "hasta": "2027-01-31",
+   "generado": "2026-11-19T20:06:57",
+   "series": null,
+   "vivos": [
+    {
+     "titulo": "Café y charla: ¿cómo amas cuando nadie te ve?",
+     "pregunta_abierta": "¿Qué parte de ti dejas de mostrar cuando estás en pareja?",
+     "reto_colectivo": "Durante el vivo, cada uno escribe en su cuaderno una cosa que quiere volver a mostrar y la comparte en el chat."
+    },
+    {
+     "titulo": "Volver a ti después de una relación",
+     "pregunta_abierta": "¿Qué fue lo primero que te devolviste cuando terminó algo importante?",
+     "reto_colectivo": "Durante siete días, cada uno hace una cosa pequeña solo para sí y cuenta cómo le fue en la comunidad."
+    },
+    {
+     "titulo": "Mesa de familia: la frase que nos cuesta decir",
+     "pregunta_abierta": "¿Qué frase te gustaría escuchar en casa y qué frase quisieras dejar de decir?",
+     "reto_colectivo": "Esta semana cada persona dice en casa una frase buena que normalmente se guarda."
+    },
+    {
+     "titulo": "¿Paz o intensidad? Qué estás llamando amor",
+     "pregunta_abierta": "¿Tu relación actual te da calma, adrenalina o las dos? ¿Cuál prefieres?",
+     "reto_colectivo": "Cada quien se pone una nota del 1 al 10 en calma emocional y la comparte con el chat, sin dar nombres."
+    },
+    {
+     "titulo": "Límites sin culpa: ensayemos juntos",
+     "pregunta_abierta": "¿Qué límite te cuesta poner y con quién?",
+     "reto_colectivo": "Practicamos en voz alta una frase de límite y cada persona se compromete a usarla una vez esta semana."
+    },
+    {
+     "titulo": "Carta a la persona que fuiste en tu peor relación",
+     "pregunta_abierta": "¿Qué le dirías hoy a esa versión tuya que aguantó de más?",
+     "reto_colectivo": "Escribimos juntos una carta corta durante el vivo; quien quiera comparte una línea en el chat."
+    }
+   ],
+   "comunidad": [
+    {
+     "tipo": "encuesta",
+     "texto": "Personaliza tu Germancho: ¿sobre qué tema de amor quieres que hable en los próximos Shorts? A) Amor propio, B) Pareja, C) Familia, D) Cuando se termina algo."
+    },
+    {
+     "tipo": "reto",
+     "texto": "Reto de la semana: cada noche escribe una cosa que hiciste hoy para cuidarte. Una sola línea. El viernes la compartimos aquí."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "Si tu amor propio fuera una taza de café, ¿cómo la servirías hoy? Cuéntame en un comentario: amargo, con leche, frío o recién hecho."
+    },
+    {
+     "tipo": "encuesta",
+     "texto": "Personaliza tu Germancho: ¿prefieres que te ponga el Reto de hoy en la mañana o en la noche? A) Mañana, B) Noche, C) Me da igual mientras lo haga."
+    },
+    {
+     "tipo": "reto",
+     "texto": "Reto de la semana: dile a una persona de tu familia algo bonito que normalmente te guardas. Sin explicar, sin esperar respuesta. Cuéntame cómo se sintió."
+    }
+   ],
+   "conversion": [
+    {
+     "titulo": "Qué pasa en la clase gratuita en vivo (sin sorpresas)",
+     "gancho": "Si nunca has entrado a una clase mía, te cuento qué te espera antes de que decidas.",
+     "formato": "Short de Germancho 45 s: tres pasos de la clase (te sirvo un tema de amor, hacemos un ejercicio de 5 minutos, respondo preguntas en vivo). Cierre: Si te suena útil, el link a la clase gratuita está en el comentario fijado. Y si no, igual hoy haz tu Reto: escribe una cosa que necesitas de ti esta semana."
+    },
+    {
+     "titulo": "Hizo el reto 7 días y esto contó (historia real)",
+     "gancho": "Alguien me escribió al día 7 y no era para decirme que todo estaba resuelto.",
+     "formato": "Short narrado 50 s, historia resumida y anónima: reto diario de escribirse un mensaje de apoyo en el cuaderno; al día 7 notó que dejó de pedirle a su pareja lo que podía darse sola. Sin promesas de resultado. Cierre: Si quieres hacer el reto con compañía, en la clase gratuita lo arrancamos juntos. Link en el comentario."
+    },
+    {
+     "titulo": "Cómo trabajo con la gente: 3 pasos sin recetas",
+     "gancho": "Nadie sale de mi mesa con una receta para que el otro cambie. Te explico qué hacemos en cambio.",
+     "formato": "Short explicativo 55 s con metáfora de barista: primero miramos qué hay en la taza (qué sientes), luego qué la llenó (tus patrones), luego qué puedes servirte distinto. Cierre: Esa lógica la vivimos en la clase gratuita en vivo. Si quieres probarla, el link está abajo."
+    },
+    {
+     "titulo": "3 preguntas que me hacen siempre sobre el amor",
+     "gancho": "Tres preguntas llegan cada semana a mi bandeja. Hoy te respondo en un minuto.",
+     "formato": "Short 45 s: 1) ¿Cómo sé si me quiero? 2) ¿Y si me quedo sola? 3) ¿Por qué repito el mismo tipo de pareja? Respuestas breves, sin diagnóstico y con un ejercicio de cuaderno cada una. Cierre: Las otras las respondemos en la clase gratuita en vivo, trae la tuya."
+    },
+    {
+     "titulo": "¿Para quién es la clase gratuita? (y para quién no)",
+     "gancho": "Esta clase no es para todo el mundo, y mejor que lo sepas antes de entrar.",
+     "formato": "Short directo 40 s: sí es para quien quiere volver a sí mismo y está dispuesto a hacer un ejercicio pequeño; no es para quien busca un truco para que alguien vuelva o lo quiera. Cierre: Si eres de los primeros, bienvenido a la mesa; link en el comentario."
+    },
+    {
+     "titulo": "Lo que nadie te cuenta de pedir ayuda con el amor",
+     "gancho": "Pedir ayuda no es admitir que fallaste. Es pedir otra taza.",
+     "formato": "Short reflexivo 45 s: normaliza acompañarse en temas de vínculos, sin dramatizar. Un ejemplo cotidiano (la libreta que nunca abres sola). Cierre: Si quieres un primer paso sin compromiso, la clase gratuita en vivo es justo eso. Link abajo."
+    },
+    {
+     "titulo": "El ejercicio de 5 minutos que hacemos en vivo",
+     "gancho": "Te regalo el ejercicio con el que abro mis clases y puedes hacerlo ya.",
+     "formato": "Short práctico 50 s: el ejercicio de las tres frases en el cuaderno (esto siento, esto necesito, esto me doy). Lo haces mientras Germancho lo guía. Cierre: En la clase en vivo lo profundizamos y tú me cuentas cómo te fue. Link en el comentario."
+    },
+    {
+     "titulo": "Por qué la clase es en vivo y no grabada",
+     "gancho": "Podría grabarte un curso. Prefiero verte la cara.",
+     "formato": "Short 40 s: en vivo se responden dudas reales, se sienten las pausas, nadie está solo con su taza. Humor suave sobre los videos de 'mira el tuyo cuando quieras'. Cierre: La próxima clase gratuita es en vivo; reserva tu lugar con el link del comentario."
+    },
+    {
+     "titulo": "Reto 7 días: tú pones la taza, yo pongo el café",
+     "gancho": "Una semana, un gesto pequeño al día y una pareja que no necesita cambiar para que empieces.",
+     "formato": "Short 55 s presentando el reto de 7 días (día 1: nombra una emoción; día 2: di un no pequeño; día 3: pide lo que necesitas sin pelear...). Sin promesas. Cierre: Quien quiera hacerlo acompañado, lo arrancamos juntos en la clase gratuita. Link en el comentario fijado."
+    },
+    {
+     "titulo": "Mi regla: aquí no se promete nada, se practica",
+     "gancho": "Si alguien te promete que tu relación se arregla en 3 días, cambia de mesa.",
+     "formato": "Short de postura 45 s: Germancho explica su enfoque sin promesas milagrosas, con práctica, cuaderno y pequeños pasos. Cierre: Si ese enfoque te hace sentido, la clase gratuita en vivo es la mejor forma de comprobarlo. Link abajo."
+    }
+   ],
+   "rostro": [
+    {
+     "titulo": "Por qué hago estas clases gratuitas",
+     "gancho": "Te cuento por qué regalo una clase en vez de venderte algo desde el primer minuto.",
+     "ideas": [
+      "Durante 27 años acompañando personas vi que casi nadie sabe por dónde empezar con sus vínculos y su amor propio.",
+      "Una clase en vivo permite que pruebes el método antes de decidir nada, sin presión.",
+      "No te prometo resultados: te propongo un espacio, un ejercicio y preguntas honestas."
+     ],
+     "cierre": "Si quieres probar cómo trabajo, tienes la clase gratuita en vivo; el link está en el comentario fijado."
+    },
+    {
+     "titulo": "Lo que más veo en quienes llegan buscando pareja",
+     "gancho": "Casi todos llegan preguntando cómo conseguir amor. Casi todos necesitan otra pregunta primero.",
+     "ideas": [
+      "La pregunta que cambia el enfoque: ¿qué te ofreces tú antes de pedírselo al otro?",
+      "Pareja como espejo, no como solución: qué te muestra de ti lo que te duele en la relación.",
+      "Un gesto pequeño de hoy: escribir en el cuaderno una necesidad que sueles callar."
+     ],
+     "cierre": "En la clase gratuita en vivo lo trabajamos juntos; si te interesa, el link está abajo."
+    },
+    {
+     "titulo": "Qué hacemos en la clase en 60 segundos",
+     "gancho": "Una clase mía es más sencilla de lo que imaginas, y te la cuento sin adornos.",
+     "ideas": [
+      "Abrimos con una idea clave sobre amor propio o vínculos, en lenguaje cotidiano.",
+      "Hacemos un ejercicio corto en el que tú participas, sin exponerte si no quieres.",
+      "Respondo preguntas en vivo y cierro con un reto pequeño para tu semana."
+     ],
+     "cierre": "Si quieres vivirla, reserva tu lugar en la clase gratuita con el link del comentario."
+    },
+    {
+     "titulo": "El error de querer que el otro cambie primero",
+     "gancho": "Llevas meses esperando que cambie. ¿Y si el primer cambio es tuyo, pero no el que piensas?",
+     "ideas": [
+      "Esperar al otro suele ser una forma de aplazar mirarte a ti.",
+      "Cambiar no es aguantar más: es decidir qué sí y qué no ofreces en el vínculo.",
+      "Un ejercicio simple: escribe una frase que empiece con 'yo necesito' y otra con 'yo me comprometo'."
+     ],
+     "cierre": "Si quieres ir más profundo, en la clase gratuita en vivo lo hacemos con ejemplos reales. Link en el comentario."
+    },
+    {
+     "titulo": "Amor propio no es egoísmo (te lo explico con un café)",
+     "gancho": "Pensar en ti no te vuelve egoísta; te vuelve alguien que puede dar sin vaciarse.",
+     "ideas": [
+      "Metáfora de la taza: no puedes servir si la tuya está vacía.",
+      "Diferencia entre ponerte primero y ponerte por encima de los demás.",
+      "Mini reto: hoy di un no pequeño que has venido evitando."
+     ],
+     "cierre": "Si quieres practicarlo acompañado, te espero en la clase gratuita en vivo; el link está abajo."
+    },
+    {
+     "titulo": "3 señales de que estás dando más de lo que tienes",
+     "gancho": "Si te reconoces en una, esta clase corta es para ti.",
+     "ideas": [
+      "Señal 1: dices sí y sientes cansancio o enojo después.",
+      "Señal 2: tu agenda está llena de otros y tu cuaderno vacío de ti.",
+      "Señal 3: te cuesta pedir sin disculparte primero. Y qué hacer: parar, respirar, nombrar lo que necesitas."
+     ],
+     "cierre": "Si quieres trabajar esto con guía, la clase gratuita en vivo es un buen primer paso. Link en el comentario."
+    },
+    {
+     "titulo": "Cómo se vive una mentoría (sin humo)",
+     "gancho": "Te cuento qué es y qué no es acompañarte en un proceso de vínculos.",
+     "ideas": [
+      "Qué es: un espacio regular para mirar patrones, practicar y ajustar.",
+      "Qué no es: una promesa de que otra persona cambie o de que todo se arregle.",
+      "Cómo saber si es para ti: si estás dispuesto a hacer pequeñas tareas entre sesiones."
+     ],
+     "cierre": "La puerta de entrada es la clase gratuita en vivo; si te hace sentido, el link está en el comentario fijado."
+    },
+    {
+     "titulo": "La pregunta que me hacen cuando alguien termina una relación",
+     "gancho": "Después de una ruptura, casi todos preguntan lo mismo, y no es la que creerías.",
+     "ideas": [
+      "No es cuándo vuelve: es cómo vuelvo a mí.",
+      "El duelo necesita tiempo y gestos pequeños, no atajos.",
+      "Ejercicio de cuaderno: escribe tres cosas que dejaste de hacer por ti durante la relación y elige una para retomar."
+     ],
+     "cierre": "Si quieres hacerlo acompañado, en la clase gratuita en vivo lo trabajamos. Link abajo."
+    },
+    {
+     "titulo": "Familia y límites: lo que aprendí en 27 años",
+     "gancho": "Querer a tu familia y poner límites no es contradictorio, y llevo años viéndolo.",
+     "ideas": [
+      "Los límites no son castigos, son información clara sobre qué puedes sostener.",
+      "Culpa y amor suelen mezclarse; separar ambas ayuda a decidir con calma.",
+      "Un primer paso: elige una situación concreta y escribe qué sí y qué no puedes ofrecer ahí."
+     ],
+     "cierre": "En la clase gratuita en vivo hablamos de esto con ejemplos; el link está en el comentario."
+    }
+   ],
+   "mezcla": {
+    "atraccion": 57,
+    "nutricion": 62,
+    "conversion": 19
+   },
+   "piezas": null,
+   "proyeccion": {
+    "semanas": 10.3,
+    "largos": 0,
+    "shorts": 67,
+    "vivos": 31,
+    "horas_estimadas": 3100,
+    "horas_de_largos": 0,
+    "horas_de_vivos": 3100,
+    "subs_estimados": 1732,
+    "supuestos": {
+     "vistas_largo_promedio": 700,
+     "retencion_largo": 0.35,
+     "minutos_largo": 15,
+     "espectadores_vivo_promedio": 35,
+     "minutos_vivo": 75,
+     "repeticion_vivo_vistas": 150,
+     "vistas_short_promedio": 3500,
+     "conversion_subs_short": 0.006,
+     "conversion_subs_largo": 0.03
+    },
+    "nota": "Estimación con supuestos conservadores; se recalibra cada semana con datos reales del tablero."
+   }
+  },
+  {
+   "perfil": "soyintegral_es",
+   "canal": "Soy Integral · Salud",
+   "plan": {
+    "modo": "crecimiento",
+    "objetivo": "4 Shorts/semana (2 radar, 2 historias de salud); sin largos (auditoría 2026-11-19)",
+    "desde": "2026-11-20",
+    "hasta": "2027-01-31",
+    "largos_semana": 0,
+    "shorts_semana": 4,
+    "vivos_semana": 0,
+    "comunidad_semana": 1,
+    "dias_largos": [],
+    "hora_largos": "18:00",
+    "dias_shorts": [
+     0,
+     2,
+     4,
+     6
+    ],
+    "hora_shorts": "12:00",
+    "dias_vivos": [],
+    "hora_vivos": "19:00",
+    "duracion_vivo_min": 60,
+    "minutos_largo": 12,
+    "series_activas": 1,
+    "subs_actuales": 11,
+    "horas_actuales": 0,
+    "modo_largo": "economico",
+    "historias_semana": 2
+   },
+   "desde": "2026-11-20",
+   "hasta": "2027-01-31",
+   "generado": "2026-11-19T20:09:03",
+   "series": null,
+   "vivos": [
+    {
+     "titulo": "Café con tu Cuerpo: ¿qué le debes hoy a tu salud?",
+     "pregunta_abierta": "¿Qué es lo primero que tu cuerpo te pide hace semanas y has dejado para después?",
+     "reto_colectivo": "Durante el vivo, cada uno escribe en el chat una acción de salud de menos de 5 minutos y la hace en cámara o en casa. Al final, compartimos cuántos lo lograron."
+    },
+    {
+     "titulo": "La alacena que te cuida: armamos juntos tu lista de la semana",
+     "pregunta_abierta": "¿Qué alimento sano te cuesta más meter en tu rutina y por qué?",
+     "reto_colectivo": "Entre todos armamos una lista de 10 alimentos básicos y baratos. Cada persona se compromete a comprar o preparar uno esta semana y lo cuenta en comentarios."
+    }
+   ],
+   "comunidad": [
+    {
+     "tipo": "encuesta",
+     "texto": "Personaliza tu Germancho: ¿qué tema de salud quieres que aborde primero? A) Riñones e hígado B) Intestino y digestión C) Ansiedad y estrés D) Alacena y ahorro"
+    },
+    {
+     "tipo": "reto",
+     "texto": "Reto de la semana: durante 7 días, cambia una bebida azucarada por agua. Cuéntame en comentarios cómo va tu taza el día 3."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "Si tu cuerpo pudiera dejarte una nota en la nevera, ¿qué crees que diría hoy? Te leo en comentarios."
+    },
+    {
+     "tipo": "encuesta",
+     "texto": "Personaliza tu Germancho: ¿en qué formato prefieres mis Shorts? A) Con un solo consejo B) Con lista de 3 a 5 ítems C) Con una historia corta D) Con una pregunta que te haga pensar"
+    },
+    {
+     "tipo": "reto",
+     "texto": "Reto de la semana: hoy revisa tu alacena y deja a la vista un alimento sano. Mañana comenta cuál elegiste y si lo usaste."
+    },
+    {
+     "tipo": "pregunta",
+     "texto": "¿Cuál fue la última vez que le preguntaste a tu cuerpo cómo estaba, de verdad? Cuéntame sin juzgarte. Recuerda: esto no reemplaza a tu médico."
+    }
+   ],
+   "conversion": [
+    {
+     "titulo": "Qué pasa en la clase gratuita de Café con Propósito",
+     "gancho": "Cuando alguien me pregunta qué pasa en esa clase, lo primero que digo es: nadie sale con una receta, todos salen con una pregunta mejor.",
+     "formato": "Short de Germancho, 45 s: tres imágenes de la clase (cuaderno, taza, conversación en grupo) + invitación final: Si quieres ver cómo se siente, el enlace de la clase gratuita está abajo. Sin compromiso, solo curiosidad."
+    },
+    {
+     "titulo": "Una persona de tu equipo hizo el reto 7 días",
+     "gancho": "Una líder de un equipo me escribió: Germán, llevo una semana tomando mi café sin celular y mi reunión de lunes ya no me da miedo.",
+     "formato": "Short de historia, 50 s: narrado por Germancho, sin cifras ni promesas de resultado. Muestra el reto (5 minutos al día con el cuaderno) y lo que esa persona contó con sus palabras. Cierre: Si quieres que tu equipo pruebe algo así, escríbeme."
+    },
+    {
+     "titulo": "Así trabajo con los equipos, sin sermones",
+     "gancho": "No llego con diapositivas gigantes. Llego con una taza, un cuaderno y una pregunta que nadie en la sala se ha hecho todavía.",
+     "formato": "Short explicativo, 40 s: Germancho describe en tres pasos el programa (conversar, practicar un reto pequeño, volver a conversar). Cierre: Si lo quieres para tu empresa, la información está en el enlace. Tú decides."
+    },
+    {
+     "titulo": "3 preguntas que me hacen siempre sobre el programa",
+     "gancho": "Hay tres preguntas que me llegan cada semana. Te las respondo con cariño y sin vender nada.",
+     "formato": "Short de preguntas y respuestas, 55 s: Germancho responde ¿es para mi empresa?, ¿cuánto tiempo toma?, ¿y si mi equipo es escéptico?, con humor suave y sin prometer resultados. Cierre: Si te quedó otra duda, escríbela en comentarios o en el enlace."
+    },
+    {
+     "titulo": "El reto de 5 minutos que damos en el programa",
+     "gancho": "Te regalo el mismo reto con el que arrancamos en las empresas. Dura menos que tu café.",
+     "formato": "Short de reto, 40 s: Germancho muestra el ejercicio del cuaderno (escribir una cosa que sí controlas hoy) y lo conecta con el trabajo en equipo. Cierre: Si quieres este tipo de práctica para toda tu empresa, te dejo el enlace al programa."
+    }
+   ],
+   "rostro": [
+    {
+     "titulo": "Por qué tu equipo no necesita más motivación",
+     "gancho": "Tu equipo no está desmotivado. Está cansado de que le pidan ganas sin darle sentido.",
+     "ideas": [
+      "La motivación sube y baja; el propósito sostiene cuando el día se pone pesado.",
+      "Un equipo con propósito pregunta para qué, no solo cuánto, y eso cambia las conversaciones.",
+      "Un cuaderno y cinco minutos al día pueden abrir esa conversación sin gastar un presupuesto."
+     ],
+     "cierre": "Si quieres explorar esto con tu empresa, te dejo el enlace al Programa de Liderazgo Café con Propósito. Mira si resuena contigo."
+    },
+    {
+     "titulo": "Lo que aprendí en 27 años de coaching",
+     "gancho": "Después de 27 años acompañando personas, lo que más se repite no es la falta de talento, es la falta de pausa.",
+     "ideas": [
+      "Casi todos saben qué quieren cambiar, pocos se dan espacio para sentirlo.",
+      "El cambio real empieza por una pregunta honesta, no por un plan perfecto.",
+      "Un líder que se pregunta bien hace que su equipo también aprenda a hacerlo."
+     ],
+     "cierre": "Si tu empresa quiere abrir ese espacio, el programa está en el enlace. Sin presión, a tu ritmo."
+    },
+    {
+     "titulo": "El error más común de un líder bien intencionado",
+     "gancho": "El error de muchos líderes buenos es creer que escuchar es esperar su turno para hablar.",
+     "ideas": [
+      "Escuchar de verdad es hacer una pregunta más antes de dar la solución.",
+      "Tu equipo nota cuando lo escuchas para entender y cuando lo escuchas para responder.",
+      "Prueba hoy: en tu próxima reunión, haz una sola pregunta y cállate diez segundos."
+     ],
+     "cierre": "En el programa trabajamos esto con ejemplos reales. Si te interesa, el enlace está abajo."
+    },
+    {
+     "titulo": "Cómo es una sesión del programa por dentro",
+     "gancho": "Te cuento cómo arranca una sesión: sin presentaciones eternas y con un café en la mano.",
+     "ideas": [
+      "Primero una pregunta simple que baja las defensas de todos.",
+      "Después una conversación guiada en pequeños grupos, sin juicios.",
+      "Al final un reto pequeño para llevarse a la oficina, de menos de cinco minutos."
+     ],
+     "cierre": "Si quieres ver cómo sería en tu empresa, escríbeme o entra al enlace. Con gusto te cuento."
+    },
+    {
+     "titulo": "Liderar no es tener respuestas",
+     "gancho": "Dejé de creer que un líder tiene que saberlo todo el día que empecé a preguntar más.",
+     "ideas": [
+      "El que lidera con respuestas cansa; el que lidera con preguntas inspira.",
+      "Admitir que no sabes algo suele darle permiso al equipo de ser honesto.",
+      "Hoy anota una pregunta que nunca le has hecho a tu equipo y hazla esta semana."
+     ],
+     "cierre": "En el Programa de Liderazgo Café con Propósito practicamos justo esto. Te dejo el enlace por si quieres conocerlo."
+    },
+    {
+     "titulo": "Lo que pasa cuando un equipo se escucha",
+     "gancho": "Hay reuniones que duran una hora y no dicen nada, y otras de veinte minutos que cambian el rumbo. La diferencia es la escucha.",
+     "ideas": [
+      "Un equipo que se escucha pierde menos tiempo en malentendidos.",
+      "La escucha se entrena como un músculo, con pequeños ejercicios repetidos.",
+      "Empieza con una regla simple: nadie interrumpe hasta que el otro termine."
+     ],
+     "cierre": "Si te gustaría entrenar esto en tu empresa, el enlace al programa está abajo. Tú eliges el momento."
+    },
+    {
+     "titulo": "Cuando el estrés del trabajo llega a tu cuerpo",
+     "gancho": "Tu cuerpo ya sabe que estás cansado mucho antes de que tu agenda lo admita.",
+     "ideas": [
+      "Mente, cuerpo y trabajo son un solo sistema, no tres cajones separados.",
+      "Una pausa consciente de cinco minutos también es productividad, no pérdida de tiempo.",
+      "Si hay síntomas que te preocupan, consulta a un profesional; esto no reemplaza al médico."
+     ],
+     "cierre": "En el programa abrimos esta conversación con equipos. Si te interesa, mira el enlace con calma."
+    },
+    {
+     "titulo": "Una pregunta para tu próxima reunión de lunes",
+     "gancho": "Antes de abrir tu agenda el lunes, prueba una sola pregunta distinta con tu equipo.",
+     "ideas": [
+      "En vez de qué falta, pregunta qué te gustaría que saliera bien esta semana.",
+      "Esa pregunta cambia el tono de la conversación en menos de un minuto.",
+      "Anota lo que escuches; es información valiosa que casi nunca aparece en un informe."
+     ],
+     "cierre": "Si quieres más herramientas así para tu empresa, te dejo el enlace al Programa de Liderazgo Café con Propósito."
+    },
+    {
+     "titulo": "Por qué empecé a trabajar con empresas",
+     "gancho": "Empecé con personas una a una y me di cuenta de algo: al volver a su trabajo, cambiaban poco porque su entorno seguía igual.",
+     "ideas": [
+      "Una persona puede cambiar, pero un equipo que cambia junto sostiene mejor el cambio.",
+      "Por eso llevé las conversaciones a las empresas, con el mismo espíritu de cafetería.",
+      "No vengo a arreglar a nadie; vengo a abrir un espacio donde cada quien se escuche."
+     ],
+     "cierre": "Si quieres que tu empresa viva esto, el enlace del programa está abajo. Con calma y sin promesas grandilocuentes."
+    },
+    {
+     "titulo": "Tres señales de que tu equipo necesita una pausa",
+     "gancho": "Si tu equipo contesta rápido pero ya nadie propone nada, quizá no sea falta de ideas, sino falta de pausa.",
+     "ideas": [
+      "Primera señal: las reuniones se llenan de silencios incómodos o de acuerdos automáticos.",
+      "Segunda: se repiten los mismos conflictos con distintos nombres.",
+      "Tercera: la gente cumple, pero ya no pregunta ni sugiere."
+     ],
+     "cierre": "Si te reconoces en alguna, quizá el programa te sirva. Te dejo el enlace para que lo mires sin compromiso."
+    }
+   ],
+   "mezcla": {
+    "atraccion": 35,
+    "nutricion": 10,
+    "conversion": 15
+   },
+   "piezas": null,
+   "proyeccion": {
+    "semanas": 10.3,
+    "largos": 0,
+    "shorts": 40,
+    "vivos": 0,
+    "horas_estimadas": 0,
+    "horas_de_largos": 0,
+    "horas_de_vivos": 0,
+    "subs_estimados": 851,
+    "supuestos": {
+     "vistas_largo_promedio": 700,
+     "retencion_largo": 0.35,
+     "minutos_largo": 12,
+     "espectadores_vivo_promedio": 35,
+     "minutos_vivo": 60,
+     "repeticion_vivo_vistas": 150,
+     "vistas_short_promedio": 3500,
+     "conversion_subs_short": 0.006,
+     "conversion_subs_largo": 0.03
+    },
+    "nota": "Estimación con supuestos conservadores; se recalibra cada semana con datos reales del tablero."
+   }
+  }
+ ]
+}

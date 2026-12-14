@@ -1,0 +1,175 @@
+name: Fábrica de Shorts
+
+on:
+  workflow_dispatch:
+    inputs:
+      perfil:
+        description: "Perfil de canal"
+        required: true
+        type: choice
+        options: [mitribu_es, equilibrate_es, soyintegral_es, barista_es, mitribu_en, equilibrate_en, soyintegral_en]
+        default: mitribu_es
+      video_id:
+        description: "ID del video viral de referencia (11 caracteres). Vacío si usas tema."
+        required: false
+        default: ""
+      tema:
+        description: "Tema (si no hay video de referencia)"
+        required: false
+        default: ""
+      formato:
+        description: "Formato"
+        required: true
+        type: choice
+        options: [shorts, historia, largo]
+        default: shorts
+      minutos:
+        description: "Duración objetivo del video largo (minutos)"
+        required: false
+        default: "15"
+      etapa:
+        description: "completa | propuesta (solo guion y miniaturas, para aprobar)"
+        required: false
+        type: choice
+        options: [completa, propuesta]
+        default: completa
+      continuar:
+        description: "ID de una propuesta aprobada (produce voz, escenas y render)"
+        required: false
+        default: ""
+      economico:
+        description: "Largo en modo económico (una imagen por capítulo)"
+        required: false
+        type: boolean
+        default: false
+      voz:
+        description: "Nombre de la voz de ElevenLabs (vacío = la del perfil)"
+        required: false
+        default: ""
+      tipo:
+        description: "Tipo de contenido (define el CTA)"
+        required: false
+        type: choice
+        options: [atraccion, nutricion, conversion]
+        default: atraccion
+      nivel:
+        description: "Nivel de oferta del CTA (vacío = según tipo y canal): club, libro, clase, mentoria, empresa"
+        required: false
+        default: ""
+      gancho:
+        description: "Con 'continuar': variante de gancho 1–3 (solo voz nueva; reutiliza escenas). 0 = no"
+        required: false
+        default: "0"
+      visual:
+        description: "Visual: ilustración IA o b-roll (metraje de archivo + Germancho; solo cuesta la voz). Vacío = b-roll para historia, ilustración para el resto"
+        required: false
+        type: choice
+        options: ["", ilustracion, broll]
+        default: ""
+      historia:
+        description: "ID de una historia del banco (config/historias.json). Implica formato historia"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fabrica
+  cancel-in-progress: false
+
+jobs:
+  producir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -r requirements.txt
+
+      - name: Verificar credenciales
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          ok=1
+          for k in YOUTUBE_API_KEY ANTHROPIC_API_KEY ELEVENLABS_API_KEY FAL_KEY; do
+            v="${!k}"; printf '%s: longitud %s, prefijo %s\n' "$k" "${#v}" "${v:0:10}..."
+            if [ "$v" != "$(printf '%s' "$v" | tr -d '[:space:]')" ]; then echo "  ! $k contiene espacios o saltos de línea"; ok=0; fi
+          done
+          echo "--- pruebas de API"
+          echo -n "YouTube: "; curl -s -o /dev/null -w '%{http_code}\n' "https://www.googleapis.com/youtube/v3/videos?part=id&id=dQw4w9WgXcQ&key=$YOUTUBE_API_KEY"
+          echo -n "Anthropic: "; curl -s -o /tmp/a.json -w '%{http_code}\n' https://api.anthropic.com/v1/models -H "x-api-key: $ANTHROPIC_API_KEY" -H "anthropic-version: 2023-06-01"; head -c 200 /tmp/a.json; echo
+          echo -n "ElevenLabs: "; curl -s -o /dev/null -w '%{http_code}\n' https://api.elevenlabs.io/v1/user -H "xi-api-key: $ELEVENLABS_API_KEY"
+          echo -n "fal.ai: "; curl -s -o /dev/null -w '%{http_code}\n' -X POST https://fal.run/fal-ai/flux/schnell -H "Authorization: Key $FAL_KEY" -H "Content-Type: application/json" -d '{"prompt":"test","num_images":1,"image_size":"square"}'
+          [ $ok = 1 ]
+
+      - name: Producir Short
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          ELEVEN_VOICE_NAME: ${{ github.event.inputs.voz }}
+        run: |
+          ARGS="--perfil ${{ github.event.inputs.perfil }}"
+          if [ -n "${{ github.event.inputs.continuar }}" ]; then ARGS="$ARGS --continuar ${{ github.event.inputs.continuar }}"; fi
+          if [ "${{ github.event.inputs.etapa }}" = "propuesta" ]; then ARGS="$ARGS --etapa propuesta"; fi
+          if [ -n "${{ github.event.inputs.tipo }}" ]; then ARGS="$ARGS --tipo ${{ github.event.inputs.tipo }}"; fi
+          if [ -n "${{ github.event.inputs.nivel }}" ]; then ARGS="$ARGS --nivel ${{ github.event.inputs.nivel }}"; fi
+          if [ "${{ github.event.inputs.gancho }}" != "0" ] && [ -n "${{ github.event.inputs.gancho }}" ]; then ARGS="$ARGS --gancho ${{ github.event.inputs.gancho }}"; fi
+          if [ -n "${{ github.event.inputs.visual }}" ]; then ARGS="$ARGS --visual ${{ github.event.inputs.visual }}"; fi
+          if [ -n "${{ github.event.inputs.historia }}" ]; then ARGS="$ARGS --historia ${{ github.event.inputs.historia }}"; fi
+          if [ "${{ github.event.inputs.formato }}" = "historia" ]; then ARGS="$ARGS --formato historia"; fi
+          if [ -n "${{ github.event.inputs.video_id }}" ]; then ARGS="$ARGS --video_id=${{ github.event.inputs.video_id }}"; fi
+          if [ -n "${{ github.event.inputs.tema }}" ]; then ARGS="$ARGS --tema=\"${{ github.event.inputs.tema }}\""; fi
+          if [ "${{ github.event.inputs.formato }}" = "largo" ]; then
+            eval python -m fabrica.largo $ARGS --minutos ${{ github.event.inputs.minutos || 15 }} ${{ github.event.inputs.economico == 'true' && '--economico' || '' }}
+          else
+            eval python -m fabrica.produce $ARGS
+          fi
+
+      - name: Carpeta producida
+        id: carpeta
+        run: echo "dir=$(ls -td producciones/*/ | head -1)" >> $GITHUB_OUTPUT
+
+      - name: Artefacto descargable (por si falla el guardado)
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ github.run_id }}
+          path: |
+            ${{ steps.carpeta.outputs.dir }}*.mp4
+            ${{ steps.carpeta.outputs.dir }}*.jpg
+            ${{ steps.carpeta.outputs.dir }}*.json
+          retention-days: 14
+
+      - name: Guardar producción
+        run: |
+          git config user.name "fabrica-bot"
+          git config user.email "fabrica-bot@users.noreply.github.com"
+          # 1) subir solo la carpeta nueva (sin el índice, que es lo que choca entre corridas)
+          # no subir MP4 de más de 90 MB (límite de GitHub); quedan en el artefacto
+          find producciones -name "*.mp4" -size +90M -print -exec sh -c 'echo "$1" >> .git/info/exclude' _ {} \; || true
+          git add producciones/*/ || true; git add config/historias.json 2>/dev/null || true; git reset -q producciones/index.json || true
+          git diff --cached --quiet && echo "sin cambios" || git commit -m "fábrica: $(ls -t producciones | grep -v index.json | head -1)"
+          git checkout -- producciones/index.json || true
+          git pull --rebase origin main
+          # 2) reconstruir el índice con todo lo que hay y subirlo
+          python -m fabrica.indice
+          git add producciones/index.json
+          git diff --cached --quiet || git commit -m "índice de producciones"
+          git push || (git pull --rebase origin main && python -m fabrica.indice && git add producciones/index.json && git commit -qm "índice" ; git push)

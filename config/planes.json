@@ -1,0 +1,132 @@
+{
+ "_doc": "Plan de canal: cadencia semanal y metas. El planificador genera el calendario con esto y con el radar. dias_publicacion: 0=lunes … 6=domingo. modo_largo: 'completo' (una imagen por escena, ≈ USD 4) o 'economico' (una por capítulo, ≈ USD 0,8).",
+ "planes": {
+  "equilibrate_es": {
+   "modo": "crecimiento",
+   "objetivo": "Shorts de amor + en vivos; largos IA en pausa hasta 1.000 subs (auditoría 2026-11-19)",
+   "desde": "2026-11-20",
+   "hasta": "2027-01-31",
+   "largos_semana": 0,
+   "shorts_semana": 7,
+   "vivos_semana": 3,
+   "comunidad_semana": 3,
+   "dias_largos": [],
+   "hora_largos": "18:00",
+   "dias_shorts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "hora_shorts": "12:00",
+   "dias_vivos": [
+    1,
+    3,
+    6
+   ],
+   "hora_vivos": "19:00",
+   "duracion_vivo_min": 75,
+   "minutos_largo": 15,
+   "series_activas": 2,
+   "subs_actuales": 325,
+   "horas_actuales": 0,
+   "modo_largo": "completo",
+   "historias_semana": 2
+  },
+  "soyintegral_es": {
+   "modo": "crecimiento",
+   "objetivo": "4 Shorts/semana (2 radar, 2 historias de salud); sin largos (auditoría 2026-11-19)",
+   "desde": "2026-11-20",
+   "hasta": "2027-01-31",
+   "largos_semana": 0,
+   "shorts_semana": 4,
+   "vivos_semana": 0,
+   "comunidad_semana": 1,
+   "dias_largos": [],
+   "hora_largos": "18:00",
+   "dias_shorts": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "hora_shorts": "12:00",
+   "dias_vivos": [],
+   "hora_vivos": "19:00",
+   "duracion_vivo_min": 60,
+   "minutos_largo": 12,
+   "series_activas": 1,
+   "subs_actuales": 11,
+   "horas_actuales": 0,
+   "modo_largo": "economico",
+   "historias_semana": 2
+  },
+  "mitribu_es": {
+   "modo": "pausa",
+   "objetivo": "Entra en enero de 2027 con lo aprendido",
+   "desde": "2027-01-12",
+   "hasta": "2027-02-28",
+   "largos_semana": 2,
+   "shorts_semana": 5,
+   "vivos_semana": 1,
+   "comunidad_semana": 2,
+   "dias_largos": [
+    1,
+    4
+   ],
+   "hora_largos": "18:00",
+   "dias_shorts": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "hora_shorts": "12:00",
+   "dias_vivos": [
+    2
+   ],
+   "hora_vivos": "19:00",
+   "duracion_vivo_min": 60,
+   "minutos_largo": 12,
+   "series_activas": 1,
+   "subs_actuales": 0,
+   "horas_actuales": 0,
+   "modo_largo": "economico"
+  },
+  "barista_es": {
+   "modo": "local",
+   "objetivo": "Parrilla semanal de José (desde 2026-12-09). Se produce en su computador con el motor animado (CuriosidadesAnimadas): la plataforma no fabrica para este canal.",
+   "desde": "2026-12-14",
+   "hasta": "2027-03-31",
+   "responsable": "José",
+   "parrilla": {
+    "lunes": "Viral · hámster «Cuando X, NO es por Y» (construcción pieza por pieza)",
+    "martes": "Viral · hámster",
+    "miercoles": "Viral · consola «Lo más X casi nunca gana»",
+    "jueves": "Viral · hámster",
+    "viernes": "Cercanía · pregunta en blanco y negro, «mándaselo a quien…»",
+    "sabado": "Sin publicación",
+    "domingo": "Venta · misma estructura de los virales, CTA «CHARLA» en comentarios"
+   },
+   "largos_semana": 0,
+   "shorts_semana": 6,
+   "vivos_semana": 0,
+   "comunidad_semana": 0,
+   "dias_largos": [],
+   "dias_shorts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "hora_shorts": "12:00",
+   "subs_actuales": 0
+  }
+ }
+}

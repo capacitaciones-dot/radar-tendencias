@@ -1,0 +1,146 @@
+{
+ "perfil": "equilibrate_en",
+ "n": 17,
+ "promedio": {
+  "brillo": 122,
+  "pct_oscuro": 22,
+  "pct_amarillo": 10,
+  "pct_piel": 23,
+  "pct_saturado": 31
+ },
+ "promedio_top10": {
+  "brillo": 130,
+  "pct_oscuro": 18,
+  "pct_amarillo": 10,
+  "pct_piel": 23,
+  "pct_saturado": 34
+ },
+ "lectura": {
+  "pct_miniaturas_oscuras": 18,
+  "pct_con_rostro_probable": 100,
+  "pct_con_amarillo": 88
+ },
+ "recomendacion": "Predomina fondo claro: la variante CLARA compite bien",
+ "ejemplos": [
+  {
+   "video_id": "yft-0FySqgQ",
+   "titulo": "Every Zodiac Sign’s Only True Match Explained in 15 Minutes (Is It Your Person?)",
+   "vistas": 105535,
+   "ratio": 43.1,
+   "miniatura": "https://i.ytimg.com/vi/yft-0FySqgQ/maxresdefault.jpg",
+   "brillo": 160,
+   "pct_oscuro": 13,
+   "pct_amarillo": 2,
+   "pct_piel": 19,
+   "pct_saturado": 19
+  },
+  {
+   "video_id": "lMcoUPZmmTY",
+   "titulo": "Is a 30-Year Age Gap Marriage a Sin? The Bible Verse Nobody Mentions (Ruth 3:10) bible lesson .",
+   "vistas": 103802,
+   "ratio": 48.7,
+   "miniatura": "https://i.ytimg.com/vi/lMcoUPZmmTY/maxresdefault.jpg",
+   "brillo": 132,
+   "pct_oscuro": 11,
+   "pct_amarillo": 20,
+   "pct_piel": 19,
+   "pct_saturado": 54
+  },
+  {
+   "video_id": "ZFs1iGlq-bk",
+   "titulo": "7 Ways God Introduces You to Your Soulmate After 50 (Number 7 Will Make You Cry) bible study. ",
+   "vistas": 77048,
+   "ratio": 36.2,
+   "miniatura": "https://i.ytimg.com/vi/ZFs1iGlq-bk/maxresdefault.jpg",
+   "brillo": 139,
+   "pct_oscuro": 8,
+   "pct_amarillo": 24,
+   "pct_piel": 18,
+   "pct_saturado": 63
+  },
+  {
+   "video_id": "KPJWr05Gjqk",
+   "titulo": "How to Forgive What You Can't Forget (What the Bible Says)",
+   "vistas": 63114,
+   "ratio": 5.2,
+   "miniatura": "https://i.ytimg.com/vi/KPJWr05Gjqk/maxresdefault.jpg",
+   "brillo": 95,
+   "pct_oscuro": 31,
+   "pct_amarillo": 4,
+   "pct_piel": 37,
+   "pct_saturado": 5
+  },
+  {
+   "video_id": "nJ1twttltms",
+   "titulo": "🌏Your Soulmate Finally Admitted Why They Were Ashamed to Be Seen With You… The Truth Will Shock You!",
+   "vistas": 51838,
+   "ratio": 44.7,
+   "miniatura": "https://i.ytimg.com/vi/nJ1twttltms/maxresdefault.jpg",
+   "brillo": 80,
+   "pct_oscuro": 53,
+   "pct_amarillo": 3,
+   "pct_piel": 17,
+   "pct_saturado": 10
+  },
+  {
+   "video_id": "aZYRnj_f3OQ",
+   "titulo": "Every Zodiac Sign’s Secret Love Language Explained",
+   "vistas": 42267,
+   "ratio": 17.3,
+   "miniatura": "https://i.ytimg.com/vi/aZYRnj_f3OQ/maxresdefault.jpg",
+   "brillo": 154,
+   "pct_oscuro": 15,
+   "pct_amarillo": 1,
+   "pct_piel": 17,
+   "pct_saturado": 22
+  },
+  {
+   "video_id": "GzvD3sIXb3I",
+   "titulo": "God Is About to Bring Someone Into Your Life (7 Signs It's Happening Now) bible study.bible lesson ",
+   "vistas": 41445,
+   "ratio": 19.5,
+   "miniatura": "https://i.ytimg.com/vi/GzvD3sIXb3I/maxresdefault.jpg",
+   "brillo": 115,
+   "pct_oscuro": 17,
+   "pct_amarillo": 11,
+   "pct_piel": 37,
+   "pct_saturado": 40
+  },
+  {
+   "video_id": "7K1Dmtkyxuk",
+   "titulo": "Every Zodiac Sign's True Spirit Animal Explained",
+   "vistas": 37835,
+   "ratio": 15.4,
+   "miniatura": "https://i.ytimg.com/vi/7K1Dmtkyxuk/maxresdefault.jpg",
+   "brillo": 155,
+   "pct_oscuro": 13,
+   "pct_amarillo": 3,
+   "pct_piel": 17,
+   "pct_saturado": 19
+  },
+  {
+   "video_id": "8tNWA7HGdOs",
+   "titulo": "7 Strange Ways God Introduces You to Your Future Spouse (Most People Miss #7): bible study.",
+   "vistas": 36256,
+   "ratio": 17.0,
+   "miniatura": "https://i.ytimg.com/vi/8tNWA7HGdOs/maxresdefault.jpg",
+   "brillo": 135,
+   "pct_oscuro": 10,
+   "pct_amarillo": 20,
+   "pct_piel": 24,
+   "pct_saturado": 53
+  },
+  {
+   "video_id": "yGNo8-p5Op8",
+   "titulo": "7 Ways God Introduces You to Your Soulmate After 40, 50, 60 (It's Not Too Late) :bible study. ",
+   "vistas": 33340,
+   "ratio": 15.7,
+   "miniatura": "https://i.ytimg.com/vi/yGNo8-p5Op8/maxresdefault.jpg",
+   "brillo": 132,
+   "pct_oscuro": 11,
+   "pct_amarillo": 17,
+   "pct_piel": 23,
+   "pct_saturado": 50
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "actualizado": "2026-12-13T23:51:14Z",
+ "perfiles": [
+  {
+   "id": "barista_es",
+   "canal": "El Barista del Ser · Historias",
+   "nicho": "Amor (Equilíbrate)",
+   "idioma": "es",
+   "formato": "shorts",
+   "generado": "2026-12-13T23:51:14Z",
+   "videos": 0,
+   "canales": 0
+  },
+  {
+   "id": "equilibrate_en",
+   "canal": "Equilíbrate · Amor (EN)",
+   "nicho": "Amor (Equilíbrate)",
+   "idioma": "en",
+   "formato": "largo",
+   "generado": "2026-12-13T23:51:14Z",
+   "videos": 17,
+   "canales": 6
+  },
+  {
+   "id": "equilibrate_es",
+   "canal": "Equilíbrate · Amor",
+   "nicho": "Amor (Equilíbrate)",
+   "idioma": "es",
+   "formato": "largo",
+   "generado": "2026-12-13T23:51:14Z",
+   "videos": 34,
+   "canales": 12
+  },
+  {
+   "id": "mercado_coaching_es",
+   "canal": "Mercado · coaching y cursos (investigación)",
+   "nicho": "Mercado coaching y cursos",
+   "idioma": "es",
+   "formato": "largo",
+   "generado": "2026-12-13T23:51:14Z",
+   "videos": 87,
+   "canales": 68
+  },
+  {
+   "id": "mitribu_en",
+   "canal": "Mi Tribu · Dinero (EN)",
+   "nicho": "Dinero (Mi Tribu)",
+   "idioma": "en",
+   "formato": "shorts",
+   "generado": "2026-12-13T23:51:14Z",
+   "videos": 16,
+   "canales": 5
+  },
+  {
+   "id": "mitribu_es",
+   "canal": "Mi Tribu · Dinero",
+   "nicho": "Dinero (Mi Tribu)",
+   "idioma": "es",
+   "formato": "shorts",
+   "generado": "2026-12-13T23:51:14Z",
+   "videos": 26,
+   "canales": 15
+  },
+  {
+   "id": "soyintegral_en",
+   "canal": "Soy Integral · Salud (EN)",
+   "nicho": "Salud (Soy Integral)",
+   "idioma": "en",
+   "formato": "largo",
+   "generado": "2026-12-13T23:51:14Z",
+   "videos": 9,
+   "canales": 5
+  },
+  {
+   "id": "soyintegral_es",
+   "canal": "Soy Integral · Salud",
+   "nicho": "Salud (Soy Integral)",
+   "idioma": "es",
+   "formato": "largo",
+   "generado": "2026-12-13T23:51:14Z",
+   "videos": 13,
+   "canales": 7
+  }
+ ],
+ "cuota_usada_hoy": 6628
+}

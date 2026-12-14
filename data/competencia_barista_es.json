@@ -1,0 +1,45 @@
+{
+ "perfil": "barista_es",
+ "canal": "El Barista del Ser · Historias",
+ "generado": "2026-11-29T17:03:59",
+ "canales": [],
+ "analisis": {
+  "formulas_titulo": [],
+  "formato_y_cadencia": "Sin datos: el informe llegó con 0 canales y 0 videos, así que no puedo decirte qué formato o cadencia les funciona a otros sin inventarlo. Hipótesis de partida para probar, marcada como hipótesis y no como hallazgo: alternar un Short de 30 a 45 segundos con un video largo de 6 a 9 minutos, y publicar de 3 a 4 piezas por semana durante 2 semanas para medir qué retiene más.",
+  "como_venden": "Sin datos de competidores. Lo único comprobable es lo nuestro: Germancho invita y no empuja. Cierre propuesto para todas las piezas: una frase de reflexión, el Reto de hoy de menos de 5 minutos y una pregunta para comentar. El libro Café con Propósito se menciona como invitación suave solo en videos largos, nunca como venta directa.",
+  "hueco": "No puedo afirmar qué no hace nadie sin ver a nadie. Sí puedo señalar la ventaja propia que vale la pena probar: historias reales narradas desde la sobremesa que empiezan con un café y terminan en salud, dinero o amor, cada una con un Reto de hoy accionable. Esa combinación de relato personal y acción pequeña es nuestra firma, y toca validarla con tus propias métricas.",
+  "plan_replica": [
+   "Corre de nuevo la búsqueda de competidores con otras palabras clave (coaching ontológico, historias de vida, desarrollo personal en español) hasta traer al menos 5 canales con sus últimos 30 videos.",
+   "Publica 4 piezas en la semana 1: 2 Shorts y 2 videos largos, todos con la estructura café, historia, giro, Reto de hoy.",
+   "Prueba 2 versiones de título para la misma historia, una de curiosidad y otra de promesa suave, y compara el CTR a los 3 días.",
+   "Anota en un cuaderno el minuto exacto donde cae la retención de cada video y reescribe el gancho de los 15 segundos iniciales en la semana 2.",
+   "Al cierre de la semana 2, elige el formato y el tipo de título con mejor retención y haz de ese tu molde fijo para el mes siguiente."
+  ],
+  "titulos_propuestos": [
+   {
+    "titulo": "Un café frío me enseñó lo que ningún libro me dijo sobre el dinero",
+    "formato": "largo"
+   },
+   {
+    "titulo": "La taza que dejé de lavar: cómo aprendí a soltar lo que pesaba",
+    "formato": "largo"
+   },
+   {
+    "titulo": "Esto pasó cuando le dije que no a mi jefe con un café en la mano",
+    "formato": "short"
+   },
+   {
+    "titulo": "Mi cuaderno de las 5 a. m. y el día que volví a mí",
+    "formato": "short"
+   },
+   {
+    "titulo": "Cómo una conversación de sobremesa cambió mi forma de querer",
+    "formato": "largo"
+   },
+   {
+    "titulo": "Hoy tu escalera pide un solo escalón: este es tu Reto de hoy",
+    "formato": "short"
+   }
+  ]
+ }
+}

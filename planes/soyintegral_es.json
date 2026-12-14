@@ -1,0 +1,1153 @@
+{
+ "perfil": "soyintegral_es",
+ "canal": "Soy Integral · Salud",
+ "plan": {
+  "modo": "crecimiento",
+  "objetivo": "4 Shorts/semana (2 radar, 2 historias de salud); sin largos (auditoría 2026-11-19)",
+  "desde": "2026-11-20",
+  "hasta": "2027-01-31",
+  "largos_semana": 0,
+  "shorts_semana": 4,
+  "vivos_semana": 0,
+  "comunidad_semana": 1,
+  "dias_largos": [],
+  "hora_largos": "18:00",
+  "dias_shorts": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "hora_shorts": "12:00",
+  "dias_vivos": [],
+  "hora_vivos": "19:00",
+  "duracion_vivo_min": 60,
+  "minutos_largo": 12,
+  "series_activas": 1,
+  "subs_actuales": 11,
+  "horas_actuales": 0,
+  "modo_largo": "economico",
+  "historias_semana": 2
+ },
+ "desde": "2026-11-20",
+ "hasta": "2027-01-31",
+ "generado": "2026-11-19T20:09:03",
+ "series": [],
+ "vivos": [
+  {
+   "titulo": "Café con tu Cuerpo: ¿qué le debes hoy a tu salud?",
+   "pregunta_abierta": "¿Qué es lo primero que tu cuerpo te pide hace semanas y has dejado para después?",
+   "reto_colectivo": "Durante el vivo, cada uno escribe en el chat una acción de salud de menos de 5 minutos y la hace en cámara o en casa. Al final, compartimos cuántos lo lograron."
+  },
+  {
+   "titulo": "La alacena que te cuida: armamos juntos tu lista de la semana",
+   "pregunta_abierta": "¿Qué alimento sano te cuesta más meter en tu rutina y por qué?",
+   "reto_colectivo": "Entre todos armamos una lista de 10 alimentos básicos y baratos. Cada persona se compromete a comprar o preparar uno esta semana y lo cuenta en comentarios."
+  }
+ ],
+ "comunidad": [
+  {
+   "tipo": "encuesta",
+   "texto": "Personaliza tu Germancho: ¿qué tema de salud quieres que aborde primero? A) Riñones e hígado B) Intestino y digestión C) Ansiedad y estrés D) Alacena y ahorro"
+  },
+  {
+   "tipo": "reto",
+   "texto": "Reto de la semana: durante 7 días, cambia una bebida azucarada por agua. Cuéntame en comentarios cómo va tu taza el día 3."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "Si tu cuerpo pudiera dejarte una nota en la nevera, ¿qué crees que diría hoy? Te leo en comentarios."
+  },
+  {
+   "tipo": "encuesta",
+   "texto": "Personaliza tu Germancho: ¿en qué formato prefieres mis Shorts? A) Con un solo consejo B) Con lista de 3 a 5 ítems C) Con una historia corta D) Con una pregunta que te haga pensar"
+  },
+  {
+   "tipo": "reto",
+   "texto": "Reto de la semana: hoy revisa tu alacena y deja a la vista un alimento sano. Mañana comenta cuál elegiste y si lo usaste."
+  },
+  {
+   "tipo": "pregunta",
+   "texto": "¿Cuál fue la última vez que le preguntaste a tu cuerpo cómo estaba, de verdad? Cuéntame sin juzgarte. Recuerda: esto no reemplaza a tu médico."
+  }
+ ],
+ "conversion": [
+  {
+   "titulo": "Qué pasa en la clase gratuita de Café con Propósito",
+   "gancho": "Cuando alguien me pregunta qué pasa en esa clase, lo primero que digo es: nadie sale con una receta, todos salen con una pregunta mejor.",
+   "formato": "Short de Germancho, 45 s: tres imágenes de la clase (cuaderno, taza, conversación en grupo) + invitación final: Si quieres ver cómo se siente, el enlace de la clase gratuita está abajo. Sin compromiso, solo curiosidad."
+  },
+  {
+   "titulo": "Una persona de tu equipo hizo el reto 7 días",
+   "gancho": "Una líder de un equipo me escribió: Germán, llevo una semana tomando mi café sin celular y mi reunión de lunes ya no me da miedo.",
+   "formato": "Short de historia, 50 s: narrado por Germancho, sin cifras ni promesas de resultado. Muestra el reto (5 minutos al día con el cuaderno) y lo que esa persona contó con sus palabras. Cierre: Si quieres que tu equipo pruebe algo así, escríbeme."
+  },
+  {
+   "titulo": "Así trabajo con los equipos, sin sermones",
+   "gancho": "No llego con diapositivas gigantes. Llego con una taza, un cuaderno y una pregunta que nadie en la sala se ha hecho todavía.",
+   "formato": "Short explicativo, 40 s: Germancho describe en tres pasos el programa (conversar, practicar un reto pequeño, volver a conversar). Cierre: Si lo quieres para tu empresa, la información está en el enlace. Tú decides."
+  },
+  {
+   "titulo": "3 preguntas que me hacen siempre sobre el programa",
+   "gancho": "Hay tres preguntas que me llegan cada semana. Te las respondo con cariño y sin vender nada.",
+   "formato": "Short de preguntas y respuestas, 55 s: Germancho responde ¿es para mi empresa?, ¿cuánto tiempo toma?, ¿y si mi equipo es escéptico?, con humor suave y sin prometer resultados. Cierre: Si te quedó otra duda, escríbela en comentarios o en el enlace."
+  },
+  {
+   "titulo": "El reto de 5 minutos que damos en el programa",
+   "gancho": "Te regalo el mismo reto con el que arrancamos en las empresas. Dura menos que tu café.",
+   "formato": "Short de reto, 40 s: Germancho muestra el ejercicio del cuaderno (escribir una cosa que sí controlas hoy) y lo conecta con el trabajo en equipo. Cierre: Si quieres este tipo de práctica para toda tu empresa, te dejo el enlace al programa."
+  }
+ ],
+ "rostro": [
+  {
+   "titulo": "Por qué tu equipo no necesita más motivación",
+   "gancho": "Tu equipo no está desmotivado. Está cansado de que le pidan ganas sin darle sentido.",
+   "ideas": [
+    "La motivación sube y baja; el propósito sostiene cuando el día se pone pesado.",
+    "Un equipo con propósito pregunta para qué, no solo cuánto, y eso cambia las conversaciones.",
+    "Un cuaderno y cinco minutos al día pueden abrir esa conversación sin gastar un presupuesto."
+   ],
+   "cierre": "Si quieres explorar esto con tu empresa, te dejo el enlace al Programa de Liderazgo Café con Propósito. Mira si resuena contigo."
+  },
+  {
+   "titulo": "Lo que aprendí en 27 años de coaching",
+   "gancho": "Después de 27 años acompañando personas, lo que más se repite no es la falta de talento, es la falta de pausa.",
+   "ideas": [
+    "Casi todos saben qué quieren cambiar, pocos se dan espacio para sentirlo.",
+    "El cambio real empieza por una pregunta honesta, no por un plan perfecto.",
+    "Un líder que se pregunta bien hace que su equipo también aprenda a hacerlo."
+   ],
+   "cierre": "Si tu empresa quiere abrir ese espacio, el programa está en el enlace. Sin presión, a tu ritmo."
+  },
+  {
+   "titulo": "El error más común de un líder bien intencionado",
+   "gancho": "El error de muchos líderes buenos es creer que escuchar es esperar su turno para hablar.",
+   "ideas": [
+    "Escuchar de verdad es hacer una pregunta más antes de dar la solución.",
+    "Tu equipo nota cuando lo escuchas para entender y cuando lo escuchas para responder.",
+    "Prueba hoy: en tu próxima reunión, haz una sola pregunta y cállate diez segundos."
+   ],
+   "cierre": "En el programa trabajamos esto con ejemplos reales. Si te interesa, el enlace está abajo."
+  },
+  {
+   "titulo": "Cómo es una sesión del programa por dentro",
+   "gancho": "Te cuento cómo arranca una sesión: sin presentaciones eternas y con un café en la mano.",
+   "ideas": [
+    "Primero una pregunta simple que baja las defensas de todos.",
+    "Después una conversación guiada en pequeños grupos, sin juicios.",
+    "Al final un reto pequeño para llevarse a la oficina, de menos de cinco minutos."
+   ],
+   "cierre": "Si quieres ver cómo sería en tu empresa, escríbeme o entra al enlace. Con gusto te cuento."
+  },
+  {
+   "titulo": "Liderar no es tener respuestas",
+   "gancho": "Dejé de creer que un líder tiene que saberlo todo el día que empecé a preguntar más.",
+   "ideas": [
+    "El que lidera con respuestas cansa; el que lidera con preguntas inspira.",
+    "Admitir que no sabes algo suele darle permiso al equipo de ser honesto.",
+    "Hoy anota una pregunta que nunca le has hecho a tu equipo y hazla esta semana."
+   ],
+   "cierre": "En el Programa de Liderazgo Café con Propósito practicamos justo esto. Te dejo el enlace por si quieres conocerlo."
+  },
+  {
+   "titulo": "Lo que pasa cuando un equipo se escucha",
+   "gancho": "Hay reuniones que duran una hora y no dicen nada, y otras de veinte minutos que cambian el rumbo. La diferencia es la escucha.",
+   "ideas": [
+    "Un equipo que se escucha pierde menos tiempo en malentendidos.",
+    "La escucha se entrena como un músculo, con pequeños ejercicios repetidos.",
+    "Empieza con una regla simple: nadie interrumpe hasta que el otro termine."
+   ],
+   "cierre": "Si te gustaría entrenar esto en tu empresa, el enlace al programa está abajo. Tú eliges el momento."
+  },
+  {
+   "titulo": "Cuando el estrés del trabajo llega a tu cuerpo",
+   "gancho": "Tu cuerpo ya sabe que estás cansado mucho antes de que tu agenda lo admita.",
+   "ideas": [
+    "Mente, cuerpo y trabajo son un solo sistema, no tres cajones separados.",
+    "Una pausa consciente de cinco minutos también es productividad, no pérdida de tiempo.",
+    "Si hay síntomas que te preocupan, consulta a un profesional; esto no reemplaza al médico."
+   ],
+   "cierre": "En el programa abrimos esta conversación con equipos. Si te interesa, mira el enlace con calma."
+  },
+  {
+   "titulo": "Una pregunta para tu próxima reunión de lunes",
+   "gancho": "Antes de abrir tu agenda el lunes, prueba una sola pregunta distinta con tu equipo.",
+   "ideas": [
+    "En vez de qué falta, pregunta qué te gustaría que saliera bien esta semana.",
+    "Esa pregunta cambia el tono de la conversación en menos de un minuto.",
+    "Anota lo que escuches; es información valiosa que casi nunca aparece en un informe."
+   ],
+   "cierre": "Si quieres más herramientas así para tu empresa, te dejo el enlace al Programa de Liderazgo Café con Propósito."
+  },
+  {
+   "titulo": "Por qué empecé a trabajar con empresas",
+   "gancho": "Empecé con personas una a una y me di cuenta de algo: al volver a su trabajo, cambiaban poco porque su entorno seguía igual.",
+   "ideas": [
+    "Una persona puede cambiar, pero un equipo que cambia junto sostiene mejor el cambio.",
+    "Por eso llevé las conversaciones a las empresas, con el mismo espíritu de cafetería.",
+    "No vengo a arreglar a nadie; vengo a abrir un espacio donde cada quien se escuche."
+   ],
+   "cierre": "Si quieres que tu empresa viva esto, el enlace del programa está abajo. Con calma y sin promesas grandilocuentes."
+  },
+  {
+   "titulo": "Tres señales de que tu equipo necesita una pausa",
+   "gancho": "Si tu equipo contesta rápido pero ya nadie propone nada, quizá no sea falta de ideas, sino falta de pausa.",
+   "ideas": [
+    "Primera señal: las reuniones se llenan de silencios incómodos o de acuerdos automáticos.",
+    "Segunda: se repiten los mismos conflictos con distintos nombres.",
+    "Tercera: la gente cumple, pero ya no pregunta ni sugiere."
+   ],
+   "cierre": "Si te reconoces en alguna, quizá el programa te sirva. Te dejo el enlace para que lo mires sin compromiso."
+  }
+ ],
+ "mezcla": {
+  "atraccion": 35,
+  "nutricion": 10,
+  "conversion": 15
+ },
+ "piezas": [
+  {
+   "id": "soyintegral_es-20261120-S",
+   "fecha": "2026-11-20",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "6 bebidas que tus riñones sí agradecen",
+   "gancho": "Tus riñones trabajan 24/7 y nadie les pregunta cómo están. Hoy te sirvo la primera taza.",
+   "referencia_video_id": "zC-7_ccwBeo",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "producido",
+   "produccion_id": "20261120-soyintegral_es-3-bebidas-de-casa-para-cuidar-tus-rinones",
+   "resultado": "ok 235s",
+   "producido_en": "2026-11-20T18:11:14"
+  },
+  {
+   "id": "soyintegral_es-20261120-R",
+   "fecha": "2026-11-20",
+   "hora": "12:00",
+   "tipo": "rostro",
+   "titulo": "Por qué tu equipo no necesita más motivación",
+   "gancho": "Tu equipo no está desmotivado. Está cansado de que le pidan ganas sin darle sentido.",
+   "ideas": [
+    "La motivación sube y baja; el propósito sostiene cuando el día se pone pesado.",
+    "Un equipo con propósito pregunta para qué, no solo cuánto, y eso cambia las conversaciones.",
+    "Un cuaderno y cinco minutos al día pueden abrir esa conversación sin gastar un presupuesto."
+   ],
+   "cierre": "Si quieres explorar esto con tu empresa, te dejo el enlace al Programa de Liderazgo Café con Propósito. Mira si resuena contigo.",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261122-S",
+   "fecha": "2026-11-22",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "conversion",
+   "titulo": "Qué pasa en la clase gratuita de Café con Propósito",
+   "gancho": "Cuando alguien me pregunta qué pasa en esa clase, lo primero que digo es: nadie sale con una receta, todos salen con una pregunta mejor.",
+   "formato_conv": "Short de Germancho, 45 s: tres imágenes de la clase (cuaderno, taza, conversación en grupo) + invitación final: Si quieres ver cómo se siente, el enlace de la clase gratuita está abajo. Sin compromiso, solo curiosidad.",
+   "referencia_video_id": "",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "estado": "producido",
+   "produccion_id": "20261120-soyintegral_es-salud-sin-receta-la-pregunta-que-cambia-tu-dia",
+   "resultado": "ok 219s",
+   "producido_en": "2026-11-20T18:22:39"
+  },
+  {
+   "id": "soyintegral_es-20261123-S",
+   "fecha": "2026-11-23",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "historia",
+   "historia_id": "salud-bebiounvasodebacteriasye",
+   "titulo": "Bebió un vaso de bacterias… y el estrés no era el culpable",
+   "gancho": "Este médico se bebió un vaso de bacterias a propósito. Tenía un motivo.",
+   "fuente_historia": "Nobel Prize (Medicina 2005, nobelprize.org); Marshall et al., Medical Journal of Australia, 1985; Wikipedia: Barry Marshall",
+   "referencia_video_id": "",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "visual": "broll",
+   "estado": "producido",
+   "produccion_id": "20261121-soyintegral_es-medico-se-bebio-un-vaso-de-bacterias-a-proposito-y",
+   "resultado": "ok 215s",
+   "producido_en": "2026-11-21T17:10:04"
+  },
+  {
+   "id": "soyintegral_es-20261123-C",
+   "fecha": "2026-11-23",
+   "hora": "09:00",
+   "tipo": "comunidad",
+   "titulo": "Personaliza tu Germancho: ¿qué tema de salud quieres que aborde primero? A) Riñones e hígado B) Intestino y digestión C) Ansiedad y estrés D) Alacena y ahorro",
+   "subtipo": "encuesta",
+   "tipo_contenido": "nutricion",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261125-S",
+   "fecha": "2026-11-25",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "historia",
+   "historia_id": "salud-comiodurmioytrabajosobre",
+   "titulo": "Comió, durmió y trabajó sobre una báscula… 30 años",
+   "gancho": "Este médico comía, trabajaba y dormía sentado en una báscula gigante.",
+   "fuente_historia": "Santorio Santorio, De Statica Medicina (1614); Wikipedia: Santorio Santorio; Encyclopaedia Britannica",
+   "referencia_video_id": "",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "visual": "broll",
+   "estado": "producido",
+   "produccion_id": "20261123-soyintegral_es-comio-durmio-y-trabajo-sobre-una-bascula-30-anos",
+   "resultado": "ok 201s",
+   "producido_en": "2026-11-23T21:52:15"
+  },
+  {
+   "id": "soyintegral_es-20261127-S",
+   "fecha": "2026-11-27",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "¿Tu taza de hoy cuida tus riñones o los cansa?",
+   "gancho": "Antes de servirte lo de siempre, mira qué líquidos le das a tu cuerpo en un día normal.",
+   "referencia_video_id": "zC-7_ccwBeo",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "producido",
+   "produccion_id": "20261125-soyintegral_es-5-habitos-de-taza-para-unos-rinones-sanos",
+   "resultado": "ok 274s",
+   "producido_en": "2026-11-25T19:53:08"
+  },
+  {
+   "id": "soyintegral_es-20261127-R",
+   "fecha": "2026-11-27",
+   "hora": "12:00",
+   "tipo": "rostro",
+   "titulo": "Lo que aprendí en 27 años de coaching",
+   "gancho": "Después de 27 años acompañando personas, lo que más se repite no es la falta de talento, es la falta de pausa.",
+   "ideas": [
+    "Casi todos saben qué quieren cambiar, pocos se dan espacio para sentirlo.",
+    "El cambio real empieza por una pregunta honesta, no por un plan perfecto.",
+    "Un líder que se pregunta bien hace que su equipo también aprenda a hacerlo."
+   ],
+   "cierre": "Si tu empresa quiere abrir ese espacio, el programa está en el enlace. Sin presión, a tu ritmo.",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261129-S",
+   "fecha": "2026-11-29",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "3 bebidas simples para empezar a cuidar tus riñones",
+   "gancho": "No necesitas nada raro. Necesitas una jarra, agua y tres minutos.",
+   "referencia_video_id": "8PWanPSV5_8",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "producido",
+   "produccion_id": "20261127-soyintegral_es-5-habitos-que-tus-rinones-agradeceran",
+   "resultado": "ok 189s",
+   "producido_en": "2026-11-27T19:21:51"
+  },
+  {
+   "id": "soyintegral_es-20261130-S",
+   "fecha": "2026-11-30",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "historia",
+   "historia_id": "salud-unsoldadoconunhuecoenele",
+   "titulo": "Un soldado con un hueco en el estómago… vivió más que su médico",
+   "gancho": "Un hombre comió durante años con un hilo atado a la comida. Por dentro.",
+   "fuente_historia": "William Beaumont, Experiments and Observations on the Gastric Juice and the Physiology of Digestion (1833); Wikipedia: William Beaumont, Alexis St. Martin",
+   "referencia_video_id": "",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "visual": "broll",
+   "estado": "producido",
+   "produccion_id": "20261128-soyintegral_es-un-soldado-con-un-hueco-en-el-estomago-vivio-mas-q",
+   "resultado": "ok 202s",
+   "producido_en": "2026-11-28T17:59:33"
+  },
+  {
+   "id": "soyintegral_es-20261130-C",
+   "fecha": "2026-11-30",
+   "hora": "09:00",
+   "tipo": "comunidad",
+   "titulo": "Reto de la semana: durante 7 días, cambia una bebida azucarada por agua. Cuéntame en comentarios cómo va tu taza el día 3.",
+   "subtipo": "reto",
+   "tipo_contenido": "nutricion",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261202-S",
+   "fecha": "2026-12-02",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "historia",
+   "historia_id": "salud-semetiountuboporelbrazoh",
+   "titulo": "Se metió un tubo por el brazo hasta el corazón… y lo despidieron",
+   "gancho": "Este médico se metió un tubo por el brazo hasta su propio corazón.",
+   "fuente_historia": "Nobel Prize (Medicina 1956, nobelprize.org); Wikipedia: Werner Forssmann",
+   "referencia_video_id": "",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "visual": "broll",
+   "estado": "producido",
+   "produccion_id": "20261130-soyintegral_es-un-medico-se-metio-un-tubo-al-corazon-y-lo-despidi",
+   "resultado": "ok 278s",
+   "producido_en": "2026-11-30T23:10:01"
+  },
+  {
+   "id": "soyintegral_es-20261204-S",
+   "fecha": "2026-12-04",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "6 alimentos que tus riñones agradecen que comas",
+   "gancho": "Tus riñones no hablan, pero tu plato sí les habla a ellos.",
+   "referencia_video_id": "8PWanPSV5_8",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "producido",
+   "produccion_id": "20261202-soyintegral_es-5-habitos-que-tu-cuerpo-te-agradecera-hoy",
+   "resultado": "ok 199s",
+   "producido_en": "2026-12-02T07:35:15"
+  },
+  {
+   "id": "soyintegral_es-20261204-R",
+   "fecha": "2026-12-04",
+   "hora": "12:00",
+   "tipo": "rostro",
+   "titulo": "El error más común de un líder bien intencionado",
+   "gancho": "El error de muchos líderes buenos es creer que escuchar es esperar su turno para hablar.",
+   "ideas": [
+    "Escuchar de verdad es hacer una pregunta más antes de dar la solución.",
+    "Tu equipo nota cuando lo escuchas para entender y cuando lo escuchas para responder.",
+    "Prueba hoy: en tu próxima reunión, haz una sola pregunta y cállate diez segundos."
+   ],
+   "cierre": "En el programa trabajamos esto con ejemplos reales. Si te interesa, el enlace está abajo.",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261206-S",
+   "fecha": "2026-12-06",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "conversion",
+   "titulo": "Una persona de tu equipo hizo el reto 7 días",
+   "gancho": "Una líder de un equipo me escribió: Germán, llevo una semana tomando mi café sin celular y mi reunión de lunes ya no me da miedo.",
+   "formato_conv": "Short de historia, 50 s: narrado por Germancho, sin cifras ni promesas de resultado. Muestra el reto (5 minutos al día con el cuaderno) y lo que esa persona contó con sus palabras. Cierre: Si quieres que tu equipo pruebe algo así, escríbeme.",
+   "referencia_video_id": "",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "estado": "producido",
+   "produccion_id": "20261204-soyintegral_es-7-dias-con-el-cafe-sin-celular-lo-que-me-conto-una",
+   "resultado": "ok 293s",
+   "producido_en": "2026-12-04T18:37:13"
+  },
+  {
+   "id": "soyintegral_es-20261207-S",
+   "fecha": "2026-12-07",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "historia",
+   "historia_id": "salud-unestudiantepaso11diassi",
+   "titulo": "Un estudiante pasó 11 días sin dormir… y no se volvió loco",
+   "gancho": "Un chico de 17 años pasó once días sin dormir. Los científicos miraban.",
+   "fuente_historia": "William Dement, The Promise of Sleep (1999); Wikipedia: Randy Gardner (record holder); Stanford Medicine",
+   "referencia_video_id": "",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "visual": "broll",
+   "estado": "error",
+   "produccion_id": "",
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzk3P6sjV4h3S3cdXMLf\"}",
+   "producido_en": "2026-12-14T01:22:38"
+  },
+  {
+   "id": "soyintegral_es-20261207-C",
+   "fecha": "2026-12-07",
+   "hora": "09:00",
+   "tipo": "comunidad",
+   "titulo": "Si tu cuerpo pudiera dejarte una nota en la nevera, ¿qué crees que diría hoy? Te leo en comentarios.",
+   "subtipo": "pregunta",
+   "tipo_contenido": "nutricion",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261209-S",
+   "fecha": "2026-12-09",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "historia",
+   "historia_id": "salud-6remedios12marinerosylaa",
+   "titulo": "6 remedios, 12 marineros… y la Armada tardó casi 50 años",
+   "gancho": "Doce marineros enfermos, una mesa de barco y seis remedios distintos.",
+   "fuente_historia": "James Lind, A Treatise of the Scurvy (1753); Wikipedia: «James Lind»; Royal College of Physicians of Edinburgh",
+   "referencia_video_id": "",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "visual": "broll",
+   "estado": "error",
+   "produccion_id": "",
+   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzk3SQ4cbcM8jMy3o7Tc\"}",
+   "producido_en": "2026-12-14T01:22:39"
+  },
+  {
+   "id": "soyintegral_es-20261211-S",
+   "fecha": "2026-12-11",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "12 alimentos para tener a mano antes de que cierre el mes",
+   "gancho": "Abre tu alacena un minuto. Esto es lo que yo revisaría primero.",
+   "referencia_video_id": "AHE7I0hNt-4",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261211-R",
+   "fecha": "2026-12-11",
+   "hora": "12:00",
+   "tipo": "rostro",
+   "titulo": "Cómo es una sesión del programa por dentro",
+   "gancho": "Te cuento cómo arranca una sesión: sin presentaciones eternas y con un café en la mano.",
+   "ideas": [
+    "Primero una pregunta simple que baja las defensas de todos.",
+    "Después una conversación guiada en pequeños grupos, sin juicios.",
+    "Al final un reto pequeño para llevarse a la oficina, de menos de cinco minutos."
+   ],
+   "cierre": "Si quieres ver cómo sería en tu empresa, escríbeme o entra al enlace. Con gusto te cuento.",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261213-S",
+   "fecha": "2026-12-13",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "¿Qué hay en tu alacena? 5 básicos que sí rinden",
+   "gancho": "Una alacena ordenada baja el estrés más rápido que una lista de pendientes.",
+   "referencia_video_id": "AHE7I0hNt-4",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261214-S",
+   "fecha": "2026-12-14",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "historia",
+   "historia_id": "salud-setragohecesdeenfermosye",
+   "titulo": "Se tragó heces de enfermos… y el culpable era el plato",
+   "gancho": "En esa mesa solo había maíz, melaza y grasa. Y nadie sospechaba.",
+   "fuente_historia": "Wikipedia: «Joseph Goldberger» y «Pelagra»; CDC, historia de la pelagra en Estados Unidos",
+   "referencia_video_id": "",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "visual": "broll",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261214-C",
+   "fecha": "2026-12-14",
+   "hora": "09:00",
+   "tipo": "comunidad",
+   "titulo": "Personaliza tu Germancho: ¿en qué formato prefieres mis Shorts? A) Con un solo consejo B) Con lista de 3 a 5 ítems C) Con una historia corta D) Con una pregunta que te haga pensar",
+   "subtipo": "encuesta",
+   "tipo_contenido": "nutricion",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261216-S",
+   "fecha": "2026-12-16",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "historia",
+   "historia_id": "salud-unasgallinasenfermaronco",
+   "titulo": "Unas gallinas enfermaron con arroz… y un cocinero acertó",
+   "gancho": "Unas gallinas enfermaron en un laboratorio, y la solución estaba en la cocina.",
+   "fuente_historia": "Wikipedia: Christiaan Eijkman; Nobel Prize (nobelprize.org), Medicina 1929",
+   "referencia_video_id": "",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "visual": "broll",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261218-S",
+   "fecha": "2026-12-18",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "25 alimentos que duran años sin nevera",
+   "gancho": "Cuando el antojo no se puede resolver, una alacena inteligente sí.",
+   "referencia_video_id": "vLE9EYWT6AY",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261218-R",
+   "fecha": "2026-12-18",
+   "hora": "12:00",
+   "tipo": "rostro",
+   "titulo": "Liderar no es tener respuestas",
+   "gancho": "Dejé de creer que un líder tiene que saberlo todo el día que empecé a preguntar más.",
+   "ideas": [
+    "El que lidera con respuestas cansa; el que lidera con preguntas inspira.",
+    "Admitir que no sabes algo suele darle permiso al equipo de ser honesto.",
+    "Hoy anota una pregunta que nunca le has hecho a tu equipo y hazla esta semana."
+   ],
+   "cierre": "En el Programa de Liderazgo Café con Propósito practicamos justo esto. Te dejo el enlace por si quieres conocerlo.",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261220-S",
+   "fecha": "2026-12-20",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "conversion",
+   "titulo": "Así trabajo con los equipos, sin sermones",
+   "gancho": "No llego con diapositivas gigantes. Llego con una taza, un cuaderno y una pregunta que nadie en la sala se ha hecho todavía.",
+   "formato_conv": "Short explicativo, 40 s: Germancho describe en tres pasos el programa (conversar, practicar un reto pequeño, volver a conversar). Cierre: Si lo quieres para tu empresa, la información está en el enlace. Tú decides.",
+   "referencia_video_id": "",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261221-S",
+   "fecha": "2026-12-21",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "historia",
+   "historia_id": "salud-lasparterassalvabanmasqu",
+   "titulo": "Las parteras salvaban más que los médicos… por un detalle",
+   "gancho": "Las madres rogaban no ser atendidas por los médicos. Tenían razón.",
+   "fuente_historia": "Wikipedia: Ignaz Semmelweis; Semmelweis, Etiología, concepto y profilaxis de la fiebre puerperal (1861)",
+   "referencia_video_id": "",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "visual": "broll",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261221-C",
+   "fecha": "2026-12-21",
+   "hora": "09:00",
+   "tipo": "comunidad",
+   "titulo": "Reto de la semana: hoy revisa tu alacena y deja a la vista un alimento sano. Mañana comenta cuál elegiste y si lo usaste.",
+   "subtipo": "reto",
+   "tipo_contenido": "nutricion",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261223-S",
+   "fecha": "2026-12-23",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "historia",
+   "historia_id": "salud-conectoasuhijodormidoyel",
+   "titulo": "Conectó a su hijo dormido… y el cerebro seguía despierto",
+   "gancho": "Durante siglos creímos que dormir era apagarse. Un padre con su hijo lo desmintió.",
+   "fuente_historia": "Wikipedia: Eugene Aserinsky; Aserinsky y Kleitman, Science (1953)",
+   "referencia_video_id": "",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "visual": "broll",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261225-S",
+   "fecha": "2026-12-25",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "5 alimentos de larga duración que sí vale la pena tener",
+   "gancho": "No es miedo. Es tener paz mental guardada en un frasco.",
+   "referencia_video_id": "vLE9EYWT6AY",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261225-R",
+   "fecha": "2026-12-25",
+   "hora": "12:00",
+   "tipo": "rostro",
+   "titulo": "Lo que pasa cuando un equipo se escucha",
+   "gancho": "Hay reuniones que duran una hora y no dicen nada, y otras de veinte minutos que cambian el rumbo. La diferencia es la escucha.",
+   "ideas": [
+    "Un equipo que se escucha pierde menos tiempo en malentendidos.",
+    "La escucha se entrena como un músculo, con pequeños ejercicios repetidos.",
+    "Empieza con una regla simple: nadie interrumpe hasta que el otro termine."
+   ],
+   "cierre": "Si te gustaría entrenar esto en tu empresa, el enlace al programa está abajo. Tú eliges el momento.",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261227-S",
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "12 alimentos baratos para congelar y cuidarte en enero",
+   "gancho": "Enero llega con ganas de cuidarte y con la cartera cansada. Se puede con poco.",
+   "referencia_video_id": "Ky61xN5ib5k",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261228-S",
+   "fecha": "2026-12-28",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "13 alimentos que no sabías que podías congelar",
+   "gancho": "Lo que tiras sin pensar también es salud y también es plata.",
+   "referencia_video_id": "ZZEgaDF2u-k",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261228-C",
+   "fecha": "2026-12-28",
+   "hora": "09:00",
+   "tipo": "comunidad",
+   "titulo": "¿Cuál fue la última vez que le preguntaste a tu cuerpo cómo estaba, de verdad? Cuéntame sin juzgarte. Recuerda: esto no reemplaza a tu médico.",
+   "subtipo": "pregunta",
+   "tipo_contenido": "nutricion",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20261230-S",
+   "fecha": "2026-12-30",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "¿Tiras comida? Este truco de congelador te ahorra y te nutre",
+   "gancho": "Tu congelador puede ser una despensa de buenas decisiones.",
+   "referencia_video_id": "ZZEgaDF2u-k",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270101-S",
+   "fecha": "2027-01-01",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "5 alimentos que ayudan a que tu intestino se mueva",
+   "gancho": "Tu intestino también tiene opinión sobre tu semana. Escúchalo con comida.",
+   "referencia_video_id": "8FT5rfUb4D8",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270101-R",
+   "fecha": "2027-01-01",
+   "hora": "12:00",
+   "tipo": "rostro",
+   "titulo": "Cuando el estrés del trabajo llega a tu cuerpo",
+   "gancho": "Tu cuerpo ya sabe que estás cansado mucho antes de que tu agenda lo admita.",
+   "ideas": [
+    "Mente, cuerpo y trabajo son un solo sistema, no tres cajones separados.",
+    "Una pausa consciente de cinco minutos también es productividad, no pérdida de tiempo.",
+    "Si hay síntomas que te preocupan, consulta a un profesional; esto no reemplaza al médico."
+   ],
+   "cierre": "En el programa abrimos esta conversación con equipos. Si te interesa, mira el enlace con calma.",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270103-S",
+   "fecha": "2027-01-03",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "conversion",
+   "titulo": "3 preguntas que me hacen siempre sobre el programa",
+   "gancho": "Hay tres preguntas que me llegan cada semana. Te las respondo con cariño y sin vender nada.",
+   "formato_conv": "Short de preguntas y respuestas, 55 s: Germancho responde ¿es para mi empresa?, ¿cuánto tiempo toma?, ¿y si mi equipo es escéptico?, con humor suave y sin prometer resultados. Cierre: Si te quedó otra duda, escríbela en comentarios o en el enlace.",
+   "referencia_video_id": "",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270104-S",
+   "fecha": "2027-01-04",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "¿Tu intestino va lento? Haz esto antes de preocuparte",
+   "gancho": "Antes de buscar soluciones raras, prueba lo más básico: agua, fibra y paciencia.",
+   "referencia_video_id": "bahDzHhfjGY",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270104-C",
+   "fecha": "2027-01-04",
+   "hora": "09:00",
+   "tipo": "comunidad",
+   "titulo": "Personaliza tu Germancho: ¿qué tema de salud quieres que aborde primero? A) Riñones e hígado B) Intestino y digestión C) Ansiedad y estrés D) Alacena y ahorro",
+   "subtipo": "encuesta",
+   "tipo_contenido": "nutricion",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270106-S",
+   "fecha": "2027-01-06",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "Hígado graso: 7 alimentos que lo cuidan y 5 que lo cansan",
+   "gancho": "Tu hígado no se queja. Trabaja callado hasta que ya no puede. Hoy lo escuchamos.",
+   "referencia_video_id": "q5g3wy6-mZM",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270108-S",
+   "fecha": "2027-01-08",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "5 señales silenciosas de tu hígado que no debes ignorar",
+   "gancho": "Algunas señales son tan suaves que las confundes con cansancio normal.",
+   "referencia_video_id": "cImoZwQ7imc",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270108-R",
+   "fecha": "2027-01-08",
+   "hora": "12:00",
+   "tipo": "rostro",
+   "titulo": "Una pregunta para tu próxima reunión de lunes",
+   "gancho": "Antes de abrir tu agenda el lunes, prueba una sola pregunta distinta con tu equipo.",
+   "ideas": [
+    "En vez de qué falta, pregunta qué te gustaría que saliera bien esta semana.",
+    "Esa pregunta cambia el tono de la conversación en menos de un minuto.",
+    "Anota lo que escuches; es información valiosa que casi nunca aparece en un informe."
+   ],
+   "cierre": "Si quieres más herramientas así para tu empresa, te dejo el enlace al Programa de Liderazgo Café con Propósito.",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270110-S",
+   "fecha": "2027-01-10",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "¿Cada cuánto revisas cómo está tu hígado? Casi nadie lo hace",
+   "gancho": "Revisas el celular veinte veces al día. ¿Y tu chequeo médico?",
+   "referencia_video_id": "cImoZwQ7imc",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270111-S",
+   "fecha": "2027-01-11",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "Qué le pasa a tu cuerpo si tomas cerveza todos los días",
+   "gancho": "No vengo a juzgar tu brindis. Vengo a contarte qué pasa por dentro.",
+   "referencia_video_id": "iEBdZqdiTZg",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270111-C",
+   "fecha": "2027-01-11",
+   "hora": "09:00",
+   "tipo": "comunidad",
+   "titulo": "Reto de la semana: durante 7 días, cambia una bebida azucarada por agua. Cuéntame en comentarios cómo va tu taza el día 3.",
+   "subtipo": "reto",
+   "tipo_contenido": "nutricion",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270113-S",
+   "fecha": "2027-01-13",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "¿Y si hoy cambias una cerveza por un vaso de agua?",
+   "gancho": "Un cambio mínimo, repetido, pesa más que una promesa de año nuevo.",
+   "referencia_video_id": "iEBdZqdiTZg",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270115-S",
+   "fecha": "2027-01-15",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "Analgésicos: lo que casi nadie te explica antes de tomarlos",
+   "gancho": "Todos tenemos uno en el cajón. Pocos sabemos qué hace de verdad.",
+   "referencia_video_id": "LQrtMZdmCck",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270115-R",
+   "fecha": "2027-01-15",
+   "hora": "12:00",
+   "tipo": "rostro",
+   "titulo": "Por qué empecé a trabajar con empresas",
+   "gancho": "Empecé con personas una a una y me di cuenta de algo: al volver a su trabajo, cambiaban poco porque su entorno seguía igual.",
+   "ideas": [
+    "Una persona puede cambiar, pero un equipo que cambia junto sostiene mejor el cambio.",
+    "Por eso llevé las conversaciones a las empresas, con el mismo espíritu de cafetería.",
+    "No vengo a arreglar a nadie; vengo a abrir un espacio donde cada quien se escuche."
+   ],
+   "cierre": "Si quieres que tu empresa viva esto, el enlace del programa está abajo. Con calma y sin promesas grandilocuentes.",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270117-S",
+   "fecha": "2027-01-17",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "conversion",
+   "titulo": "El reto de 5 minutos que damos en el programa",
+   "gancho": "Te regalo el mismo reto con el que arrancamos en las empresas. Dura menos que tu café.",
+   "formato_conv": "Short de reto, 40 s: Germancho muestra el ejercicio del cuaderno (escribir una cosa que sí controlas hoy) y lo conecta con el trabajo en equipo. Cierre: Si quieres este tipo de práctica para toda tu empresa, te dejo el enlace al programa.",
+   "referencia_video_id": "",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270118-S",
+   "fecha": "2027-01-18",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "3 preguntas antes de tomar una pastilla para el dolor",
+   "gancho": "Antes de tragar, pregúntate esto. Tu cuerpo te lo agradece.",
+   "referencia_video_id": "LQrtMZdmCck",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270118-C",
+   "fecha": "2027-01-18",
+   "hora": "09:00",
+   "tipo": "comunidad",
+   "titulo": "Si tu cuerpo pudiera dejarte una nota en la nevera, ¿qué crees que diría hoy? Te leo en comentarios.",
+   "subtipo": "pregunta",
+   "tipo_contenido": "nutricion",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270120-S",
+   "fecha": "2027-01-20",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "Esto le pasa a tu cuerpo si comes ajo por la noche",
+   "gancho": "Un ingrediente de cocina, una pregunta de la noche y una respuesta con matices.",
+   "referencia_video_id": "-BEd9eO85SA",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270122-S",
+   "fecha": "2027-01-22",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "Háblale así a tu estómago: 60 segundos para la ansiedad",
+   "gancho": "Tu estómago también se tensa cuando tú te tensas. Vamos a soltarlo juntos.",
+   "referencia_video_id": "L1I6B2Jc990",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270122-R",
+   "fecha": "2027-01-22",
+   "hora": "12:00",
+   "tipo": "rostro",
+   "titulo": "Tres señales de que tu equipo necesita una pausa",
+   "gancho": "Si tu equipo contesta rápido pero ya nadie propone nada, quizá no sea falta de ideas, sino falta de pausa.",
+   "ideas": [
+    "Primera señal: las reuniones se llenan de silencios incómodos o de acuerdos automáticos.",
+    "Segunda: se repiten los mismos conflictos con distintos nombres.",
+    "Tercera: la gente cumple, pero ya no pregunta ni sugiere."
+   ],
+   "cierre": "Si te reconoces en alguna, quizá el programa te sirva. Te dejo el enlace para que lo mires sin compromiso.",
+   "tipo_contenido": "conversion",
+   "nivel": "empresa",
+   "nota": "La graba Germán a cámara (60–90 s, vertical); la fábrica pone subtítulos, miniatura y CTA.",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270124-S",
+   "fecha": "2027-01-24",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "Habla así a tu cuerpo cuando te exiges de más",
+   "gancho": "Si le hablaras a tu cuerpo como le hablas a un amigo, ¿qué le dirías hoy?",
+   "referencia_video_id": "n7ex8ENZrDw",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270125-S",
+   "fecha": "2027-01-25",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "¿Cómo calmar la mente cuando la ansiedad aprieta?",
+   "gancho": "Cuando la cabeza va a mil, el primer paso no es pensar más. Es respirar mejor.",
+   "referencia_video_id": "ZC9dPIYu4kg",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270125-C",
+   "fecha": "2027-01-25",
+   "hora": "09:00",
+   "tipo": "comunidad",
+   "titulo": "Personaliza tu Germancho: ¿en qué formato prefieres mis Shorts? A) Con un solo consejo B) Con lista de 3 a 5 ítems C) Con una historia corta D) Con una pregunta que te haga pensar",
+   "subtipo": "encuesta",
+   "tipo_contenido": "nutricion",
+   "estado": "planificado"
+  },
+  {
+   "id": "soyintegral_es-20270127-S",
+   "fecha": "2027-01-27",
+   "hora": "12:00",
+   "tipo": "short",
+   "origen": "radar",
+   "serie": "",
+   "capitulo": "",
+   "titulo": "10 alimentos que no vuelves a comprar al saber cómo se hacen",
+   "gancho": "Mira la etiqueta. Hoy aprendes a leerla en 20 segundos.",
+   "referencia_video_id": "tg8e42sgZJs",
+   "tipo_contenido": "atraccion",
+   "nivel": "club",
+   "estado": "planificado"
+  }
+ ],
+ "proyeccion": {
+  "semanas": 10.3,
+  "largos": 0,
+  "shorts": 40,
+  "vivos": 0,
+  "horas_estimadas": 0,
+  "horas_de_largos": 0,
+  "horas_de_vivos": 0,
+  "subs_estimados": 851,
+  "supuestos": {
+   "vistas_largo_promedio": 700,
+   "retencion_largo": 0.35,
+   "minutos_largo": 12,
+   "espectadores_vivo_promedio": 35,
+   "minutos_vivo": 60,
+   "repeticion_vivo_vistas": 150,
+   "vistas_short_promedio": 3500,
+   "conversion_subs_short": 0.006,
+   "conversion_subs_largo": 0.03
+  },
+  "nota": "Estimación con supuestos conservadores; se recalibra cada semana con datos reales del tablero."
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "perfil": "soyintegral_es",
+ "n": 30,
+ "promedio": {
+  "brillo": 140,
+  "pct_oscuro": 22,
+  "pct_amarillo": 3,
+  "pct_piel": 13,
+  "pct_saturado": 19
+ },
+ "promedio_top10": {
+  "brillo": 138,
+  "pct_oscuro": 26,
+  "pct_amarillo": 2,
+  "pct_piel": 12,
+  "pct_saturado": 14
+ },
+ "lectura": {
+  "pct_miniaturas_oscuras": 20,
+  "pct_con_rostro_probable": 63,
+  "pct_con_amarillo": 63
+ },
+ "recomendacion": "Predomina fondo claro: la variante CLARA compite bien",
+ "ejemplos": [
+  {
+   "video_id": "zC-7_ccwBeo",
+   "titulo": "6 Bebidas para tener RIÑONES Sanos y Fuertes",
+   "vistas": 2428722,
+   "ratio": 330.9,
+   "miniatura": "https://i.ytimg.com/vi/zC-7_ccwBeo/maxresdefault.jpg",
+   "brillo": 178,
+   "pct_oscuro": 13,
+   "pct_amarillo": 4,
+   "pct_piel": 7,
+   "pct_saturado": 12
+  },
+  {
+   "video_id": "AHE7I0hNt-4",
+   "titulo": "12 Alimentos que DEBES Comprar Antes de que Acabe Octubre (y se Vacíe el Súper)",
+   "vistas": 1661196,
+   "ratio": 290.9,
+   "miniatura": "https://i.ytimg.com/vi/AHE7I0hNt-4/maxresdefault.jpg",
+   "brillo": 129,
+   "pct_oscuro": 16,
+   "pct_amarillo": 6,
+   "pct_piel": 10,
+   "pct_saturado": 22
+  },
+  {
+   "video_id": "2MS5JFqOaaE",
+   "titulo": "CACAHUATES: Esto Le Pasa a Tus RIÑONES Cuando Los Comes",
+   "vistas": 1290411,
+   "ratio": 476.2,
+   "miniatura": "https://i.ytimg.com/vi/2MS5JFqOaaE/maxresdefault.jpg",
+   "brillo": 150,
+   "pct_oscuro": 17,
+   "pct_amarillo": 2,
+   "pct_piel": 25,
+   "pct_saturado": 22
+  },
+  {
+   "video_id": "GDKj1e_mj_0",
+   "titulo": "12 Alimentos Sin Cocción Que Necesitarás Cuando Llegue la Guerra (Come Frío, Mantente Vivo)",
+   "vistas": 1260972,
+   "ratio": 135.3,
+   "miniatura": "https://i.ytimg.com/vi/GDKj1e_mj_0/maxresdefault.jpg",
+   "brillo": 90,
+   "pct_oscuro": 35,
+   "pct_amarillo": 6,
+   "pct_piel": 27,
+   "pct_saturado": 8
+  },
+  {
+   "video_id": "g3PCX_J71Mw",
+   "titulo": "Qué Le Pasa a Tu Cuerpo si Tomas Tadalafilo Todos los Días Durante 6 Meses",
+   "vistas": 1181067,
+   "ratio": 75.2,
+   "miniatura": "https://i.ytimg.com/vi/g3PCX_J71Mw/maxresdefault.jpg",
+   "brillo": 56,
+   "pct_oscuro": 72,
+   "pct_amarillo": 0,
+   "pct_piel": 6,
+   "pct_saturado": 10
+  },
+  {
+   "video_id": "Y21yxp3qs9M",
+   "titulo": "INFARTO | ¿Tu cuerpo te está avisando? Estas 5 SEÑALES lo dicen",
+   "vistas": 1036069,
+   "ratio": 318.8,
+   "miniatura": "https://i.ytimg.com/vi/Y21yxp3qs9M/maxresdefault.jpg",
+   "brillo": 72,
+   "pct_oscuro": 64,
+   "pct_amarillo": 0,
+   "pct_piel": 12,
+   "pct_saturado": 10
+  },
+  {
+   "video_id": "ZxScpWviwvo",
+   "titulo": "Cada Droga de la Calle y Sus Efectos, Explicada",
+   "vistas": 883387,
+   "ratio": 109.9,
+   "miniatura": "https://i.ytimg.com/vi/ZxScpWviwvo/maxresdefault.jpg",
+   "brillo": 167,
+   "pct_oscuro": 16,
+   "pct_amarillo": 1,
+   "pct_piel": 5,
+   "pct_saturado": 16
+  },
+  {
+   "video_id": "haSDtRxOxuI",
+   "titulo": "¿Qué le pasa a tu cuerpo si dejas el pan y el azúcar durante 14 días?",
+   "vistas": 830105,
+   "ratio": 222.5,
+   "miniatura": "https://i.ytimg.com/vi/haSDtRxOxuI/maxresdefault.jpg",
+   "brillo": 162,
+   "pct_oscuro": 18,
+   "pct_amarillo": 2,
+   "pct_piel": 13,
+   "pct_saturado": 25
+  },
+  {
+   "video_id": "hPBrwFn5-fU",
+   "titulo": "La Grasa Visceral Odia Este Hábito Matutino (Empieza Mañana Mismo)",
+   "vistas": 750965,
+   "ratio": 32.8,
+   "miniatura": "https://i.ytimg.com/vi/hPBrwFn5-fU/maxresdefault.jpg",
+   "brillo": 183,
+   "pct_oscuro": 6,
+   "pct_amarillo": 0,
+   "pct_piel": 3,
+   "pct_saturado": 7
+  },
+  {
+   "video_id": "jjYtqNQq82A",
+   "titulo": "Cada Dolor de Cabeza Explicado en 15 Minutos: Dónde Nace Cada Uno y Qué lo Dispara",
+   "vistas": 571660,
+   "ratio": 78.1,
+   "miniatura": "https://i.ytimg.com/vi/jjYtqNQq82A/maxresdefault.jpg",
+   "brillo": 191,
+   "pct_oscuro": 5,
+   "pct_amarillo": 1,
+   "pct_piel": 7,
+   "pct_saturado": 12
+  }
+ ]
+}

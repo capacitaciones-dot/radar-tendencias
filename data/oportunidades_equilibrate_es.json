@@ -1,0 +1,383 @@
+{
+ "perfil": "equilibrate_es",
+ "canal": "Equilíbrate · Amor",
+ "generado": "2026-12-03T10:20:25",
+ "videos_leidos": 35,
+ "comentarios_leidos": 1095,
+ "temas": [
+  {
+   "tema": "Silencio y contacto cero tras una ruptura: ¿sirve o es abandono?",
+   "menciones": 20,
+   "cita": "Crei que nos dabamos un tiempo para pensar pero el ya esta con otra",
+   "origen": "viral",
+   "titulo": "¿Contacto cero o silencio que duele? La diferencia",
+   "gancho": "Tu silencio puede ser cierre o puede ser espera disfrazada. Tu taza lo sabe.",
+   "reto": "Escribe en tu cuaderno: ¿callo para sanar o para que me busquen? Responde con una frase.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Ser elegida sin miedo: no ser la única que siente y sostiene el vínculo",
+   "menciones": 12,
+   "cita": "Merezco a alguien que me elija sin miedo",
+   "origen": "viral",
+   "titulo": "Si solo tú sostienes el vínculo, no es un vínculo",
+   "gancho": "Cuando solo uno carga la taza, el café se enfría rápido.",
+   "reto": "Anota tres veces esta semana en que tú diste el primer paso. ¿Y la otra persona?",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Traición y abandono: sanar sin volver al mismo lugar",
+   "menciones": 8,
+   "cita": "Tras una traición decidí que no iba a volver allí",
+   "origen": "viral",
+   "titulo": "Cómo soltar una traición sin volver a buscarla",
+   "gancho": "No es orgullo irte de donde te rompieron. Es no repetir el mismo trago amargo.",
+   "reto": "Escribe una carta que no vas a enviar. Tres líneas. Guárdala en el cuaderno.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Soltar el apego: quiero soltar pero a la vez no quiero",
+   "menciones": 7,
+   "cita": "Quiero soltar y a la vez no quiero, pero ya me cansé de sufrir",
+   "origen": "viral",
+   "titulo": "Quieres soltar pero no quieres: esto te pasa",
+   "gancho": "Soltar no es un clic. Es bajar una escalera, un escalón por día.",
+   "reto": "Hoy no revises su perfil por 24 horas. Marca el día en tu cuaderno.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Amor propio y estar sola sin sentirte incompleta",
+   "menciones": 12,
+   "cita": "No necesitamos tener a alguien a nuestro lado para ser feliz",
+   "origen": "viral",
+   "titulo": "Estar sola no es estar incompleta",
+   "gancho": "Puedes disfrutar tu café sin que nadie te lo sirva. Y también puedes querer compañía.",
+   "reto": "Hoy sírvete tu café favorito como si fuera una cita contigo. Cinco minutos.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Dejar de agradar a los demás para sentirte bien",
+   "menciones": 5,
+   "cita": "Vivía pensando en agradar a los demás para sentirme bien",
+   "origen": "viral",
+   "titulo": "Dejé de agradar a todos y esto pasó",
+   "gancho": "Si tu paz depende del aplauso ajeno, tu taza siempre estará vacía.",
+   "reto": "Di un no pequeño hoy, sin explicación larga. Anota cómo te sentiste.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Insistir y presionar a quien no te quiere: falta de amor propio",
+   "menciones": 4,
+   "cita": "Si una persona no te ama debes dejarla en paz",
+   "origen": "viral",
+   "titulo": "Insistir no es amar: es miedo a quedarte contigo",
+   "gancho": "Quien persigue una respuesta ya la tiene. Solo falta aceptarla.",
+   "reto": "Pregúntate: ¿qué es lo que realmente temo si me quedo en silencio? Una línea.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Dolor de ver que la otra persona ya siguió con su vida",
+   "menciones": 4,
+   "cita": "Ya esta con otra, soy la unica pensando y sintiendo",
+   "origen": "viral",
+   "titulo": "Él ya siguió adelante y tú sigues aquí: ¿qué haces?",
+   "gancho": "No compares tu duelo con su prisa. Cada quien sana en su propia taza.",
+   "reto": "Escribe tres cosas que haces tú hoy que él no puede quitarte. Léelas en voz alta.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Mujer fuerte: cómo se construye después de tanto conflicto",
+   "menciones": 10,
+   "cita": "Tuve muchos conflictos, fue mi evolución, vivo sola y soy feliz",
+   "origen": "viral",
+   "titulo": "No naciste fuerte: te hiciste. Y está bien",
+   "gancho": "La fuerza no es no llorar. Es volver a servirte el café cada mañana.",
+   "reto": "Escribe una cosa que hoy haces mejor que hace un año. Solo una.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Familia elegida vs familia de sangre: dónde está el amor de verdad",
+   "menciones": 9,
+   "cita": "¿La familia de verdad es la de la sangre o la que uno se gana con cariño?",
+   "origen": "ambos",
+   "titulo": "¿Familia de sangre o la que eliges?",
+   "gancho": "La sangre te da apellido. El cariño te da hogar. ¿Cuál te sostuvo a ti?",
+   "reto": "Nombra a una persona que fue familia sin serlo. Escríbele un mensaje de dos líneas.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Límites con los hijos: no dar todo, conservar tu espacio y tu independencia",
+   "menciones": 18,
+   "cita": "Debemos pensar en nosotros mismos y conservar nuestro espacio",
+   "origen": "viral",
+   "titulo": "Amar a tus hijos sin entregarte entera",
+   "gancho": "Poner un límite no es egoísmo. Es no vaciar tu taza para llenar la de otros.",
+   "reto": "Hoy dedica 10 minutos solo a ti, sin que nadie te los pida. Anótalo.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Cuando te sientes usada o sirvienta por la propia familia",
+   "menciones": 4,
+   "cita": "Muchos hijos utilizan a sus padres como sirvientes",
+   "origen": "viral",
+   "titulo": "Cuando en casa solo te buscan para servir",
+   "gancho": "Dar sin que te vean también cansa. Y está bien decir que ya cansa.",
+   "reto": "Pide hoy una ayuda concreta en casa con una sola frase clara.",
+   "formato": "short",
+   "urgencia": "baja"
+  }
+ ],
+ "objeciones_a_la_oferta": [
+  "Quiero soltar pero una parte de mí no quiere",
+  "Si dejo de escribirle, ya no me va a buscar nunca",
+  "El duelo es muy largo y no siento que avance",
+  "Si pongo límites van a pensar que soy egoísta o mala",
+  "Ya es muy tarde para cambiar, apenas escucho este mensaje",
+  "Me da miedo quedarme sola si dejo de agradar a todos"
+ ],
+ "respuestas_sugeridas": [
+  {
+   "a": "Quiero soltar pero no quiero / ya me cansé de sufrir",
+   "respuesta": "Querer y no querer a la vez es humano. No sueltes todo hoy: suelta un gesto, como no mirar su perfil. Un escalón. Mañana otro."
+  },
+  {
+   "a": "Él ya está con otra y yo sigo pensando y sintiendo",
+   "respuesta": "Duele comparar tiempos. Tu duelo no tiene fecha ni competencia. Hoy cuídate a ti: agua, cuaderno, un café sin prisa. Tú sigues aquí contigo."
+  },
+  {
+   "a": "Merezco a alguien que me elija sin miedo",
+   "respuesta": "Y empieza por elegirte tú sin miedo. Hoy anota una cosa que elegiste por ti. El amor empieza por no abandonarte."
+  },
+  {
+   "a": "Son 2 años o 6 años de silencio y todavía me duele recordar",
+   "respuesta": "Recordar no es recaer. Puede doler y estar en paz a la vez. Respira, agradece lo aprendido y vuelve a tu taza. Estás más lejos de lo que crees."
+  },
+  {
+   "a": "Soy esa mujer fuerte, la vida me hizo así",
+   "respuesta": "Qué bonito reconocerlo. Hoy regálate un momento de calma sin demostrar nada. La fuerza también descansa. ¿Qué te agradeces hoy?"
+  }
+ ],
+ "fuentes": [
+  {
+   "origen": "viral",
+   "video_id": "JJ4VYVYzxHw",
+   "titulo": "SI AMBOS DEJAN DE CONTACTARSE, ESTO TERMINARÁ PASANDO | Gabriel Rolon",
+   "n": 95
+  },
+  {
+   "origen": "viral",
+   "video_id": "qFtokbT3G3E",
+   "titulo": "NO SUFRAS POR NADIE: Aprende a Soltar el Apego y Recupera Tu Paz | Estoicismo ",
+   "n": 14
+  },
+  {
+   "origen": "viral",
+   "video_id": "TqSawW52wuA",
+   "titulo": "EL DÍA QUE APRENDAS A VALORARTE, TODO COMENZARÁ A CAMBIAR | Yokoi Kenji",
+   "n": 23
+  },
+  {
+   "origen": "viral",
+   "video_id": "KP6bAN7Nio4",
+   "titulo": "7 cosas que nunca debes darles a tus hijos en vida — Schopenhauer (Lee Nikita)",
+   "n": 56
+  },
+  {
+   "origen": "viral",
+   "video_id": "4aKJoCq-w1M",
+   "titulo": "SOLO EL 1% DE LAS PERSONAS SIGUE ESTA REGLA MATUTINA | Yokoi Kenji",
+   "n": 16
+  },
+  {
+   "origen": "viral",
+   "video_id": "CFLbXmb-bOs",
+   "titulo": "Cómo Convertirte en una Mujer Poderosa | Domina Tu Mente y Conoce Tu Valor",
+   "n": 20
+  },
+  {
+   "origen": "viral",
+   "video_id": "2ans_R6FP3k",
+   "titulo": "ASÍ VIVE UNA MUJER FUERTE | 15 Reglas de Amor Propio, Respeto y Poder || SHI HANG YI",
+   "n": 80
+  },
+  {
+   "origen": "viral",
+   "video_id": "TXUsVf7FdVc",
+   "titulo": "Cómo la Fe en Dios Puede Hacerte Más Fuerte Mentalmente - Reflexión Cristiana",
+   "n": 76
+  },
+  {
+   "origen": "viral",
+   "video_id": "GRZRy7wB0-U",
+   "titulo": "¡Nadie soportaba a los 3 hijos del CEO hasta que ella se volvió su madrastra!  | Completo en español",
+   "n": 96
+  },
+  {
+   "origen": "viral",
+   "video_id": "wha1gcd7lls",
+   "titulo": "\"No quiero morir sola... le dejo todo\", dijo la anciana a la joven madre que buscaba trabajo",
+   "n": 98
+  },
+  {
+   "origen": "viral",
+   "video_id": "qmGwq01XOVo",
+   "titulo": "No Pienses Tanto, Solo Confía en Dios - Reflexión Cristiana",
+   "n": 100
+  },
+  {
+   "origen": "viral",
+   "video_id": "hacu0f2f0PA",
+   "titulo": "VÍCTOR KÜPPERS ❤️ | Amor Propio, Actitud Positiva y Motivación",
+   "n": 4
+  },
+  {
+   "origen": "viral",
+   "video_id": "mIPo6s6hyuI",
+   "titulo": "NUNCA MÁS VUELVAS A QUEDARTE SIN DINERO APRENDE A HACER LO BÁSICO Y CAMBIA TU VIDA | Yokoi Kenji",
+   "n": 28
+  },
+  {
+   "origen": "viral",
+   "video_id": "DZ-AjMnbIHQ",
+   "titulo": "7 COSAS QUE NUNCA DEBES DAR A TUS HIJOS MIENTRAS ESTÉS VIVO — OMAR KHAYYAM",
+   "n": 72
+  },
+  {
+   "origen": "viral",
+   "video_id": "t0832pw9bfk",
+   "titulo": "¡Desperté 10 Años Después y Mi Rival de la Escuela Era Mi Esposo Mafioso! | Completo en español",
+   "n": 37
+  },
+  {
+   "origen": "viral",
+   "video_id": "F54TF2JNMLg",
+   "titulo": "Cambié mi dirección antes de mudarme con mi hijo… y el banquero descubrió algo increíble",
+   "n": 98
+  },
+  {
+   "origen": "viral",
+   "video_id": "hLuMuCYGbGA",
+   "titulo": "Tu Corazón Cambia Cuando Aprendes a Agradecer a Dios Aun Cuando NADA Va Bien - Reflexión Cristiana",
+   "n": 71
+  },
+  {
+   "origen": "viral",
+   "video_id": "M792ZNlLS2A",
+   "titulo": "Esa Persona Hará El Próximo Movimiento, No Quiere Dejarte Ir | Gabriel Rolón",
+   "n": 43
+  },
+  {
+   "origen": "viral",
+   "video_id": "5aDQNvuI4GQ",
+   "titulo": "NO TE RINDAS, MANTÉN LA CONSTANCIA, CONCÉNTRATE Y RECONSTRÚYETE A TI MISMO | Yokoi Kenji",
+   "n": 1
+  },
+  {
+   "origen": "viral",
+   "video_id": "iPQcHXKjwws",
+   "titulo": "Solo iba a ser su esposa un mes, pero él llevaba diez años esperándome | Completo en español",
+   "n": 67
+  },
+  {
+   "origen": "propio",
+   "video_id": "vuFHWg2gM7U",
+   "titulo": "Si ninguno escribe, esto es lo que queda #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "6JzSLVAjv1Q",
+   "titulo": "Un emperador levantó el Taj Mahal y acabó mirándolo preso #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "v5mOP63EWMo",
+   "titulo": "Harvard siguió a miles de hombres 80 años y halló esto #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "BmiITINR--U",
+   "titulo": "Un médico bebió un vaso de bacterias a propósito… y ganó #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "zrjPuefR68Q",
+   "titulo": "Te rompieron el corazón… y no es una forma de hablar ❤️‍🩹 #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "B04W_wsvtHU",
+   "titulo": "Qué le pasa a tu cuerpo cuando te ROMPEN el corazón (minuto a minuto)",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "AsNLl0q59mc",
+   "titulo": "Un cafetero dio nombre a Lloyd's sin vender un seguro #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "mKZcd7GdyGA",
+   "titulo": "Si ninguno escribe primero, esto es lo que pasa #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "TmnHmdzcT-k",
+   "titulo": "Si ninguno escribe, esto termina pasando #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "-C3DdfO9oWo",
+   "titulo": "3 señales de que extrañas a alguien que nunca existió #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "v7Z_RsHLA_E",
+   "titulo": "Antes de responder, pide 5 minutos y corta la pelea #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "2i3vHEnqLH4",
+   "titulo": "Lo que tu pareja dice vs. lo que quiere decir #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "CQDq0pmEWCk",
+   "titulo": "Si te sabes la pelea de memoria, no es por eso #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "45QtUJ3sDPY",
+   "titulo": "Anota 3 cosas que se repiten en tus relaciones #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "VEL8VV-VuEA",
+   "titulo": "3 «normales» de tu infancia que marcan cómo amas hoy #shorts",
+   "n": 0
+  }
+ ]
+}

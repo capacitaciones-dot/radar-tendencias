@@ -1,0 +1,74 @@
+{
+ "perfil": "mitribu_en",
+ "n": 4,
+ "promedio": {
+  "brillo": 51,
+  "pct_oscuro": 73,
+  "pct_amarillo": 0,
+  "pct_piel": 6,
+  "pct_saturado": 0
+ },
+ "promedio_top10": {
+  "brillo": 51,
+  "pct_oscuro": 73,
+  "pct_amarillo": 0,
+  "pct_piel": 6,
+  "pct_saturado": 0
+ },
+ "lectura": {
+  "pct_miniaturas_oscuras": 100,
+  "pct_con_rostro_probable": 25,
+  "pct_con_amarillo": 0
+ },
+ "recomendacion": "Mixto: probar clara y oscura con 'Prueba y compara'",
+ "ejemplos": [
+  {
+   "video_id": "ZhyhabiVhkw",
+   "titulo": "You’re Running Out of Something Money Can’t Buy. ⏳ #shorts",
+   "vistas": 3201455,
+   "ratio": 47.2,
+   "miniatura": "https://i.ytimg.com/vi/ZhyhabiVhkw/maxresdefault.jpg",
+   "brillo": 23,
+   "pct_oscuro": 87,
+   "pct_amarillo": 0,
+   "pct_piel": 0,
+   "pct_saturado": 0
+  },
+  {
+   "video_id": "DU8ihsNyqsU",
+   "titulo": "How to Make Money with AI in 2026",
+   "vistas": 121777,
+   "ratio": 39.0,
+   "miniatura": "https://i.ytimg.com/vi/DU8ihsNyqsU/maxresdefault.jpg",
+   "brillo": 30,
+   "pct_oscuro": 87,
+   "pct_amarillo": 0,
+   "pct_piel": 11,
+   "pct_saturado": 1
+  },
+  {
+   "video_id": "jqnZRMDyWbs",
+   "titulo": "☺️😜Wait for end🙈😆 #money #comedy #mistakes #blind #smile",
+   "vistas": 28812,
+   "ratio": 28.0,
+   "miniatura": "https://i.ytimg.com/vi/jqnZRMDyWbs/maxresdefault.jpg",
+   "brillo": 80,
+   "pct_oscuro": 56,
+   "pct_amarillo": 0,
+   "pct_piel": 6,
+   "pct_saturado": 1
+  },
+  {
+   "video_id": "LORlgjGpcLI",
+   "titulo": "😆Wait for end😂😜 #drinking #comedy #jokesvideo #money",
+   "vistas": 27731,
+   "ratio": 26.9,
+   "miniatura": "https://i.ytimg.com/vi/LORlgjGpcLI/maxresdefault.jpg",
+   "brillo": 70,
+   "pct_oscuro": 62,
+   "pct_amarillo": 0,
+   "pct_piel": 6,
+   "pct_saturado": 0
+  }
+ ]
+}
