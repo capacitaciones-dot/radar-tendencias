@@ -1,0 +1,99 @@
+{
+ "titulo": "Darwin hizo una lista para casarse y un perro opinó",
+ "titulos_alternativos": [
+  "Un científico pesó el amor en dos columnas y el perro perdió",
+  "Darwin comparó a su futura esposa con un perro en una lista"
+ ],
+ "descripcion": "En 1838, Charles Darwin, soltero y de unos 29 años, escribió dos columnas: casarse y no casarse. Hasta mencionó a su perro. Esta es la historia de esa lista y de cómo terminó.\nFuente: Darwin Correspondence Project (Universidad de Cambridge), notas sobre el matrimonio de 1838.\nPara decidir en el amor, ¿lista de pros y contras o corazón? Te leo.",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#amor",
+  "#pareja",
+  "#amorpropio",
+  "#relaciones"
+ ],
+ "miniatura": {
+  "texto": "LISTA PARA CASARSE",
+  "emocion": "sorpresa",
+  "objeto": "cuaderno con dos columnas",
+  "pose": "letrero"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Un científico hizo una lista de pros y contras para casarse… y metió a su perro en la comparación.",
+   "emocion": "sorpresa",
+   "objeto": "cuaderno abierto",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise holding an open notebook with two columns, warm cafe background",
+   "broll": "old notebook pen",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que en 1838, en Inglaterra, vivía un hombre soltero de unos veintinueve años. Se llamaba Charles Darwin. Sí, el de la evolución.",
+   "emocion": "curiosidad",
+   "objeto": "taza de café",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista waving, holding a coffee cup, Victorian English study in the background",
+   "broll": "English countryside house",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Cuentan que tomó una hoja y la partió en dos columnas: casarse y no casarse. En la primera anotó tener una compañera constante. Y, entre bromas, que eso era mejor que tener un perro.",
+   "emocion": "diversión",
+   "objeto": "hoja con dos columnas",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign showing a paper split into two columns, small dog sitting beside him",
+   "broll": "Victorian handwritten letter",
+   "segundos": 15
+  },
+  {
+   "n": 4,
+   "texto": "En la otra columna puso los contras: perder el tiempo y tener menos dinero para comprar libros. Imagínalo ahí, con la pluma en la mano, haciendo cuentas como quien prepara un experimento.",
+   "emocion": "duda",
+   "objeto": "pluma y libros",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon barista slouching with a bored thoughtful face, quill pen and stack of books on a table",
+   "broll": "old notebook pen",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Y entonces, al final de la hoja, escribió tres veces la palabra casarse. Y cerró con Q.E.D., que en latín quiere decir: lo que había que demostrar. En enero de 1839 se casó con su prima Emma Wedgwood. Tuvieron diez hijos.",
+   "emocion": "sorpresa",
+   "objeto": "hoja con la palabra casarse",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with arms wide open in delight, paper with a word written three times floating beside him",
+   "broll": "Victorian handwritten letter",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Puedes hacer la lista completa y aun así descubrir que lo que decide es con quién quieres compartir la mesa. Para decidir en el amor, ¿lista de pros y contras o corazón? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "mesa con dos tazas",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with two coffee cups on a small table, warm light, inviting smile",
+   "broll": "English countryside house",
+   "segundos": 12
+  }
+ ],
+ "pregunta_final": "Para decidir en el amor, ¿lista de pros y contras o corazón?",
+ "reto_de_hoy": "Para decidir en el amor, ¿lista de pros y contras o corazón?",
+ "ganchos_alternativos": [
+  "Antes de casarse, Darwin escribió una lista y dijo que su pareja sería mejor que un perro.",
+  "Un genio pesó el matrimonio en dos columnas, como si fuera un experimento. Mira cómo terminó.",
+  "En 1838, un hombre dudaba si casarse, y su solución fue una hoja con dos columnas."
+ ],
+ "palabras": 188,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "amor-darwinhizounalistaparaca",
+ "visual": "broll"
+}

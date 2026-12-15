@@ -478,8 +478,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzk3P6sjV4h3S3cdXMLf\"}",
-   "producido_en": "2026-12-14T01:22:38"
+   "resultado": "error: RuntimeError: ElevenLabs 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and a",
+   "producido_en": "2026-12-15T11:15:50"
   },
   {
    "id": "soyintegral_es-20261207-C",
@@ -507,8 +507,8 @@
    "visual": "broll",
    "estado": "error",
    "produccion_id": "",
-   "resultado": "error: RuntimeError: Claude 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzk3SQ4cbcM8jMy3o7Tc\"}",
-   "producido_en": "2026-12-14T01:22:39"
+   "resultado": "error: RuntimeError: ElevenLabs 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and a",
+   "producido_en": "2026-12-15T11:16:16"
   },
   {
    "id": "soyintegral_es-20261211-S",
@@ -523,7 +523,10 @@
    "referencia_video_id": "AHE7I0hNt-4",
    "tipo_contenido": "atraccion",
    "nivel": "club",
-   "estado": "planificado"
+   "estado": "error",
+   "produccion_id": "",
+   "resultado": "error: RuntimeError: ElevenLabs 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and a",
+   "producido_en": "2026-12-15T11:17:20"
   },
   {
    "id": "soyintegral_es-20261211-R",

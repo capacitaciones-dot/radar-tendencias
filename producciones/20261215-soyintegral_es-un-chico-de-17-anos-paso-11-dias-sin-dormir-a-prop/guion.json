@@ -1,0 +1,99 @@
+{
+ "titulo": "Un chico de 17 años pasó 11 días sin dormir a propósito",
+ "titulos_alternativos": [
+  "Un estudiante dejó el sueño a un lado por una feria de ciencias",
+  "Un adolescente aguantó 264 horas despierto… y luego pasó esto"
+ ],
+ "descripcion": "Entre diciembre de 1963 y enero de 1964, Randy Gardner, de 17 años, decidió pasar un proyecto de feria de ciencias sin dormir, con un investigador de Stanford mirando de cerca. Muchos esperaban lo peor. Lo que pasó después no era lo que todos imaginaban.\nFuente: William Dement, The Promise of Sleep (1999); Stanford Medicine.\n¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#sueño",
+  "#salud",
+  "#bienestar",
+  "#descanso"
+ ],
+ "miniatura": {
+  "texto": "11 DÍAS SIN DORMIR",
+  "emocion": "sorpresa",
+  "objeto": "reloj despertador",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Un chico de 17 años pasó once días sin dormir. Y los científicos miraban.",
+   "emocion": "sorpresa",
+   "objeto": "taza de café",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise next to a giant alarm clock at night, warm colors",
+   "broll": "alarm clock night",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que entre diciembre de 1963 y enero de 1964, en San Diego, California, un estudiante llamado Randy Gardner tuvo una idea para su feria de ciencias: no dormir. Nada. Durante días.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno",
+   "pose": "senalando",
+   "prompt_visual": "barista character pointing at a 1960s San Diego map and a school science fair poster, retro style",
+   "broll": "1960s science fair",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Sus amigos Bruce McAllister y Joe Marciano lo ayudaron a mantenerse despierto. Y pronto se sumó William Dement, un investigador del sueño de Stanford, para observarlo de cerca.",
+   "emocion": "asombro",
+   "objeto": "cuaderno de notas",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "barista character with open arms between three teenagers and a scientist with a notebook, 1960s bedroom",
+   "broll": "1960s sleep laboratory",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Pasaron las horas, y luego los días. Randy empezó a tener problemas de memoria, de concentración y de humor. Cuentan que mucha gente esperaba que, tarde o temprano, su mente se rompiera.",
+   "emocion": "tensión",
+   "objeto": "reloj",
+   "pose": "aburrido",
+   "prompt_visual": "tired barista character with heavy eyelids staring at a wall clock, dim night light, tense mood",
+   "broll": "sleepless night bed",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Aguantó 264 horas. Unos once días. Y cuando por fin se acostó, durmió cerca de 14 horas y 40 minutos. Nada más.",
+   "emocion": "alivio",
+   "objeto": "cama",
+   "pose": "triste_acostado",
+   "prompt_visual": "barista character lying peacefully in bed with a sleeping smile, soft morning light, cozy blanket",
+   "broll": "person sleeping peacefully",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Después volvió a un ritmo normal. No tuvo que devolver las horas una por una. Eso sí: Dement desaconsejó repetirlo. Si duermes mal seguido, habla con un profesional. Entonces, ¿dormir es una necesidad o un hábito que se puede entrenar? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "barista character sitting on a stool holding a coffee cup, calm and warm, cozy cafe background",
+   "broll": "morning coffee cup",
+   "segundos": 16
+  }
+ ],
+ "pregunta_final": "¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "reto_de_hoy": "¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "ganchos_alternativos": [
+  "Once días sin pegar el ojo. Y el que miraba era un científico de Stanford.",
+  "Cuentan que un chico de 17 años apostó por no dormir… y los expertos esperaban lo peor.",
+  "264 horas despierto. Un adolescente, una feria de ciencias y un cronómetro que no paraba."
+ ],
+ "palabras": 175,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-unestudiantepaso11diassi",
+ "visual": "broll"
+}

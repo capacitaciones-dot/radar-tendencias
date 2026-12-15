@@ -1,0 +1,118 @@
+{
+ "titulo": "Cuando dejas de huir de tu herida, vuelves a ti",
+ "titulos_alternativos": [
+  "Cuando miras lo que duele, recuperas tu paz",
+  "La herida que no ves manda en cómo amas"
+ ],
+ "descripcion": "Hay heridas que no se ven, pero deciden cómo amas, cómo reaccionas y cómo te hablas. Germancho te muestra por dónde empezar a volver a ti, sin recetas mágicas. Si lo sientes pesado, consultar a un profesional también es amor propio. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#amorpropio",
+  "#heridasemocionales",
+  "#sanar",
+  "#pazinterior",
+  "#relaciones",
+  "#crecimientopersonal",
+  "#germancho",
+  "#equilibrate"
+ ],
+ "miniatura": {
+  "texto": "SANA TU HERIDA",
+  "emocion": "tristeza",
+  "objeto": "taza de café",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Sonríes, todo bien... y aun así hay una herida que todavía decide cómo amas.",
+   "emocion": "tristeza",
+   "objeto": "taza de café",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon character lying down sadly beside a steaming coffee cup, soft warm light",
+   "broll": "woman looking window sad",
+   "segundos": 6
+  },
+  {
+   "n": 2,
+   "texto": "Tú dices que ya lo superaste. Pero cuando alguien tarda en responderte, algo adentro se aprieta. Eso no es exageración: es una herida que sigue abierta.",
+   "emocion": "sorpresa",
+   "objeto": "teléfono",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a phone with a worried expression, simple background",
+   "broll": "waiting phone message",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Primero, deja de negarla. Ponerle nombre no te debilita. Es como encender la luz de una casa donde llevas años tropezando.",
+   "emocion": "alegria",
+   "objeto": "lámpara",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character with open arms next to a glowing lamp in a dark room",
+   "broll": "lamp turning on",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Segundo, mira de dónde viene. Lo que viviste de niña o de niño, en tu casa o en tus primeros vínculos, dejó un guion. Hoy lo repites sin darte cuenta.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching over an open notebook, thoughtful mood",
+   "broll": "writing notebook coffee",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Y ese guion se nota en tus vínculos: cedes de más, te callas, o te vas antes de que te dejen. No eres difícil. Aprendiste a protegerte.",
+   "emocion": "tristeza",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character sitting on a staircase, hugging knees, muted colors",
+   "broll": "couple distance sofa",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Tercero, trátate con la paciencia que le darías a alguien que quieres. Respira, escríbelo, cuéntaselo a alguien de confianza. Y si pesa mucho, busca un profesional: también es amor propio.",
+   "emocion": "alegria",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character on a stool holding a warm cup, calm smile, soft glow",
+   "broll": "hands holding warm cup",
+   "segundos": 11
+  },
+  {
+   "n": 7,
+   "texto": "Sanar no es que nunca más duela. Es que la herida deje de manejar tu vida, y vuelvas a elegir desde la calma. El amor empieza por no abandonarte.",
+   "emocion": "alegria",
+   "objeto": "corazón",
+   "pose": "cambio",
+   "prompt_visual": "cartoon character placing a hand over a heart symbol, peaceful expression, warm tones",
+   "broll": "hand on chest calm",
+   "segundos": 9
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: en tu cuaderno, escribe una frase que empiece con «Me duele cuando...» y léela en voz alta, sin juzgarte. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign next to an open notebook and pen, encouraging smile",
+   "broll": "writing journal morning",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "En tu cuaderno escribe una frase que empiece con «Me duele cuando...» y léela en voz alta, sin juzgarte.",
+ "ganchos_alternativos": [
+  "¿Y si eso que llamas «mi forma de ser» en realidad es una herida que nunca terminó de cerrar?",
+  "Dices que ya lo superaste, pero tu cuerpo todavía se tensa cuando alguien te deja en visto. Esa contradicción tiene nombre: herida abierta.",
+  "Me tomó años entender que no era mala en el amor: tenía una herida que sentía la cercanía como peligro."
+ ],
+ "palabras": 204,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

@@ -1,0 +1,108 @@
+{
+ "titulo": "5 hábitos de sueño que debes arreglar antes de que acabe octubre",
+ "titulos_alternativos": [
+  "5 cosas de tu cuerpo que debes cuidar antes de que acabe el año",
+  "5 hábitos que debes arreglar hoy (y tu cuerpo te lo va a cobrar)"
+ ],
+ "descripcion": "Octubre se acaba y tu cuerpo llega cansado al cierre de año. Cinco hábitos de sueño, estrés y energía que puedes ordenar esta semana, sin complicarte. Con la mirada de Germancho, el Barista del Ser. Haz el reto de hoy y cuéntame cómo te fue en los comentarios.",
+ "hashtags": [
+  "#salud",
+  "#sueño",
+  "#habitos",
+  "#bienestar",
+  "#estres",
+  "#cuerpoymente",
+  "#germancho",
+  "#soyintegral"
+ ],
+ "miniatura": {
+  "texto": "ANTES DE NOVIEMBRE",
+  "emocion": "miedo",
+  "objeto": "taza de café con reloj de arena",
+  "pose": "letrero"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Octubre se está acabando, y tu cuerpo ya viene arrastrando el año. Quedan cinco hábitos que puedes ordenar antes del 1 de noviembre. Y no es para que vivas con miedo: es para que te adelantes.",
+   "emocion": "miedo",
+   "objeto": "calendario con octubre casi terminado",
+   "pose": "letrero",
+   "prompt_visual": "calendar showing end of October, urgent warm red and yellow tones",
+   "broll": "calendar pages turning",
+   "segundos": 10
+  },
+  {
+   "n": 2,
+   "texto": "Ahora viene el cierre de año: más trabajo, más pendientes, más cena tarde. Si tu rutina ya cojea, diciembre la tumba. Por eso hoy toca ajustar la taza antes de que se desborde.",
+   "emocion": "sorpresa",
+   "objeto": "taza a punto de desbordarse",
+   "pose": "senalando",
+   "prompt_visual": "overflowing coffee cup on desk, end-of-year workload",
+   "broll": "busy office end of year",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Uno: hora fija para dormir. Tu cuerpo ama la costumbre. Si te acuestas cada noche a una hora distinta, tu reloj interno vive de turista.",
+   "emocion": "alegria",
+   "objeto": "reloj despertador",
+   "pose": "escalera",
+   "prompt_visual": "alarm clock on nightstand at 10 pm, calm bedroom",
+   "broll": "alarm clock bedroom night",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Dos: la pantalla se queda fuera de la cama. Esa luz le dice a tu cerebro que sigue siendo de día. Déjala cargando en otro lado y compra un despertador barato.",
+   "emocion": "asco",
+   "objeto": "celular cargando lejos de la cama",
+   "pose": "senalando",
+   "prompt_visual": "phone charging on a shelf across the room, bed in foreground",
+   "broll": "phone charging nightstand",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Tres: el último café, temprano. Después de media tarde, esa taza te la cobra tu sueño. Cuatro: camina diez minutos al día. Sí, caminar cuenta como medicina barata.",
+   "emocion": "alegria",
+   "objeto": "taza de café y zapatos deportivos",
+   "pose": "butaco_tazas",
+   "prompt_visual": "coffee cup next to sneakers, afternoon light",
+   "broll": "walking park afternoon",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Cinco: cierra el día en un cuaderno. Tres líneas: qué salió bien, qué pesa, qué sigue mañana. Así tu cabeza no se lleva el trabajo a la almohada. Y si hay insomnio o síntomas que se repiten, consulta a un profesional.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno abierto con lápiz",
+   "pose": "agachado",
+   "prompt_visual": "open notebook with pencil, evening desk lamp",
+   "broll": "writing in journal night",
+   "segundos": 11
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: pon la alarma de dormir. Ahora mismo, en tu celular, una hora fija para acostarte esta noche. Cuéntame en comentarios a qué hora quedó. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "celular con alarma programada",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "phone screen showing bedtime alarm set, cozy tone",
+   "broll": "setting phone alarm",
+   "segundos": 11
+  }
+ ],
+ "reto_de_hoy": "Programa en tu celular una alarma de hora de dormir y acuéstate a esa hora esta noche.",
+ "ganchos_alternativos": [
+  "¿Sabes qué hace tu cuerpo cuando le cambias la hora de dormir cada noche? Se pierde. Y octubre se acaba: te dejo cinco hábitos para ordenarlo antes del 1 de noviembre, sin miedo, solo con anticipación.",
+  "Dormir ocho horas no sirve si las duermes mal: ese es el dato que casi nadie te cuenta. Quedan días de octubre y cinco hábitos para arreglar tu sueño antes de diciembre.",
+  "El año pasado llegué a diciembre sin energía, durmiendo mal y tomando café a las seis de la tarde. No quiero que te pase igual: quedan días de octubre y estos son cinco hábitos para ordenarte."
+ ],
+ "palabras": 226,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
