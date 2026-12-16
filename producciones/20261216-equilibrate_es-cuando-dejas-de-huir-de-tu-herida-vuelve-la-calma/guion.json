@@ -1,0 +1,108 @@
+{
+ "titulo": "Cuando dejas de huir de tu herida, vuelve la calma",
+ "titulos_alternativos": [
+  "Si sanas lo de ayer, hoy tu mente descansa",
+  "La calma que perdiste no se fue: te espera en tu herida"
+ ],
+ "descripcion": "¿Sientes un cansancio emocional que no se explica con lo de hoy? Germancho te cuenta por qué sanar tus heridas del pasado es empezar a volver a ti, y cómo el amor propio es la base de cualquier vínculo. Un paso pequeño de menos de 5 minutos para empezar hoy. Si tu carga es muy pesada, acompáñate de un profesional. Haz el reto y cuéntame en comentarios.",
+ "hashtags": [
+  "#sanacionemocional",
+  "#amorpropio",
+  "#pazinterior",
+  "#bienestaremocional",
+  "#autoconocimiento",
+  "#relaciones",
+  "#equilibrate",
+  "#retodehoy"
+ ],
+ "miniatura": {
+  "texto": "Sana tu herida",
+  "emocion": "tristeza",
+  "objeto": "taza de café con una grieta",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "¿Y si lo que te quita la calma hoy no pasó hoy? Quizás es algo viejo que sigue esperando en la mesa.",
+   "emocion": "tristeza",
+   "objeto": "taza de café vacía",
+   "pose": "triste_acostado",
+   "prompt_visual": "tired cartoon barista lying down next to an empty coffee cup, soft warm light",
+   "broll": "tired woman window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Esa inquietud que no se va, ese cansancio que ni dormir arregla. No es debilidad. Es una herida que nunca terminó de curarse.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno cerrado",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a closed notebook, muted pastel tones",
+   "broll": "woman sitting alone couch",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Y la evitamos, claro. Nos ocupamos, hacemos mil cosas, y el dolor espera. Pero te habla por el cuerpo: el pecho apretado, el nudo en la garganta, la misma reacción de siempre.",
+   "emocion": "miedo",
+   "objeto": "reloj con prisa",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon barista surrounded by clocks looking restless, warm peach background",
+   "broll": "hand on chest breathing",
+   "segundos": 10
+  },
+  {
+   "n": 4,
+   "texto": "Lo que dolió ayer se repite en tus vínculos. El miedo a que te dejen, la necesidad de agradar. No es tu culpa. Es una historia que aprendiste. Y lo aprendido se puede reescribir.",
+   "emocion": "sorpresa",
+   "objeto": "dos tazas separadas",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista on a stool between two cups sitting apart, soft pink tones",
+   "broll": "couple distance sofa",
+   "segundos": 11
+  },
+  {
+   "n": 5,
+   "texto": "El amor empieza por no abandonarte. Antes de buscar que otro te sostenga, siéntate contigo. Con paciencia, sin juicio. Y si pesa demasiado, pide ayuda profesional. Eso también es amor propio.",
+   "emocion": "alegria",
+   "objeto": "mano sobre el corazón",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with open arms and hand on heart, golden warm glow",
+   "broll": "woman hugging herself sunset",
+   "segundos": 11
+  },
+  {
+   "n": 6,
+   "texto": "Sanar no es olvidar. Es dejar que el recuerdo pese menos. Un día notas que respiras más hondo, y esa calma que creías perdida, vuelve poco a poco.",
+   "emocion": "alegria",
+   "objeto": "escalera con luz arriba",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a small staircase toward warm light, hopeful mood",
+   "broll": "sunrise calm morning",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: toma tu cuaderno, escribe una herida que sigues cargando y debajo, una frase amable que le dirías a un amigo. Léela en voz alta. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign with a notebook and pencil, cheerful warm colors",
+   "broll": "writing in notebook",
+   "segundos": 10
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno una herida que sigues cargando y, debajo, una frase amable que le dirías a un amigo en tu lugar. Léela en voz alta una vez.",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que sentiste calma de verdad? Si no lo recuerdas, quizás tu cansancio no es de hoy, sino de una herida vieja.",
+  "Perdiste la tranquilidad y juras que es culpa del trabajo, de la pareja, del mundo. Pero la raíz casi nunca está en lo de hoy: está en lo que nunca sanaste.",
+  "Yo también viví años cansado sin motivo, inquieto, buscando afuera lo que me faltaba adentro. Hasta que entendí que mi calma no estaba perdida: estaba esperando que la mirara."
+ ],
+ "palabras": 202,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

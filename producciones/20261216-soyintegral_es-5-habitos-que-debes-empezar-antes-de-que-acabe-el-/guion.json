@@ -1,0 +1,107 @@
+{
+ "titulo": "5 hábitos que DEBES empezar antes de que acabe el año",
+ "titulos_alternativos": [
+  "5 cosas que DEBES cuidar de tu cuerpo antes de diciembre",
+  "5 hábitos para tu salud antes de que llegue el fin de año"
+ ],
+ "descripcion": "Antes de que acabe el año, cinco hábitos sencillos de salud: sueño, estrés, agua, movimiento y descanso en el trabajo. Sin miedo y sin promesas mágicas: solo cuerpo y mente trabajando juntos. Esto no reemplaza al médico. Haz el reto de hoy y cuéntamelo en los comentarios.",
+ "hashtags": [
+  "#salud",
+  "#habitos",
+  "#sueño",
+  "#estres",
+  "#bienestar",
+  "#bienestarlaboral",
+  "#germancho"
+ ],
+ "miniatura": {
+  "texto": "5 HÁBITOS ANTES DE DICIEMBRE",
+  "emocion": "sorpresa",
+  "objeto": "taza de café junto a un calendario con las últimas hojas",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Se acaba el año. No para que te asustes: para que te adelantes. Estos son cinco hábitos para tu salud, y puedes empezarlos esta semana.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con pocas hojas",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character surprised next to a wall calendar with last pages left, simple line art",
+   "broll": "calendar pages falling",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Uno: protege tu sueño. Apaga las pantallas media hora antes de dormir. Tu cuerpo repara mientras descansas, y se nota al día siguiente.",
+   "emocion": "alegria",
+   "objeto": "cama con luna",
+   "pose": "acostado_ira",
+   "prompt_visual": "cartoon character in bed with moon and phone turned off on nightstand, line art",
+   "broll": "bedroom night sleep",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Dos: baja el estrés en pequeñas dosis. Tres respiraciones largas entre tarea y tarea. Cuesta un minuto y te cambia la tarde.",
+   "emocion": "alegria",
+   "objeto": "reloj con aire saliendo",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character arms open breathing deeply, small clock beside, line art",
+   "broll": "deep breathing office",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Tres: toma agua antes de tu segundo café. Pon un vaso junto a la taza. Tu taza no tiene que irse, solo tiene compañía.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua junto a una taza",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character on a stool with a glass of water next to a coffee cup, line art",
+   "broll": "glass of water coffee",
+   "segundos": 8
+  },
+  {
+   "n": 5,
+   "texto": "Cuatro: muévete cinco minutos por cada hora sentado. Una escalera, un estiramiento, una vuelta a la cuadra. Tu espalda te lo agradece.",
+   "emocion": "alegria",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a short staircase with a stretch pose, line art",
+   "broll": "office stretching stairs",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Cinco: ponle límite al trabajo. Una hora fija para cerrar la laptop. Descansar también es parte de rendir. Y si algo te duele hace tiempo, consulta a un profesional.",
+   "emocion": "alegria",
+   "objeto": "laptop cerrada",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign next to a closed laptop at sunset, line art",
+   "broll": "closing laptop evening",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: escoge solo uno de los cinco y anótalo en tu cuaderno ahora mismo. Menos de cinco minutos. Cuéntame en los comentarios cuál elegiste. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at an open notebook with pencil and a cup of coffee, line art",
+   "broll": "writing in notebook",
+   "segundos": 10
+  }
+ ],
+ "reto_de_hoy": "Escoge uno de los cinco hábitos, anótalo en tu cuaderno y haz la primera acción pequeña hoy mismo.",
+ "ganchos_alternativos": [
+  "¿Cuántas veces dijiste «el año que viene empiezo a cuidarme»? Todavía queda año. Estos son cinco hábitos para tu salud, y puedes empezarlos esta semana.",
+  "Dato curioso: casi nadie llega a diciembre con las energías que prometió en enero. La buena noticia: cinco hábitos sencillos todavía te dan tiempo de cambiarlo.",
+  "El año pasado llegué a diciembre agotado, con el sueño hecho pedazos. Esta vez me adelanté con cinco hábitos de salud, y hoy te los cuento."
+ ],
+ "palabras": 176,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

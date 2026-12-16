@@ -1,0 +1,109 @@
+{
+ "titulo": "Doce marineros probaron 6 remedios y uno era una naranja",
+ "titulos_alternativos": [
+  "Un cirujano repartió seis remedios a doce hombres enfermos",
+  "Dos naranjas y un limón al día: lo que tardó medio siglo"
+ ],
+ "descripcion": "En 1747, a bordo del HMS Salisbury, un cirujano escocés tenía marineros con escorbuto y decidió probar seis remedios distintos, de dos en dos. El resultado fue claro en pocos días, pero las raciones tardaron casi cincuenta años en cambiar. Fuente: James Lind, A Treatise of the Scurvy (1753); Royal College of Physicians of Edinburgh. ¿Tú habrías probado la naranja o te habrías quedado con la sidra?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#salud",
+  "#bienestar",
+  "#habitos",
+  "#ciencia"
+ ],
+ "miniatura": {
+  "texto": "6 REMEDIOS, 1 GANÓ",
+  "emocion": "sorpresa",
+  "objeto": "naranjas y un limón sobre una mesa de madera",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Doce marineros enfermos, una mesa de barco y seis remedios distintos.",
+   "emocion": "intriga",
+   "objeto": "taza de café sobre una mesa",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista character waving beside a wooden ship table with six small bowls, warm light",
+   "broll": "old sailing ship deck",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que en 1747, a bordo del barco británico HMS Salisbury, viajaba un cirujano escocés llamado James Lind. Tenía marineros con escorbuto, una enfermedad que mataba a miles en alta mar. Y él, en vez de adivinar, decidió probar.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno abierto",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character with open arms in front of an 18th century sailing ship at sea, notebook in hand",
+   "broll": "sailing ship at sea",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Escogió a doce hombres con síntomas parecidos y los repartió en seis parejas. A cada pareja le dio algo distinto: sidra, vinagre, agua de mar, un elixir ácido, una pasta de especias.",
+   "emocion": "concentración",
+   "objeto": "seis tazas distintas",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character on a stool arranging six different cups on a wooden table, ship cabin background",
+   "broll": "ship galley kitchen",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Y a la última pareja le tocó algo muy simple: dos naranjas y un limón al día. Nada de pócimas, nada de misterio. Fruta.",
+   "emocion": "ironía suave",
+   "objeto": "naranjas y limón",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching beside a basket of oranges and a lemon, smiling slightly, warm ship interior",
+   "broll": "oranges and lemons",
+   "segundos": 7
+  },
+  {
+   "n": 5,
+   "texto": "Pasaron los días. Los marineros de la sidra, el vinagre y el agua de mar seguían igual de mal. Y uno pensaría que la ciencia, con una prueba así de clara, se pondría en marcha de inmediato.",
+   "emocion": "tensión",
+   "objeto": "cuaderno con notas",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon character looking tired and waiting, sick sailors resting in hammocks in the background, dim light",
+   "broll": "ship hammocks below deck",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Pero no. En pocos días, los dos marineros de los cítricos mejoraron de forma notable, y uno pudo volver al servicio. Lind publicó el resultado en 1753. Y la Armada británica no incluyó el jugo de limón en las raciones hasta 1795.",
+   "emocion": "sorpresa",
+   "objeto": "calendario antiguo",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character jumping in surprise beside a page of an old book and a calendar, orange and lemon on the table",
+   "broll": "old book pages",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "La respuesta estaba clara en un experimento de doce hombres, y aun así tardaron casi medio siglo en aplicarla. A veces lo que tu cuerpo necesita está en la mesa de siempre, y lo difícil es creerle a lo sencillo. ¿Tú habrías probado la naranja o te habrías quedado con la sidra? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café y una naranja",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista character holding a sign with a question mark, orange and coffee cup on a table, cozy light",
+   "broll": "orange and coffee table",
+   "segundos": 12
+  }
+ ],
+ "pregunta_final": "¿Tú habrías probado la naranja o te habrías quedado con la sidra?",
+ "reto_de_hoy": "¿Tú habrías probado la naranja o te habrías quedado con la sidra?",
+ "ganchos_alternativos": [
+  "Seis remedios, doce hombres y solo uno funcionó: dos naranjas.",
+  "Le dieron agua de mar a un enfermo… y a otro, una naranja.",
+  "La cura estaba en la mesa, y la Armada tardó casi cincuenta años en creerlo."
+ ],
+ "palabras": 244,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-6remedios12marinerosylaa",
+ "visual": "broll"
+}
