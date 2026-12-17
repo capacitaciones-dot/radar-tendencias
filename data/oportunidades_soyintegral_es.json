@@ -1,231 +1,188 @@
 {
  "perfil": "soyintegral_es",
  "canal": "Soy Integral · Salud",
- "generado": "2026-12-14T16:44:53",
- "videos_leidos": 12,
- "comentarios_leidos": 510,
+ "generado": "2026-12-17T09:08:12",
+ "videos_leidos": 4,
+ "comentarios_leidos": 130,
  "temas": [
   {
-   "tema": "Cómo hablarle al cuerpo (qué decirle, con qué palabras)",
-   "menciones": 25,
-   "cita": "Si hoy pudieras decirle una sola cosa a tus células… ¿qué le dirías?",
-   "origen": "viral",
-   "titulo": "Qué decirle a tu cuerpo hoy (30 segundos)",
-   "gancho": "Le exiges todo a tu cuerpo y casi nunca le hablas. Hoy cambia eso, con tres frases cortas.",
-   "reto": "Pon una mano en tu abdomen y dile en voz baja: «Gracias por sostenerme hoy». Una vez, sin prisa.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Pedir perdón al cuerpo y soltar la culpa por haberlo descuidado",
-   "menciones": 9,
-   "cita": "Lloré y le pedí perdón a mi cuerpo por hacerle daño en el pasado",
-   "origen": "viral",
-   "titulo": "Tu cuerpo no te pasa factura: te pide tregua",
-   "gancho": "No viniste a castigarte por lo que no sabías. Tu cuerpo te acompañó igual. Empieza por ahí.",
-   "reto": "Escribe en tu cuaderno una cosa que tu cuerpo hizo bien hoy. Solo una.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Estómago y emociones: ansiedad, digestión, estreñimiento",
-   "menciones": 10,
-   "cita": "Me sentí el estómago desinflado y sin molestia, que era lo que sentía antes de meditar",
-   "origen": "viral",
-   "titulo": "Tu estómago también se tensa cuando te tensas",
-   "gancho": "Si tu panza se cierra cuando te agobias, no estás loco: cuerpo y mente van en la misma taza.",
-   "reto": "Tres respiraciones lentas con la mano sobre el estómago antes de tu próxima comida.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Vivir con diagnóstico grave y querer acompañar el proceso (cáncer, fibromialgia)",
-   "menciones": 6,
-   "cita": "Estoy con diagnóstico de cáncer con metástasis y ahora entiendo por qué",
-   "origen": "viral",
-   "titulo": "Si estás en tratamiento, esto es para acompañarte",
-   "gancho": "Cuidarte con cariño no reemplaza a tu médico, pero sí hace el camino menos solitario.",
-   "reto": "Haz una lista corta de lo que SÍ puedes hacer hoy por ti, y comparte una en comentarios.",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Ponerme en primer lugar sin culpa (vivir para los demás)",
-   "menciones": 8,
-   "cita": "He vivido mi vida en función del bienestar de los demás y me he dejado en segundo lugar",
-   "origen": "viral",
-   "titulo": "Cuidar a todos menos a ti: la taza vacía",
-   "gancho": "No puedes servir café desde una taza vacía. Hoy la rellenas tú primero.",
-   "reto": "Di en voz alta: «Esto es para mí», y haz algo de 5 minutos solo tuyo.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Calmar el sistema nervioso y la ansiedad en el momento",
+   "tema": "Ataques de pánico y cómo calmarlos en el momento",
    "menciones": 14,
-   "cita": "No necesito esperar que todos mis miedos desaparezcan para tratarme con amabilidad",
+   "cita": "¿Y qué pasa cuando no puedes parar con el ataque de ansiedad?",
    "origen": "viral",
-   "titulo": "Ansiedad: lo que hago en los primeros 60 segundos",
-   "gancho": "No tienes que apagar el miedo para empezar a calmarte. Solo bajarle el volumen.",
-   "reto": "Exhala más largo de lo que inhalas, cinco veces. Cuenta 4 al entrar y 6 al salir.",
+   "titulo": "Ataque de ansiedad: 3 anclas para calmarte ya",
+   "gancho": "Si el corazón se te dispara, no estás loco: tu cuerpo pide un ancla. Te doy tres.",
+   "reto": "Toca algo frío o rugoso y nombra tres cosas que ves. Dos minutos. Cuéntame cuál usaste.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Descansar sin sentir culpa",
-   "menciones": 4,
-   "cita": "Cada vez que elijo descansar sin sentirme culpable entiendo que mi bienestar importa",
-   "origen": "viral",
-   "titulo": "Descansar no es perder el tiempo",
-   "gancho": "Tu cuerpo no se rebela por flojo: se rebela porque nunca paras. Escúchalo antes del grito.",
-   "reto": "Agenda hoy 10 minutos de pausa real, sin celular, y táchalos como una tarea más.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Dormir mejor con meditación guiada (sueño)",
-   "menciones": 4,
-   "cita": "Hola. Me encantó, me dormía de a ratos. Gracias",
-   "origen": "viral",
-   "titulo": "Lo que hago 5 minutos antes de dormir",
-   "gancho": "Tu cabeza no se apaga sola. Dale una rutina corta y pequeña y ella entiende la señal.",
-   "reto": "Esta noche, apaga pantallas 10 minutos antes y haz tres respiraciones largas en la cama.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Cortisol, menopausia y bajar de peso: dudas de salud concretas",
-   "menciones": 9,
-   "cita": "¿La terapia de reemplazo hormonal vuelve a sus niveles la tasa metabólica basal?",
-   "origen": "viral",
-   "titulo": "Menopausia: 3 dudas que casi nadie se atreve a hacer",
-   "gancho": "Tu cuerpo cambia y nadie te explicó el manual. Vamos por lo básico, sin miedo.",
-   "reto": "Anota tus 3 preguntas y llévalas a tu próxima consulta. Un profesional las responde mejor que un video.",
-   "formato": "largo",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Efecto rebote y fármacos para bajar de peso",
-   "menciones": 3,
-   "cita": "Me gustaría que hubiese hablado del efecto rebote de este tipo de tratamiento",
-   "origen": "viral",
-   "titulo": "Bajar de peso y no volver a subir: lo que falta",
-   "gancho": "El número en la báscula es solo una parte. Lo que sostiene el cambio es lo que haces cada día.",
-   "reto": "Elige UN hábito pequeño de comida o movimiento que puedas repetir 7 días, y anótalo.",
-   "formato": "largo",
-   "urgencia": "baja"
-  },
-  {
-   "tema": "Fermentados y cómo prepararlos en casa (chucrut, kombucha)",
+   "tema": "Ansiedad vs. ataque de pánico: cuál es la diferencia",
    "menciones": 5,
-   "cita": "Podrías enseñarnos a hacer kombucha",
+   "cita": "Eso es un ataque de pánico. La ansiedad es jodida, pero es otra cosa.",
    "origen": "viral",
-   "titulo": "Chucrut en casa: 3 ingredientes y paciencia",
-   "gancho": "Fermentar suena a laboratorio, pero es repollo, sal y tiempo. Sin lujos.",
-   "reto": "Compra un repollo hoy y ten listo un frasco limpio. Mañana lo preparamos paso a paso.",
-   "formato": "largo",
-   "urgencia": "baja"
+   "titulo": "Ansiedad o pánico: la diferencia en 40 segundos",
+   "gancho": "La gente los confunde y por eso no sabe qué hacer. Aquí va la taza clara.",
+   "reto": "Escribe en tu cuaderno cuál sentiste la última vez: ¿preocupación larga o ola repentina?",
+   "formato": "short",
+   "urgencia": "alta"
   },
   {
-   "tema": "Elegir una afirmación propia y cómo usarla a diario",
-   "menciones": 10,
-   "cita": "Si tuviera que elegir una afirmación, me quedaría con «puedo reconocer mis sensaciones»",
+   "tema": "Emociones reprimidas que explotan cuando menos esperas",
+   "menciones": 6,
+   "cita": "El cuerpo va a cobrar las lágrimas que no le permitiste soltar.",
    "origen": "viral",
-   "titulo": "Tu frase de hoy: elige una y repítela",
-   "gancho": "No necesitas diez afirmaciones. Una, dicha con calma, puede cambiarte el día.",
-   "reto": "Escribe una frase corta en una nota adhesiva y pégala donde tomas tu café.",
+   "titulo": "Lo que no sueltas, tu cuerpo te lo cobra",
+   "gancho": "Aguantar no es ser fuerte: es acumular en la taza hasta que rebosa.",
+   "reto": "Anota una cosa que callaste esta semana. Una línea, sin explicarla.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Hablar con un psicólogo ayudó, pero ¿por dónde empiezo?",
+   "menciones": 5,
+   "cita": "Acudí con una psicóloga y ahora tengo más de un año sin medicamentos.",
+   "origen": "viral",
+   "titulo": "Quieres pedir ayuda y no sabes cómo empezar",
+   "gancho": "Dar el primer paso no es contar tu vida entera. Es decir una frase.",
+   "reto": "Escribe la frase «Últimamente me siento…» y termínala. Eso ya es tu primer mensaje.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Ansiedad por salud o cirugía (síntomas físicos: pecho, aire, insomnio)",
+   "menciones": 5,
+   "cita": "Presión de pecho constante e insomnio; ni podía subir las escaleras.",
+   "origen": "viral",
+   "titulo": "Cuando la ansiedad se te mete en el cuerpo",
+   "gancho": "Pecho apretado, insomnio, falta de aire: el cuerpo habla. Escúchalo sin asustarte.",
+   "reto": "Haz 5 respiraciones lentas: 4 segundos entra, 6 sale. Y si los síntomas persisten, consulta a un profesional.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Familia que invalida, controla o ignora (no por ser familia lo aguantas todo)",
+   "menciones": 9,
+   "cita": "A veces las familias son tóxicas y no por ser familia debes soportar abusos.",
+   "origen": "viral",
+   "titulo": "Que sea familia no significa que debas aguantarlo",
+   "gancho": "Amar a alguien y poner un límite pueden vivir en la misma mesa.",
+   "reto": "Escribe un límite pequeño que necesitas esta semana y cómo lo dirías en una frase.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Sentirse el diferente o el rechazado de la familia",
+   "menciones": 6,
+   "cita": "Mirabel y Bruno tendrían derecho a colapsar tras rechazos y prejuicios.",
+   "origen": "viral",
+   "titulo": "Si en tu familia eres el que no encaja",
+   "gancho": "No encajar no es defecto: a veces eres el que ve lo que otros callan.",
+   "reto": "Anota una cualidad tuya que en casa nunca te reconocieron. Dila en voz alta.",
    "formato": "short",
    "urgencia": "media"
+  },
+  {
+   "tema": "Minimizan tus problemas porque «no son para tanto»",
+   "menciones": 3,
+   "cita": "Comparaban sus problemas con Riley, minimizando lo que pasa un adolescente.",
+   "origen": "viral",
+   "titulo": "«No es para tanto»: la frase que más duele",
+   "gancho": "Tu problema no se mide con el de otro. Se mide con lo que te hace sentir a ti.",
+   "reto": "Cuando alguien minimice lo tuyo, responde: «Para mí sí lo es». Practícalo hoy frente al espejo.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Ansiedad existencial y pensar que no sirves (miedo al futuro, 25 años, inútil)",
+   "menciones": 4,
+   "cita": "Escucho en mi cabeza que soy un inútil, que qué voy a hacer con mi vida.",
+   "origen": "viral",
+   "titulo": "Esa voz que te dice «eres un inútil»",
+   "gancho": "Esa voz suena a verdad solo porque la repites tanto. Hoy le cambiamos el guion.",
+   "reto": "Escribe tres cosas que hiciste esta semana, aunque sean pequeñas. Léelas en voz alta.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Ansiedad en situaciones de rendimiento (examen, exposición) y cómo prevenir el bloqueo",
+   "menciones": 3,
+   "cita": "Me había preparado tanto, pero frente a la profe no podía hablar.",
+   "origen": "viral",
+   "titulo": "Te preparas mucho y igual te bloqueas",
+   "gancho": "No es que no sepas: es que tu cuerpo cree que es una amenaza. Se le avisa.",
+   "reto": "Antes de tu próximo reto, apoya los pies en el piso y exhala largo tres veces.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Cuando te explota la ira tras aguantar provocaciones",
+   "menciones": 2,
+   "cita": "Casi colapso con violencia; aguanté seis años de sus provocaciones.",
+   "origen": "viral",
+   "titulo": "Aguantaste tanto que ya casi explotas",
+   "gancho": "La ira no es el problema: es la alarma de que cruzaron tu límite.",
+   "reto": "Sal a caminar cinco minutos antes de responder. Después me cuentas qué cambió.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Calmar la mente con fe o espiritualidad cuando la ansiedad no deja dormir",
+   "menciones": 8,
+   "cita": "Justo lo que necesitaba escuchar en este momento difícil.",
+   "origen": "viral",
+   "titulo": "3 a. m., mente acelerada: qué hacer ya",
+   "gancho": "Si no puedes dormir porque la cabeza no para, no pelees con ella. Bájale el volumen.",
+   "reto": "Escribe en tu cuaderno todo lo que te da vueltas y ciérralo. Mañana lo ves con luz.",
+   "formato": "short",
+   "urgencia": "alta"
   }
  ],
  "objeciones_a_la_oferta": [
-  "Me cuesta creer que hablarle al cuerpo tenga efecto real cuando estoy enfermo/a",
-  "Siento culpa por descansar o por ponerme primero",
-  "Estoy tan ansioso/a o abrumado/a que no logro concentrarme en meditar",
-  "Vivo en una situación económica o familiar difícil y siento que no puedo cambiar nada",
-  "No sé qué decirle a mi cuerpo ni por dónde empezar",
-  "Tengo dudas médicas concretas (menopausia, rebote, fármacos) que un video no resuelve"
+  "No sé cómo explicar lo que me pasa ni a quién decírselo",
+  "Ya tomé medicamentos y no mejoré, así que desconfío de que algo funcione",
+  "Pienso que mi problema no es para tanto o no justifica pedir ayuda",
+  "Mi familia me invalida, así que me da miedo hablar o poner límites",
+  "Estoy harto de escuchar mi cabeza diciéndome que soy un inútil",
+  "Si me da un ataque en público, no sé qué hacer ni cómo pararlo",
+  "Los consejos genéricos de respirar no me funcionan en el momento real"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Comentarios de gratitud y paz tras la meditación",
-   "respuesta": "Qué bueno que te hiciera bien. Guárdate esa sensación: repite mañana a la misma hora y cuéntame cómo cambia. Un cafecito de calma al día."
+   "a": "Compartir su propio ataque de pánico o ansiedad con detalle",
+   "respuesta": "Gracias por contarlo, de verdad. Lo que viviste es real y no estás solo. Si se repite, un profesional puede acompañarte. Hoy: respira lento cinco veces."
   },
   {
-   "a": "Personas que cuentan un diagnóstico grave o una pérdida",
-   "respuesta": "Gracias por contarlo, te acompaño con respeto. Esto no reemplaza a tu equipo médico; es un respiro para ti. Hoy, solo una cosa pequeña: respira y descansa."
+   "a": "Pedir ayuda cuando el ataque no para o no encuentran un ancla",
+   "respuesta": "Prueba esto: nombra cinco cosas que ves y toca algo frío. Si el ataque se repite o no cede, busca apoyo profesional. Ahí no hay nada de qué avergonzarse."
   },
   {
-   "a": "Preguntas médicas concretas (hormonas, fármacos, rebote)",
-   "respuesta": "Buena pregunta, y merece una respuesta a tu medida. Anótala y llévala a tu médico. Yo te ayudo a entender el tema, pero él decide por ti."
+   "a": "Contar que la familia los rechazó, ignoró o invalidó",
+   "respuesta": "Lo que sientes tiene sentido. Amar a tu familia y poner límites no se contradicen. Hoy escribe un límite pequeño. Uno solo, en tu cuaderno."
+  },
+  {
+   "a": "Dar las gracias o agradecer por el video",
+   "respuesta": "Me alegra que te sirva. Ahora dime: ¿cuál será tu Reto de hoy? Cuéntamelo aquí abajo y me sirvo otro café contigo."
   }
  ],
  "fuentes": [
   {
    "origen": "viral",
-   "video_id": "NZfGAL0pTMs",
-   "titulo": "¿Tienes el cortisol alto?",
-   "n": 6
-  },
-  {
-   "origen": "viral",
-   "video_id": "n7ex8ENZrDw",
-   "titulo": "Habla Así a Tus Células | Meditación Profunda para Dejar de Exigirte y Sanar Desde Dentro",
-   "n": 94
+   "video_id": "mrxej6ckEKI",
+   "titulo": "Los colapsos MÁS JUSTIFICADOS de Disney Pixar parte 2",
+   "n": 89
   },
   {
    "origen": "viral",
    "video_id": "ZC9dPIYu4kg",
    "titulo": "Jesús ¿Cómo puedo calmar mi mente cuando la ansiedad no me deja vivir?",
-   "n": 16
+   "n": 17
   },
   {
    "origen": "viral",
-   "video_id": "zIceGUxul5k",
-   "titulo": "Háblale así a TODOS tus ÓRGANOS ✨ Meditación Guiada para Sanar, Relajar y Conectar con tu Cuerpo",
-   "n": 95
-  },
-  {
-   "origen": "viral",
-   "video_id": "5IbRn2UUbZw",
-   "titulo": "¿Hacen bien los fermentados?",
-   "n": 5
-  },
-  {
-   "origen": "viral",
-   "video_id": "L1I6B2Jc990",
-   "titulo": "Háblale así a tu ESTÓMAGO y mira lo que ocurre | Meditación para el Segundo Cerebro y la Ansiedad",
-   "n": 94
-  },
-  {
-   "origen": "viral",
-   "video_id": "fKMS3EXnaOw",
-   "titulo": "HÁBLALE ASÍ A TU CUERPO Y MIRA LO QUE OCURRE | Meditación para Recuperar la Calma",
-   "n": 96
-  },
-  {
-   "origen": "viral",
-   "video_id": "6Xqm_jnW0BA",
-   "titulo": "¿Tengo Que Ocupar Fármacos Para Bajar De Peso?",
-   "n": 4
-  },
-  {
-   "origen": "viral",
-   "video_id": "DNYbRrnJDh8",
-   "titulo": "¿Las frutas y verduras cocidas pierden sus nutrientes?",
-   "n": 2
-  },
-  {
-   "origen": "viral",
-   "video_id": "XMbd6NG8484",
-   "titulo": "Háblale Así a Tu Sistema Nervioso | Calma la Ansiedad y el Estrés ",
-   "n": 90
-  },
-  {
-   "origen": "viral",
-   "video_id": "cx4q25Ub3G8",
-   "titulo": "¿Cómo ganarle a la menopausia?",
-   "n": 8
+   "video_id": "8KdF2wHODPo",
+   "titulo": "Así se Siente la Ansiedad | Gato con Botas 2 vs Intensamente 2",
+   "n": 24
   },
   {
    "origen": "propio",
