@@ -1,0 +1,107 @@
+{
+ "titulo": "Cuando dejas de huir de tu herida, vuelves a ti",
+ "titulos_alternativos": [
+  "Cuando te escuchas, recuperas la calma que perdiste",
+  "Si miras tu herida con ternura, algo en ti descansa"
+ ],
+ "descripcion": "¿Sientes que perdiste la calma y no sabes por qué? Germancho te cuenta, con una taza de café en la mano, por qué sanar empieza por mirar tu herida sin culpa. Amor propio, vínculos y paz interior en menos de un minuto. Haz el reto de hoy y cuéntame en los comentarios cómo te fue.",
+ "hashtags": [
+  "#amorpropio",
+  "#sanacionemocional",
+  "#pazinterior",
+  "#germancho",
+  "#equilibrate",
+  "#heridasemocionales",
+  "#bienestaremocional"
+ ],
+ "miniatura": {
+  "texto": "Recupera tu calma",
+  "emocion": "tristeza",
+  "objeto": "taza de café humeante",
+  "pose": "butaco_tazas"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Hay una tristeza tranquila que no hace ruido, y aun así te robó la paz. ¿Sabes cuándo se fue?",
+   "emocion": "tristeza",
+   "objeto": "taza de café",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon character lying down next to a cup of coffee, soft warm light",
+   "broll": "woman looking out window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Tranquilo. No te falta fuerza ni algo está roto en ti. Hay una herida vieja, y las heridas viejas también se pueden cuidar.",
+   "emocion": "alegria",
+   "objeto": "cuaderno",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "friendly barista character opening arms welcomingly, notebook on a table",
+   "broll": "hands holding warm cup",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Primero, reconócela. Cuando reaccionas de más con tu pareja, o te da miedo que se vayan, eso no es drama. Es una señal.",
+   "emocion": "sorpresa",
+   "objeto": "letrero con flecha",
+   "pose": "senalando",
+   "prompt_visual": "character pointing at a signboard with a small arrow, coffee shop background",
+   "broll": "couple argument silhouette",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Segundo, entiéndela sin culparte. Lo que pasó en tu historia explica parte de hoy, pero no es una sentencia. Es contexto.",
+   "emocion": "tristeza",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "character sitting on a small staircase holding a cup, thoughtful mood",
+   "broll": "child hands holding adult hand",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Tercero, mira cómo se cuela en tus vínculos. Muchas veces pides a otro que calme lo que solo tú puedes empezar a abrazar.",
+   "emocion": "miedo",
+   "objeto": "dos tazas separadas",
+   "pose": "butaco_tazas",
+   "prompt_visual": "character on a stool between two separated coffee cups, reflective mood",
+   "broll": "couple sitting apart sofa",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Y cuarto, acompáñate. Un límite sano, un poco de autocompasión, o hablar con un profesional si el peso es grande. Pedir ayuda también es amor propio.",
+   "emocion": "alegria",
+   "objeto": "corazón dibujado en una taza",
+   "pose": "agachado",
+   "prompt_visual": "character crouching gently drawing a heart on a coffee cup, warm tones",
+   "broll": "therapy session talking",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: toma tu cuaderno, escribe una frase que empiece con «Me duele que…» y léela en voz baja, sin juzgarte. Tres minutos. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "letrero",
+   "prompt_visual": "character holding a sign that reads RETO DE HOY next to a notebook and pencil",
+   "broll": "writing in notebook",
+   "segundos": 11
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno una frase que empiece con «Me duele que…», léela en voz baja sin juzgarte y cuéntame en los comentarios cómo te sentiste (3 minutos).",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que sentiste paz de verdad, de esa que no depende de nadie? Si no lo recuerdas, no estás solo, y tiene explicación.",
+  "Dato que casi nadie dice: lo que más te cansa en tus relaciones muchas veces no es la otra persona, es una herida tuya sin atender. Y se puede cuidar.",
+  "Yo también creí que la calma era cosa de gente con suerte. Hasta que un día me senté con mi herida, sin pelear con ella, y algo en mí dejó de gritar."
+ ],
+ "palabras": 164,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

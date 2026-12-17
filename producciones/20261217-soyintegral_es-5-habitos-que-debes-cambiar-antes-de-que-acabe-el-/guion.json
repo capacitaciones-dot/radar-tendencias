@@ -1,0 +1,118 @@
+{
+ "titulo": "5 hábitos que debes cambiar antes de que acabe el año",
+ "titulos_alternativos": [
+  "5 cosas de tu cuerpo que debes cuidar antes de que acabe el año (y llegues quemado)",
+  "Tu cuerpo te pide esto antes de que termine el año: 5 hábitos"
+ ],
+ "descripcion": "Se acerca el cierre de año y tu cuerpo lleva meses avisándote: sueño, estrés y descanso. Germancho te deja 5 hábitos pequeños y baratos para llegar con energía. Esto no reemplaza al médico: si tienes síntomas, consulta a un profesional. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#SoyIntegral",
+  "#Germancho",
+  "#BienestarLaboral",
+  "#HabitosSaludables",
+  "#Sueno",
+  "#Estres",
+  "#RetoDeHoy",
+  "#CafeConProposito"
+ ],
+ "miniatura": {
+  "texto": "5 HÁBITOS YA",
+  "emocion": "sorpresa",
+  "objeto": "calendario con las últimas hojas y una taza de café",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "El año se acaba y tu cuerpo ya está pasando factura. Te dejo 5 hábitos baratos para llegar entero a diciembre.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con pocas hojas",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character jumping surprised next to a calendar with few pages left, warm tones",
+   "broll": "calendar pages flipping",
+   "segundos": 8
+  },
+  {
+   "n": 2,
+   "texto": "Esto no es para asustarte. Es para que te adelantes, como quien prepara la taza antes de que llegue la visita.",
+   "emocion": "alegria",
+   "objeto": "taza humeante",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "friendly character holding open arms beside a steaming coffee cup",
+   "broll": "steaming coffee cup",
+   "segundos": 7
+  },
+  {
+   "n": 3,
+   "texto": "Uno: una hora fija para dormir. Tu cuerpo ama la rutina más que los domingos de pereza. Apaga la pantalla veinte minutos antes.",
+   "emocion": "alegria",
+   "objeto": "reloj despertador",
+   "pose": "senalando",
+   "prompt_visual": "character pointing at an alarm clock showing bedtime, night sky behind",
+   "broll": "person sleeping bedroom",
+   "segundos": 10
+  },
+  {
+   "n": 4,
+   "texto": "Dos: agua cerca de tu puesto de trabajo. Un vaso al lado del teclado y listo. Cuando lo ves, lo tomas.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua",
+   "pose": "agachado",
+   "prompt_visual": "character crouching to place a glass of water next to a laptop",
+   "broll": "glass of water desk",
+   "segundos": 8
+  },
+  {
+   "n": 5,
+   "texto": "Tres: párate cada hora. Dos minutos, estira la espalda, mira lejos. Tu cuello no es de cemento.",
+   "emocion": "alegria",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "character stretching arms up at the bottom of a staircase, office hint",
+   "broll": "office stretching break",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Cuatro: respira tres minutos cuando el estrés aprieta. Cuatro: camina quince minutos al salir. Y cinco: cena liviano, sin pelear con la almohada.",
+   "emocion": "alegria",
+   "objeto": "cuaderno con lista",
+   "pose": "letrero",
+   "prompt_visual": "character holding a sign with a numbered checklist, notebook on side",
+   "broll": "walking park evening",
+   "segundos": 11
+  },
+  {
+   "n": 7,
+   "texto": "Si hay dolor, insomnio fuerte o ansiedad que no cede, consulta a un profesional. Esto acompaña, no reemplaza.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno cerrado",
+   "pose": "butaco_tazas",
+   "prompt_visual": "calm character sitting on a stool with cups, gentle serious expression",
+   "broll": "doctor consultation talking",
+   "segundos": 7
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: elige UN hábito y anótalo en tu cuaderno ahora mismo. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "saludando",
+   "prompt_visual": "character waving cheerfully holding a notebook and pencil",
+   "broll": "writing notebook coffee",
+   "segundos": 6
+  }
+ ],
+ "reto_de_hoy": "Elige UNO de los 5 hábitos, escríbelo en tu cuaderno con la hora exacta en que lo harás hoy y cuéntalo en comentarios.",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que dormiste bien de verdad? Te dejo 5 hábitos baratos para llegar entero a diciembre, antes de que el año te pase factura.",
+  "Dicen que diciembre se llega cansado, pero no es obligatorio. Tu cuerpo lleva meses avisando, y estos 5 hábitos baratos aún te dan tiempo.",
+  "El año pasado llegué a diciembre sin energía, con la espalda hecha nudo. Este año aprendí 5 hábitos baratos, y te los cuento antes de que acabe el año."
+ ],
+ "palabras": 162,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

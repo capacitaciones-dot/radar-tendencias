@@ -1,0 +1,109 @@
+{
+ "titulo": "Tres hermanas dieron vueltas a una mesa y vendieron dos",
+ "titulos_alternativos": [
+  "Tres hermanas caminaron cada noche en círculos y vendieron dos copias",
+  "Pagaron su propio libro, vendió dos copias… y siguió lo mejor"
+ ],
+ "descripcion": "Cuentan que tres hermanas caminaban cada noche alrededor de una mesa, conversando sus historias. En 1846 pagaron de su bolsillo un libro de poemas con seudónimos masculinos. ¿Qué pasó después? Fuente: Elizabeth Gaskell, «The Life of Charlotte Brontë» (1857) y Charlotte Brontë, «Biographical Notice» (1850). ¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#amor",
+  "#vinculos",
+  "#hermanas",
+  "#brontë"
+ ],
+ "miniatura": {
+  "texto": "DOS COPIAS",
+  "emocion": "sorpresa",
+  "objeto": "taza de café sobre una mesa de madera",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Tres hermanas daban vueltas a una mesa cada noche, sin ir a ninguna parte.",
+   "emocion": "curiosidad",
+   "objeto": "mesa de comedor antigua",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista character waving beside an old wooden dining table at night, warm candlelight",
+   "broll": "old wooden dining table",
+   "segundos": 4
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que en la casa parroquial de Haworth, en Yorkshire, vivían Charlotte, Emily y Anne Brontë. Cuando caía la noche, caminaban alrededor de la mesa del comedor, conversando sus historias.",
+   "emocion": "ternura",
+   "objeto": "cuaderno y vela",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista seated on a stool with cups, cozy parsonage dining room, three sisters silhouettes walking around a table",
+   "broll": "Yorkshire moors",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Así lo cuenta Elizabeth Gaskell en la biografía de Charlotte. No había público ni escenario. Solo tres hermanas, una mesa y muchas ganas de contarse cosas.",
+   "emocion": "calidez",
+   "objeto": "taza de café humeante",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with open arms, steaming coffee cup, warm candlelit room with writing desk",
+   "broll": "candlelit writing desk",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "En 1846 pagaron de su bolsillo un libro de poemas. Lo firmaron como Currer, Ellis y Acton Bell, nombres que sonaban a hombre. Se arriesgaron… sin garantía de nada.",
+   "emocion": "esperanza",
+   "objeto": "libro de poemas",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign with three pen names, vintage poetry book on a desk, 1846 style",
+   "broll": "vintage poetry book",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Y entonces llegó el silencio. Años después, Charlotte recordó que el libro vendió solo dos ejemplares. Dos. Ni diez, ni cien. Dos.",
+   "emocion": "tristeza",
+   "objeto": "libro cerrado y mesa vacía",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon barista lying down sadly next to a closed book on an empty table, dim light",
+   "broll": "closed antique book",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Pero siguieron caminando alrededor de esa mesa. Y al año siguiente, en 1847, salieron Jane Eyre, Cumbres borrascosas y Agnes Grey. El libro de dos copias fue el paso previo a tres novelas que se siguen leyendo casi dos siglos después.",
+   "emocion": "asombro",
+   "objeto": "tres libros",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista jumping in surprise, three classic novels glowing on a wooden table",
+   "broll": "classic novels stack",
+   "segundos": 12
+  },
+  {
+   "n": 7,
+   "texto": "Cuentan que los vínculos que te acompañan cuando nadie aplaude sostienen más de lo que parece. ¿Seguirías creando con dos lectores o esperarías a tener aplausos? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at the viewer holding a coffee cup, warm cafe light",
+   "broll": "coffee cup steam",
+   "segundos": 10
+  }
+ ],
+ "pregunta_final": "¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "reto_de_hoy": "¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "ganchos_alternativos": [
+  "Pagaron su propio libro y vendieron dos copias. Dos.",
+  "Caminaban en círculos cada noche, y de ahí salieron tres clásicos.",
+  "Tres hermanas, una mesa y un libro que casi nadie compró."
+ ],
+ "palabras": 195,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "amor-escribianalrededordeunam",
+ "visual": "broll"
+}
