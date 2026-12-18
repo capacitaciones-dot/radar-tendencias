@@ -1,0 +1,99 @@
+{
+ "titulo": "Doce marineros probaron seis remedios y uno ganó",
+ "titulos_alternativos": [
+  "Un cirujano probó seis remedios en doce hombres",
+  "Dos naranjas salvaron a un marinero y nadie hizo caso"
+ ],
+ "descripcion": "En 1747, en pleno mar, un cirujano repartió seis remedios entre doce marineros enfermos. Uno solo funcionó, y la Armada tardó casi 50 años en aplicarlo.\nFuente: James Lind, A Treatise of the Scurvy (1753); Royal College of Physicians of Edinburgh.\n¿Tú habrías probado la naranja o te habrías quedado con la sidra?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#salud",
+  "#bienestar",
+  "#habitos",
+  "#nutricion"
+ ],
+ "miniatura": {
+  "texto": "SEIS REMEDIOS, UNO",
+  "emocion": "sorpresa",
+  "objeto": "naranja",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Doce marineros enfermos, una mesa de barco y seis remedios distintos.",
+   "emocion": "intriga",
+   "objeto": "naranja",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista character holding an orange beside a rustic ship table with six small cups",
+   "broll": "old sailing ship deck",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que en 1747, a bordo del barco británico HMS Salisbury, un cirujano escocés llamado James Lind miraba preocupado a sus marineros. Tenían escorbuto, una enfermedad que mataba a miles de hombres en alta mar.",
+   "emocion": "preocupación",
+   "objeto": "cuaderno",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon surgeon in 18th century clothes looking worried at sick sailors below deck of a wooden ship",
+   "broll": "wooden ship below deck",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Y Lind hizo algo raro para su época: en vez de adivinar, eligió a doce hombres con síntomas parecidos y los repartió en seis parejas. Cada pareja recibió algo distinto: sidra, vinagre, agua de mar, un elixir ácido, una pasta de especias.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno",
+   "pose": "agachado",
+   "prompt_visual": "cartoon sailors in pairs each receiving a different remedy: cider, vinegar, seawater, spice paste",
+   "broll": "ship galley kitchen",
+   "segundos": 15
+  },
+  {
+   "n": 4,
+   "texto": "Y la sexta pareja recibió lo más simple del mundo: dos naranjas y un limón al día. Nadie apostaba por eso. Pasaban las horas, los días, y el barco seguía meciéndose, lleno de hombres que no sabían si estaban en la pareja correcta.",
+   "emocion": "tensión",
+   "objeto": "naranja",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon two sailors eating oranges and a lemon while others look pale and tired on a ship deck",
+   "broll": "oranges and lemons",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "En pocos días, los dos marineros de los cítricos mejoraron de forma notable. Uno incluso pudo volver al servicio. Lind publicó el resultado en 1753. Pero la Armada no incluyó el jugo de limón en las raciones hasta 1795.",
+   "emocion": "sorpresa",
+   "objeto": "limón",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon sailor jumping with energy holding a lemon while the crew watches amazed",
+   "broll": "lemons fresh fruit",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "La respuesta estaba clara en un experimento de doce hombres, y tardaron casi medio siglo en creerla. A veces lo que tu cuerpo necesita está en la mesa de siempre; lo difícil es creerle a lo sencillo. ¿Tú habrías probado la naranja o te habrías quedado con la sidra? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista character with open arms holding a cup of coffee and an orange on a rustic table",
+   "broll": "orange juice morning table",
+   "segundos": 12
+  }
+ ],
+ "pregunta_final": "¿Naranja o sidra?",
+ "reto_de_hoy": "¿Naranja o sidra?",
+ "ganchos_alternativos": [
+  "Seis remedios, doce hombres y solo uno funcionó.",
+  "Una naranja y un limón le ganaron a cinco remedios en pleno mar.",
+  "En 1747 un cirujano hizo un experimento que la Armada ignoró casi 50 años."
+ ],
+ "palabras": 226,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-6remedios12marinerosylaa",
+ "visual": "broll"
+}

@@ -1,0 +1,118 @@
+{
+ "titulo": "5 hábitos que tu cuerpo te pide antes de diciembre",
+ "titulos_alternativos": [
+  "5 hábitos de salud para empezar ANTES de diciembre",
+  "Tu cuerpo llega cansado a diciembre: 5 ajustes ya"
+ ],
+ "descripcion": "Se acaba el año y tu cuerpo lo siente: sueño corto, estrés y comida a la carrera. Germancho te da 5 hábitos pequeños de salud, sueño y bienestar laboral para llegar mejor a diciembre. Esto no reemplaza al médico: si hay síntomas, consulta a un profesional. Haz el reto de hoy y cuéntamelo en comentarios.",
+ "hashtags": [
+  "#Salud",
+  "#Habitos",
+  "#Bienestar",
+  "#Sueño",
+  "#EstresLaboral",
+  "#SoyIntegral",
+  "#Germancho",
+  "#CafeConProposito"
+ ],
+ "miniatura": {
+  "texto": "ANTES DE DICIEMBRE",
+  "emocion": "sorpresa",
+  "objeto": "taza de café con un calendario al lado",
+  "pose": "letrero"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Se acaba el año, y tu cuerpo ya lo está sintiendo. Hoy te doy 5 hábitos para llegar mejor a diciembre.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con hojas arrancadas",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista character holding a torn calendar, surprised face, warm coffee shop background",
+   "broll": "calendar pages falling",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Y no es para que vivas con miedo. Es para que te adelantes. Fin de año trae más pendientes, más cena, menos sueño. Mejor prepararte ahora que apagar incendios después.",
+   "emocion": "calma",
+   "objeto": "taza de café humeante",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "friendly cartoon character with open arms next to a steaming coffee cup, calm mood",
+   "broll": "steaming coffee cup morning",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Uno: una hora fija para dormir. Tu cuerpo ama la rutina. Misma hora, aunque sea viernes. Si hoy duermes mejor, mañana rindes mejor.",
+   "emocion": "alegria",
+   "objeto": "reloj despertador y luna",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at an alarm clock with a crescent moon, night blue tones",
+   "broll": "person sleeping bedroom night",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Dos: toma agua antes del café. Un vaso al despertar. Tu cuerpo pasó horas sin líquido. Dale agua primero, y después disfruta tu taza.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua junto a una taza",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character sitting on stool with a glass of water and a coffee cup side by side",
+   "broll": "pouring glass of water",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Tres: muévete cinco minutos cada dos horas de trabajo. Levántate, estira la espalda, mira lejos. Tu cuello y tu cabeza te lo van a agradecer.",
+   "emocion": "alegria",
+   "objeto": "silla de oficina y escritorio",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character jumping up from an office chair stretching arms, desk with laptop",
+   "broll": "office worker stretching desk",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Cuatro: cena ligera y sin pantalla. Tu mente necesita bajar el volumen. Y cinco: cada tarde, tres respiraciones lentas antes de contestar ese mensaje que te tensa.",
+   "emocion": "calma",
+   "objeto": "plato ligero y celular boca abajo",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching next to a light dinner plate and a phone face down on a table",
+   "broll": "light dinner table evening",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "Si arrastras síntomas, cansancio extremo o insomnio de semanas, consulta a un profesional. Esto acompaña, no reemplaza al médico.",
+   "emocion": "calma",
+   "objeto": "cuaderno con una cruz de salud",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign with a small health cross, notebook beside, gentle tone",
+   "broll": "doctor consultation talking",
+   "segundos": 7
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: escoge UNO de los cinco y haz el primer paso ahora mismo. Un vaso de agua cuenta. Cuéntame cuál elegiste. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz sobre una taza",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a small staircase with a notebook and coffee cup at the top, cheerful",
+   "broll": "writing in notebook coffee",
+   "segundos": 8
+  }
+ ],
+ "reto_de_hoy": "Escoge uno de los 5 hábitos y haz su primer paso ahora: toma un vaso de agua, programa la alarma de tu hora de dormir o levántate a estirarte 2 minutos. Luego cuéntalo en comentarios.",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que dormiste bien? Se acaba el año y tu cuerpo ya lo siente. Hoy te doy 5 hábitos para llegar mejor a diciembre.",
+  "Todos dicen que empiezas hábitos en enero, pero tu cuerpo necesita ayuda ahora. Hoy te doy 5 hábitos para llegar mejor a diciembre.",
+  "El año pasado llegué a diciembre agotado, con sueño corto y la cabeza a mil. No quiero eso para ti. Estos son 5 hábitos para llegar mejor."
+ ],
+ "palabras": 197,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

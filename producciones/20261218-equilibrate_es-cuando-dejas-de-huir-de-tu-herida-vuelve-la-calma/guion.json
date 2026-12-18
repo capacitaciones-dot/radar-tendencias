@@ -1,0 +1,107 @@
+{
+ "titulo": "Cuando dejas de huir de tu herida, vuelve la calma",
+ "titulos_alternativos": [
+  "Lo que no sanas, lo repites en tu pareja",
+  "Tu paz no se perdió: la dejaste en una herida vieja"
+ ],
+ "descripcion": "¿Sientes que repites los mismos patrones en el amor? Muchas veces no es mala suerte: es una herida emocional que sigue hablando por ti. Germancho te muestra, con un café de por medio, cómo empezar a reconocerla y a volver a ti. Hoy te dejo un reto de menos de 5 minutos. Haz el reto y cuéntame en los comentarios cómo te fue.",
+ "hashtags": [
+  "#sanacionemocional",
+  "#amorpropio",
+  "#relacionesdepareja",
+  "#pazinterior",
+  "#crecimientopersonal",
+  "#equilibrate",
+  "#cafeconproposito"
+ ],
+ "miniatura": {
+  "texto": "Sana tu herida",
+  "emocion": "tristeza",
+  "objeto": "taza de café con una grieta",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Lo que más duele en tu relación quizá ni siquiera es de tu pareja. Es mucho más viejo.",
+   "emocion": "sorpresa",
+   "objeto": "taza con una grieta",
+   "pose": "senalando",
+   "prompt_visual": "cracked coffee cup on a table, soft morning light",
+   "broll": "couple arguing at home",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Esa inquietud sin motivo, esos mismos patrones de siempre, tienen un origen. Y casi nunca es el de ahora.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno abierto",
+   "pose": "triste_acostado",
+   "prompt_visual": "open notebook with repeated circular scribbles",
+   "broll": "woman thinking window",
+   "segundos": 7
+  },
+  {
+   "n": 3,
+   "texto": "Primero, reconoce el dolor. Si lo niegas o lo minimizas, no se va: solo se esconde en la taza.",
+   "emocion": "tristeza",
+   "objeto": "taza tapada con un platico",
+   "pose": "agachado",
+   "prompt_visual": "coffee cup covered with a small saucer",
+   "broll": "hands holding coffee cup",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Después, mira cómo se cuela en tus vínculos: miedo a que te dejen, desconfianza, necesidad de aprobación. Eso no te hace débil, te hace humano.",
+   "emocion": "sorpresa",
+   "objeto": "dos tazas separadas",
+   "pose": "butaco_tazas",
+   "prompt_visual": "two coffee cups far apart on a table",
+   "broll": "couple distance sofa",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Comprender de dónde viene no es buscar culpables. Es dejar de pelear contigo y empezar a entenderte.",
+   "emocion": "alegria",
+   "objeto": "escalera pequeña",
+   "pose": "escalera",
+   "prompt_visual": "small wooden ladder leaning on a wall, warm tones",
+   "broll": "person climbing stairs sunrise",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Sanar es un proceso, no un interruptor. Algunos días avanzas un escalón y otros descansas. Ambos cuentan. Si lo sientes muy pesado, buscar a un profesional también es amor propio.",
+   "emocion": "alegria",
+   "objeto": "escalera con un escalón iluminado",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "staircase with one glowing step, soft light",
+   "broll": "calm woman morning coffee",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: en tu cuaderno escribe una frase: «Esto me dolió y hoy lo reconozco». Tres minutos, sin juzgarte. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "letrero",
+   "prompt_visual": "notebook and pencil next to a warm coffee cup",
+   "broll": "writing in journal",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno durante tres minutos: «Esto me dolió y hoy lo reconozco», sin juzgarte ni corregirte.",
+ "ganchos_alternativos": [
+  "¿Y si lo que te pelea en tu pareja no es tu pareja, sino algo que te pasó hace años y nunca terminaste de mirar?",
+  "Te dijeron que el problema era el otro, pero la tranquilidad que perdiste no se la llevó nadie: se quedó guardada en una herida que aún no miras.",
+  "Yo también pensé que mis peleas eran por cosas de hoy, hasta que descubrí que estaba discutiendo con algo mucho más viejo que mi pareja."
+ ],
+ "palabras": 153,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

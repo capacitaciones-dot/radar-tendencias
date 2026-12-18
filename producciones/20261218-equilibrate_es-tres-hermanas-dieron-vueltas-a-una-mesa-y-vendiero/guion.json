@@ -1,0 +1,99 @@
+{
+ "titulo": "Tres hermanas dieron vueltas a una mesa y vendieron dos",
+ "titulos_alternativos": [
+  "Tres hermanas caminaron cada noche en círculo y vendieron dos libros",
+  "Pagaron su propio libro, vendieron dos copias… y siguieron"
+ ],
+ "descripcion": "Tres hermanas daban vueltas a una mesa cada noche, hablando de sus historias. Pagaron su primer libro con su propio dinero y casi nadie lo compró. Pero ese no fue el final.\nFuente: Elizabeth Gaskell, «The Life of Charlotte Brontë» (1857); Charlotte Brontë, «Biographical Notice» (1850); Brontë Parsonage Museum.\n¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#amorpropio",
+  "#vinculos",
+  "#hermanas",
+  "#equilibrate"
+ ],
+ "miniatura": {
+  "texto": "SOLO DOS COPIAS",
+  "emocion": "sorpresa",
+  "objeto": "mesa de comedor antigua con tres velas",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Tres hermanas daban vueltas a una mesa cada noche, hablando de sus historias.",
+   "emocion": "curiosidad",
+   "objeto": "mesa de comedor antigua",
+   "pose": "senalando",
+   "prompt_visual": "three women walking in circles around a wooden dining table at night, candlelight, 19th century parsonage",
+   "broll": "old wooden dining table",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que en una casa parroquial de Haworth, en Yorkshire, vivían Charlotte, Emily y Anne Brontë. Al caer la noche, caminaban alrededor de la mesa del comedor y conversaban sobre lo que escribían. Así lo contó Elizabeth Gaskell en la biografía de Charlotte.",
+   "emocion": "ternura",
+   "objeto": "taza de café humeante",
+   "pose": "butaco_tazas",
+   "prompt_visual": "stone parsonage house in Haworth Yorkshire, moors at dusk, warm window light",
+   "broll": "Yorkshire moors",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "En 1846 hicieron algo valiente: pagaron de su bolsillo un libro de poemas. Lo firmaron como Currer, Ellis y Acton Bell, nombres que sonaban a hombre. Nadie sabía que detrás había tres hermanas y una mesa.",
+   "emocion": "ilusión",
+   "objeto": "libro de poemas con tres seudónimos",
+   "pose": "letrero",
+   "prompt_visual": "vintage poetry book on a desk, handwritten pen names, quill and ink, soft candlelight",
+   "broll": "candlelit writing desk",
+   "segundos": 15
+  },
+  {
+   "n": 4,
+   "texto": "Y entonces llegó la espera. Semanas, meses. Años después, Charlotte recordó cuántos ejemplares se habían vendido. Dos. Dos copias. Tres hermanas, una mesa gastada de tanto girar, y dos lectores en todo el mundo.",
+   "emocion": "tristeza",
+   "objeto": "libro cerrado sobre la mesa",
+   "pose": "triste_acostado",
+   "prompt_visual": "closed book on empty wooden table, dim light, quiet room, melancholic mood",
+   "broll": "empty wooden table",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Pero siguieron caminando alrededor de esa mesa. Al año siguiente, en 1847, salieron Jane Eyre, Cumbres borrascosas y Agnes Grey. Tres novelas que se siguen leyendo casi dos siglos después.",
+   "emocion": "sorpresa",
+   "objeto": "tres novelas antiguas apiladas",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "three antique novels stacked on a wooden desk, golden light, sense of triumph",
+   "broll": "antique books stack",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "A veces el amor se parece a eso: alguien que camina contigo la noche entera, aunque nadie aplauda. Si el vínculo es de verdad, no necesita público. ¿Seguirías creando con dos lectores o esperarías a tener aplausos? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "dos tazas de café sobre la mesa",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "two coffee cups on a wooden table at night, warm candlelight, cozy atmosphere",
+   "broll": "two coffee cups",
+   "segundos": 14
+  }
+ ],
+ "pregunta_final": "¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "reto_de_hoy": "¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "ganchos_alternativos": [
+  "Pagaron su propio libro, lo firmaron con nombres falsos y vendieron dos copias.",
+  "Una mesa, tres hermanas y un libro que casi nadie compró. Esa fue la receta.",
+  "Vendieron dos libros en total. Y aun así, esa fue la mejor noticia de su vida."
+ ],
+ "palabras": 200,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "amor-escribianalrededordeunam",
+ "visual": "broll"
+}
