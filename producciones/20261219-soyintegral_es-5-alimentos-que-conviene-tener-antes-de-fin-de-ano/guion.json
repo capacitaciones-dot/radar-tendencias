@@ -1,0 +1,118 @@
+{
+ "titulo": "5 alimentos que conviene tener antes de fin de año",
+ "titulos_alternativos": [
+  "5 básicos de despensa que no deberías dejar para diciembre",
+  "Compra esto antes de que llegue diciembre (sin pánico)"
+ ],
+ "descripcion": "Cinco alimentos básicos de despensa para organizarte antes de las compras de fin de año, el frío y los apagones. Sin miedo, con calma y con un plan sencillo para ahorrar y comer bien. Haz el reto de hoy y cuéntame en comentarios qué tienes en tu alacena.",
+ "hashtags": [
+  "#despensa",
+  "#ahorro",
+  "#saludintegral",
+  "#habitos",
+  "#bienestar",
+  "#finDeAnio",
+  "#alimentacion",
+  "#SoyIntegral"
+ ],
+ "miniatura": {
+  "texto": "5 ANTES DE DICIEMBRE",
+  "emocion": "sorpresa",
+  "objeto": "alacena con latas, arroz y frijol",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Se acaba el año y tu alacena sigue vacía. Cinco básicos para adelantarte, sin miedo.",
+   "emocion": "sorpresa",
+   "objeto": "alacena casi vacía",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character surprised in front of an almost empty pantry shelf, calendar on the wall",
+   "broll": "empty pantry shelf",
+   "segundos": 8
+  },
+  {
+   "n": 2,
+   "texto": "Diciembre trae frío, posadas y precios que suben. Planear es más barato que correr. No es pánico: es orden.",
+   "emocion": "calma",
+   "objeto": "calendario de diciembre",
+   "pose": "letrero",
+   "prompt_visual": "character holding a sign next to a December calendar and a warm coffee cup, calm mood",
+   "broll": "december calendar winter",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Uno: arroz y frijol. Baratos, rinden y duran meses. Son la base de tu taza... digo, de tu plato.",
+   "emocion": "alegria",
+   "objeto": "bolsas de arroz y frijol",
+   "pose": "senalando",
+   "prompt_visual": "character pointing at bags of rice and beans on a wooden table, friendly kitchen",
+   "broll": "rice beans pantry",
+   "segundos": 10
+  },
+  {
+   "n": 4,
+   "texto": "Dos: avena. Rinde, llena y no pide refrigerador. Un desayuno sencillo para días fríos.",
+   "emocion": "alegria",
+   "objeto": "frasco de avena",
+   "pose": "butaco_tazas",
+   "prompt_visual": "character sitting on a stool with cups, jar of oats and a steaming bowl in front",
+   "broll": "oatmeal breakfast bowl",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Tres: aceite y leche en polvo. Valen más de lo que parece, porque duran y te salvan cuando falta todo lo demás.",
+   "emocion": "sorpresa",
+   "objeto": "botella de aceite y lata de leche en polvo",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "character with open arms beside a bottle of oil and a can of powdered milk",
+   "broll": "cooking oil powdered milk",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Cuatro: latas de atún, sardina o verduras. Lista la comida sin cocinar, perfecta si se va la luz. Revisa fechas y etiquetas.",
+   "emocion": "calma",
+   "objeto": "latas apiladas",
+   "pose": "agachado",
+   "prompt_visual": "character crouching to check a stack of canned food labels, flashlight beside",
+   "broll": "canned food shelf",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "Cinco: agua para beber. Calcula algunos litros por persona y guárdala bien cerrada. Tu cuerpo y tu mente lo agradecen.",
+   "emocion": "calma",
+   "objeto": "garrafón de agua",
+   "pose": "saludando",
+   "prompt_visual": "character waving next to a large water jug and glass, soft light",
+   "broll": "water jug kitchen",
+   "segundos": 9
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: abre tu alacena y anota tres cosas que te faltan. Compra una esta semana. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "escalera",
+   "prompt_visual": "character climbing a small ladder holding a notebook and pencil, pantry behind",
+   "broll": "writing grocery list",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Abre tu alacena, anota en tu cuaderno tres básicos que te faltan y compra uno esta semana, sin prisa y sin pánico.",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que miraste tu alacena de verdad? Mírala hoy: te cuento cinco básicos que no deberían faltar antes de fin de año.",
+  "Dicen que comprar con calma sale más barato que comprar con prisa. Y es cierto: cinco básicos para tener antes de que llegue diciembre.",
+  "El año pasado dejé mis compras para el último día y terminé con la alacena vacía y los precios por las nubes. Este año te cuento cinco básicos que sí conviene tener a tiempo."
+ ],
+ "palabras": 153,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

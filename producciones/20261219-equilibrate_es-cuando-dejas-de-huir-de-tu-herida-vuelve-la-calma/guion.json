@@ -1,0 +1,108 @@
+{
+ "titulo": "Cuando dejas de huir de tu herida, vuelve la calma",
+ "titulos_alternativos": [
+  "La herida que no ves decide cómo amas",
+  "Sanar no es olvidar: es volver a ti"
+ ],
+ "descripcion": "Hay heridas invisibles que influyen en cómo amas, confías y descansas. Germancho te cuenta, con una taza de café de por medio, por qué reconocerlas es el primer paso para volver a ti y mejorar tus vínculos. Amor propio, relaciones y bienestar emocional en menos de un minuto. Hoy te dejo un reto de menos de 5 minutos. Haz el reto y cuéntame cómo te fue en los comentarios.",
+ "hashtags": [
+  "#amorpropio",
+  "#sanacionemocional",
+  "#relaciones",
+  "#bienestaremocional",
+  "#pareja",
+  "#germancho",
+  "#equilibrate",
+  "#cafeconproposito"
+ ],
+ "miniatura": {
+  "texto": "Sana tu herida",
+  "emocion": "tristeza",
+  "objeto": "taza de café con una grieta",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Hay heridas que no se ven, pero deciden cómo amas, cómo confías y hasta cómo duermes.",
+   "emocion": "tristeza",
+   "objeto": "taza de café con una grieta",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon character lying sadly next to a cracked coffee cup, warm soft background",
+   "broll": "person looking out window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Y aquí viene lo raro: muchas veces no duele lo que pasó, duele lo que hiciste para no sentirlo.",
+   "emocion": "sorpresa",
+   "objeto": "cuaderno cerrado",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a closed notebook, curious expression",
+   "broll": "closed notebook table",
+   "segundos": 7
+  },
+  {
+   "n": 3,
+   "texto": "Primer paso: ponle nombre. No lo niegues ni lo minimices. Lo que no nombras, manda desde la sombra.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno y lápiz",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching, writing in a notebook, soft light",
+   "broll": "writing in notebook",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Segundo paso: mira de dónde viene. Una infancia, una pérdida, un vínculo que te dejó la taza medio vacía. Entender no es justificar: es darle sentido.",
+   "emocion": "tristeza",
+   "objeto": "taza medio vacía",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character sitting on a stool with a half empty cup, reflective mood",
+   "broll": "empty coffee cup",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Tercero: mira cómo se cuela hoy. En la pareja, en la familia, en esa voz que te dice que no mereces. Ahí es donde dices: «eso me pasa a mí».",
+   "emocion": "sorpresa",
+   "objeto": "espejo pequeño",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character surprised holding a small mirror, lightbulb moment",
+   "broll": "woman looking in mirror",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Y el amor empieza por no abandonarte. Tu pareja es un espejo, no una solución. Si pesa mucho, acompañarte de un profesional también es cuidarte.",
+   "emocion": "alegria",
+   "objeto": "escalera pequeña",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a small staircase toward warm light, hopeful",
+   "broll": "couple walking sunset",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: toma tu cuaderno y escribe una frase: «Hay una herida que hoy me acompaña, y es esta». Solo una. Eso ya es empezar. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno abierto y taza de café",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign with a notebook and coffee cup, warm smile",
+   "broll": "hand writing journal coffee",
+   "segundos": 10
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno, en un minuto, una sola frase que empiece con «Hay una herida que hoy me acompaña, y es esta». No la analices: solo nómbrala y respira tres veces.",
+ "ganchos_alternativos": [
+  "¿Y si lo que te cuesta en el amor no es falta de ganas, sino una herida vieja que sigue mandando sin que lo notes?",
+  "Dato que casi nadie dice: no te cuesta confiar por lo que te hicieron, sino por lo que aprendiste a hacer para no volver a sentirlo.",
+  "Hace años yo decía que estaba bien mientras me alejaba de todos. No estaba bien: estaba protegiendo una herida que ni sabía que tenía."
+ ],
+ "palabras": 165,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
