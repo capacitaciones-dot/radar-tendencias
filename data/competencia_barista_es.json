@@ -1,53 +1,53 @@
 {
  "perfil": "barista_es",
  "canal": "El Barista del Ser · Historias",
- "generado": "2026-12-14T16:46:36",
+ "generado": "2026-12-20T08:59:30",
  "canales": [],
  "analisis": {
   "formulas_titulo": [
    {
-    "plantilla": "SIN DATOS: el informe llegó con 0 canales competidores",
+    "plantilla": "SIN DATOS: el informe llegó vacío (0 canales)",
     "ejemplos": [
-     "Sin ejemplos reales: la lista llegó vacía",
-     "No invento títulos de terceros para no falsear el análisis",
-     "Reenvía el informe con los últimos 30 videos de cada canal"
+     "No hay ejemplos reales: la lista de competidores vino vacía []",
+     "No voy a inventar títulos ni métricas de canales que no existen en el informe",
+     "Vuelve a correr el informe con al menos 3 canales para extraer fórmulas reales"
     ]
    }
   ],
-  "formato_y_cadencia": "Sin métricas no puedo decir qué formato ni cadencia les funciona a otros canales. Hipótesis de prueba para nosotros, no hallazgo: 3 shorts por semana más 1 video largo de historia cada 7 a 10 días, y comparar retención a las 2 semanas.",
-  "como_venden": "Sin datos de competidores no puedo afirmar cómo venden ni cómo cierran. Para nuestro canal el cierre queda como lo marca la marca: una acción pequeña (Reto de hoy) y una invitación suave al libro, sin empujar la venta.",
-  "hueco": "No puedo identificar un hueco real porque no hay ningún canal analizado. Hipótesis a validar con datos: pocos canales cuentan historias reales de sobremesa que parten de un café y terminan en salud, dinero o amor con un reto accionable. Confírmalo en cuanto tengas el informe.",
+  "formato_y_cadencia": "Sin datos no hay formato ni cadencia que comparar. Cuando el informe traiga canales, mira primero la proporción de shorts frente a largos y cuántas veces publican por semana en sus últimos 30 videos.",
+  "como_venden": "Sin datos no puedo decir qué venden ni cómo cierran. Cuando haya canales, revisa el último minuto de sus videos y las descripciones: si invitan a un libro, a una comunidad o a un curso, y con qué frase.",
+  "hueco": "No se puede afirmar un hueco real sin ver a nadie. Hipótesis a validar, no hallazgo: el formato de historia de sobremesa que empieza con un café y termina en salud, dinero o amor, narrado en primera persona y con un Reto de hoy de menos de 5 minutos.",
   "plan_replica": [
-   "Día 1: vuelve a correr el informe de competidores y verifica que traiga canales y sus últimos 30 videos con métricas",
-   "Día 2 a 3: publica 2 shorts de historia con la misma estructura (gancho, café, giro, Reto de hoy) como línea base propia",
-   "Día 4 a 7: publica 1 video largo de historia y anota vistas, retención y comentarios del Reto de hoy",
-   "Semana 2: duplica el formato con mejor retención y prueba 2 variantes de título sobre la misma historia",
-   "Cierre de semana 2: compara tus números con el informe de competidores ya completo y ajusta plantillas y cadencia"
+   "Día 1: vuelve a generar el informe con 5 a 8 canales de coaching, desarrollo personal y propósito en español, para tener métricas reales.",
+   "Días 2 a 3: mientras tanto, publica 2 shorts de prueba con el formato de historia breve más Reto de hoy, para tener una línea base propia.",
+   "Días 4 a 7: anota vistas, retención y comentarios de esos shorts; el reto que más comentarios genere te dice qué tema repetir.",
+   "Días 8 a 10: con el informe nuevo, extrae 3 plantillas de título de los videos con más vistas y adáptalas a tu voz sin copiar frases.",
+   "Días 11 a 14: publica 1 video largo de historia de sobremesa y cierra con una invitación suave al libro, sin empujar la venta."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "Una taza de café me enseñó a decir que no",
+    "titulo": "Tu café se enfrió, tu decisión también: el Reto de hoy",
     "formato": "short"
    },
    {
-    "titulo": "El día que mi cuenta quedó en cero y un café me ordenó la cabeza",
+    "titulo": "La taza que me enseñó a pedir lo que necesitaba",
     "formato": "largo"
    },
    {
-    "titulo": "Lo que le dije a mi ex frente a un café frío",
+    "titulo": "¿Cuándo fue la última vez que te sentaste contigo?",
     "formato": "short"
    },
    {
-    "titulo": "Un café, un cuaderno y la decisión que cambió mi semana",
+    "titulo": "Una escalera, un cuaderno y una conversación pendiente",
     "formato": "largo"
    },
    {
-    "titulo": "Mi abuela servía el café así y ahora entiendo por qué",
+    "titulo": "Lo que descubrí sobre mi dinero mientras servía un café",
+    "formato": "largo"
+   },
+   {
+    "titulo": "Tres minutos y una taza: tu reto para volver a ti",
     "formato": "short"
-   },
-   {
-    "titulo": "Tres cafés, tres conversaciones, una sola verdad sobre el dinero",
-    "formato": "largo"
    }
   ]
  }

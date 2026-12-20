@@ -1,277 +1,70 @@
 {
  "perfil": "mitribu_es",
  "canal": "Mi Tribu · Dinero",
- "generado": "2026-12-14T16:45:51",
+ "generado": "2026-12-20T08:58:44",
  "canales": [
-  {
-   "canal_id": "UCUjHnN75baaXjwU9eJ9L0BA",
-   "canal": "leo casas orlando",
-   "url": "https://www.youtube.com/channel/UCUjHnN75baaXjwU9eJ9L0BA",
-   "suscriptores": 1000,
-   "pais": "US",
-   "n_virales_radar": 7,
-   "videos_analizados": 30,
-   "videos_por_semana": 3.8,
-   "pct_shorts": 70,
-   "duracion_media_largos_min": 12.1,
-   "duracion_media_shorts_s": 58,
-   "mediana_vistas": 3941.0,
-   "vistas_top": 157586,
-   "outlier_top": 40.0,
-   "engagement_medio": 0.022,
-   "horas_publicacion": [
-    "12:00",
-    "16:00",
-    "15:00"
-   ],
-   "dias_publicacion": [
-    "sáb",
-    "mar",
-    "dom"
-   ],
-   "pct_titulos_con_numero": 33,
-   "pct_videos_con_oferta": 13,
-   "ofertas": [
-    "comunidad",
-    "curso"
-   ],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "🚨 ¿Por qué podrían SUBIR las CASAS en FLORIDA en 2027? ¡Pocos te lo explican!",
-     "vistas": 157586,
-     "duracion_s": 58,
-     "url": "https://www.youtube.com/watch?v=yryUtzuUW6M",
-     "miniatura": "https://i.ytimg.com/vi/yryUtzuUW6M/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Cómo pagar tu HIPOTECA antes de tiempo y ahorrar miles en intereses 🏠💰",
-     "vistas": 73347,
-     "duracion_s": 58,
-     "url": "https://www.youtube.com/watch?v=egL27cwHJAY",
-     "miniatura": "https://i.ytimg.com/vi/egL27cwHJAY/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¡FORECLOSURES en Florida 2027! ¿La gran oportunidad para comprar?",
-     "vistas": 59766,
-     "duracion_s": 58,
-     "url": "https://www.youtube.com/watch?v=1G2rPwXGEk4",
-     "miniatura": "https://i.ytimg.com/vi/1G2rPwXGEk4/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Préstamo FHA o CONVENCIONAL? Descubre cuál te puede ahorrar miles de dólares 🏠💰",
-     "vistas": 40796,
-     "duracion_s": 58,
-     "url": "https://www.youtube.com/watch?v=YsUTFnSpwjU",
-     "miniatura": "https://i.ytimg.com/vi/YsUTFnSpwjU/maxresdefault.jpg"
-    },
-    {
-     "titulo": "El secreto para comprar tu primera casa en Florida en 2027.",
-     "vistas": 27221,
-     "duracion_s": 58,
-     "url": "https://www.youtube.com/watch?v=-6m2WLtHX9I",
-     "miniatura": "https://i.ytimg.com/vi/-6m2WLtHX9I/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCKKICeQaZ1EHjaTWVcU8Bmg",
-   "canal": "Nexestates",
-   "url": "https://www.youtube.com/channel/UCKKICeQaZ1EHjaTWVcU8Bmg",
-   "suscriptores": 3530,
-   "pais": "",
-   "n_virales_radar": 6,
-   "videos_analizados": 30,
-   "videos_por_semana": 3.0,
-   "pct_shorts": 100,
-   "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 52,
-   "mediana_vistas": 3777.0,
-   "vistas_top": 527024,
-   "outlier_top": 139.5,
-   "engagement_medio": 0.0093,
-   "horas_publicacion": [
-    "14:00",
-    "13:00",
-    "15:00"
-   ],
-   "dias_publicacion": [
-    "mar",
-    "jue",
-    "dom"
-   ],
-   "pct_titulos_con_numero": 30,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "Ranking de las mejores ciudades para vivir en España 🇪🇸",
-     "vistas": 527024,
-     "duracion_s": 70,
-     "url": "https://www.youtube.com/watch?v=sXR9Gn35gdo",
-     "miniatura": "https://i.ytimg.com/vi/sXR9Gn35gdo/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Cuál es el mejor banco para pedir una hipoteca en España? 🏡💰",
-     "vistas": 147415,
-     "duracion_s": 44,
-     "url": "https://www.youtube.com/watch?v=C0J8NOZtjgc",
-     "miniatura": "https://i.ytimg.com/vi/C0J8NOZtjgc/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Cuánto dinero necesitas para vivir en España en 2026? 💸🏙️",
-     "vistas": 124947,
-     "duracion_s": 54,
-     "url": "https://www.youtube.com/watch?v=4XTbU3tam3M",
-     "miniatura": "https://i.ytimg.com/vi/4XTbU3tam3M/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Qué pueblo de la Costa Brava recomendarías y cuál evitarías?",
-     "vistas": 101711,
-     "duracion_s": 51,
-     "url": "https://www.youtube.com/watch?v=a7Gz_Q9ZPrU",
-     "miniatura": "https://i.ytimg.com/vi/a7Gz_Q9ZPrU/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Quién paga las reparaciones en un piso de alquiler? 💡🏡",
-     "vistas": 77672,
-     "duracion_s": 50,
-     "url": "https://www.youtube.com/watch?v=Qy_ohXP2bco",
-     "miniatura": "https://i.ytimg.com/vi/Qy_ohXP2bco/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCtDZMvpk2Ka5RewZM2EM8gg",
-   "canal": "República AFAP",
-   "url": "https://www.youtube.com/channel/UCtDZMvpk2Ka5RewZM2EM8gg",
-   "suscriptores": 1470,
-   "pais": "UY",
-   "n_virales_radar": 6,
-   "videos_analizados": 30,
-   "videos_por_semana": 3.2,
-   "pct_shorts": 100,
-   "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 29,
-   "mediana_vistas": 644.5,
-   "vistas_top": 285854,
-   "outlier_top": 443.5,
-   "engagement_medio": 0.0015,
-   "horas_publicacion": [
-    "12:00",
-    "11:00",
-    "10:00"
-   ],
-   "dias_publicacion": [
-    "jue",
-    "lun",
-    "mar"
-   ],
-   "pct_titulos_con_numero": 3,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "República AFAP presentó “2x3 Ahorro”, una gira nacional que combinó educación financiera con humor",
-     "vistas": 285854,
-     "duracion_s": 57,
-     "url": "https://www.youtube.com/watch?v=9G167vCR8zk",
-     "miniatura": "https://i.ytimg.com/vi/9G167vCR8zk/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Desmitifiquemos que hablar de plata no es bueno y organicemos nuestras finanzas",
-     "vistas": 182007,
-     "duracion_s": 25,
-     "url": "https://www.youtube.com/watch?v=U7221AAu_G0",
-     "miniatura": "https://i.ytimg.com/vi/U7221AAu_G0/maxresdefault.jpg"
-    },
-    {
-     "titulo": "A veces no gastamos por necesidad, sino por lo que sentimos en ese momento",
-     "vistas": 167611,
-     "duracion_s": 24,
-     "url": "https://www.youtube.com/watch?v=Tq1w4l_7yOA",
-     "miniatura": "https://i.ytimg.com/vi/Tq1w4l_7yOA/hqdefault.jpg"
-    },
-    {
-     "titulo": "Organizar nuestras deudas puede ser el comienzo para recuperar el control de las finanzas",
-     "vistas": 79401,
-     "duracion_s": 28,
-     "url": "https://www.youtube.com/watch?v=ED3RtgLge0o",
-     "miniatura": "https://i.ytimg.com/vi/ED3RtgLge0o/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Aprendimos a guardar, pero ¿aprendimos realmente a manejar nuestras finanzas?",
-     "vistas": 73552,
-     "duracion_s": 30,
-     "url": "https://www.youtube.com/watch?v=0ZyaspZrrug",
-     "miniatura": "https://i.ytimg.com/vi/0ZyaspZrrug/maxresdefault.jpg"
-    }
-   ]
-  },
   {
    "canal_id": "UC4LT5IP-BWKiDT_hj_cCtaQ",
    "canal": "EconomiaGlobal",
    "url": "https://www.youtube.com/channel/UC4LT5IP-BWKiDT_hj_cCtaQ",
-   "suscriptores": 1080,
+   "suscriptores": 2530,
    "pais": "AR",
-   "n_virales_radar": 5,
+   "n_virales_radar": 6,
    "videos_analizados": 30,
-   "videos_por_semana": 16.2,
+   "videos_por_semana": 15.0,
    "pct_shorts": 100,
    "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 59,
-   "mediana_vistas": 9187.0,
-   "vistas_top": 261350,
-   "outlier_top": 28.4,
-   "engagement_medio": 0.0012,
+   "duracion_media_shorts_s": 58,
+   "mediana_vistas": 21406.5,
+   "vistas_top": 277816,
+   "outlier_top": 13.0,
+   "engagement_medio": 0.0013,
    "horas_publicacion": [
-    "10:00",
     "15:00",
+    "10:00",
     "14:00"
    ],
    "dias_publicacion": [
+    "mié",
     "lun",
-    "mar",
-    "mié"
+    "jue"
    ],
-   "pct_titulos_con_numero": 7,
+   "pct_titulos_con_numero": 10,
    "pct_videos_con_oferta": 0,
    "ofertas": [],
    "plataformas": [],
    "top5": [
     {
      "titulo": "Cómo calcular cuánto dinero necesitas para vivir de inversiones seguras sin ser millonario",
-     "vistas": 261350,
+     "vistas": 277816,
      "duracion_s": 54,
      "url": "https://www.youtube.com/watch?v=_oGslBl7RrI",
      "miniatura": "https://i.ytimg.com/vi/_oGslBl7RrI/maxresdefault.jpg"
     },
     {
      "titulo": "Acciones o ETF durante 30 años",
-     "vistas": 78965,
+     "vistas": 81422,
      "duracion_s": 74,
      "url": "https://www.youtube.com/watch?v=jdsTQTuEIKs",
      "miniatura": "https://i.ytimg.com/vi/jdsTQTuEIKs/maxresdefault.jpg"
     },
     {
      "titulo": "Qué pasa si un país simplemente compra todo afuera cuando imprime más dinero",
-     "vistas": 78170,
+     "vistas": 78466,
      "duracion_s": 49,
      "url": "https://www.youtube.com/watch?v=_6VrrIGXl1Q",
      "miniatura": "https://i.ytimg.com/vi/_6VrrIGXl1Q/maxresdefault.jpg"
     },
     {
      "titulo": "Formas legales en las que los ricos evitan pagar impuestos altos",
-     "vistas": 67619,
+     "vistas": 67746,
      "duracion_s": 63,
      "url": "https://www.youtube.com/watch?v=lLB1UIuGRjE",
      "miniatura": "https://i.ytimg.com/vi/lLB1UIuGRjE/maxresdefault.jpg"
     },
     {
      "titulo": "Los BANCOS te MULTAN ¿Por Pagar?",
-     "vistas": 64147,
+     "vistas": 64216,
      "duracion_s": 59,
      "url": "https://www.youtube.com/watch?v=34DaX1_dQVQ",
      "miniatura": "https://i.ytimg.com/vi/34DaX1_dQVQ/maxresdefault.jpg"
@@ -279,71 +72,275 @@
    ]
   },
   {
+   "canal_id": "UCRu8en_SYnrk3YAaTEnlaTg",
+   "canal": "OtisMMA",
+   "url": "https://www.youtube.com/channel/UCRu8en_SYnrk3YAaTEnlaTg",
+   "suscriptores": 4900,
+   "pais": "EC",
+   "n_virales_radar": 5,
+   "videos_analizados": 30,
+   "videos_por_semana": 8.4,
+   "pct_shorts": 97,
+   "duracion_media_largos_min": 7.9,
+   "duracion_media_shorts_s": 39,
+   "mediana_vistas": 28145.0,
+   "vistas_top": 637869,
+   "outlier_top": 22.7,
+   "engagement_medio": 0.0362,
+   "horas_publicacion": [
+    "10:00",
+    "16:00",
+    "11:00"
+   ],
+   "dias_publicacion": [
+    "jue",
+    "mar",
+    "mié"
+   ],
+   "pct_titulos_con_numero": 13,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "😳 ¡El INFERNAL corte de peso de Charles Oliveira!  #ufc #mma #ufcshorts #charlesoliveira #diegolopes",
+     "vistas": 637869,
+     "duracion_s": 43,
+     "url": "https://www.youtube.com/watch?v=stAmPrIV5wk",
+     "miniatura": "https://i.ytimg.com/vi/stAmPrIV5wk/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¡Imanol Rodríguez encaró a Jon Jones por defender a su padre! 😳🔥#ufc  #mma #ufcshorts #jonjones",
+     "vistas": 293138,
+     "duracion_s": 46,
+     "url": "https://www.youtube.com/watch?v=OnDlFER9VbM",
+     "miniatura": "https://i.ytimg.com/vi/OnDlFER9VbM/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Paddy Pimblett SOMETIÓ a 10 MARINES consecutivamente 💀🥋 #ufc #mma #ufcshorts #paddypimblett",
+     "vistas": 221176,
+     "duracion_s": 35,
+     "url": "https://www.youtube.com/watch?v=a6u9k9IzB1M",
+     "miniatura": "https://i.ytimg.com/vi/a6u9k9IzB1M/maxresdefault.jpg"
+    },
+    {
+     "titulo": "😴 ¡Raúl Rosas Jr. se quedó dormido en plena pelea de UFC! 😂 #ufc #mma #ufcshorts #carlosprates",
+     "vistas": 101955,
+     "duracion_s": 28,
+     "url": "https://www.youtube.com/watch?v=ELTW6ucd8N0",
+     "miniatura": "https://i.ytimg.com/vi/ELTW6ucd8N0/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¡Este fan pagó hasta $800.000 por ponerle el cinturón BMF a Diego Lopes! 💰 #ufc #mma  #ufcshorts",
+     "vistas": 84286,
+     "duracion_s": 39,
+     "url": "https://www.youtube.com/watch?v=yyBzj_MHoJk",
+     "miniatura": "https://i.ytimg.com/vi/yyBzj_MHoJk/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
    "canal_id": "UCQJQGYlUZgxVsbXUOeVunNw",
    "canal": "Rutina Stick",
    "url": "https://www.youtube.com/channel/UCQJQGYlUZgxVsbXUOeVunNw",
-   "suscriptores": 7350,
+   "suscriptores": 8040,
    "pais": "ES",
    "n_virales_radar": 4,
    "videos_analizados": 30,
    "videos_por_semana": 8.4,
    "pct_shorts": 90,
-   "duracion_media_largos_min": 10.5,
-   "duracion_media_shorts_s": 43,
-   "mediana_vistas": 18593.0,
-   "vistas_top": 554596,
-   "outlier_top": 29.8,
-   "engagement_medio": 0.0393,
+   "duracion_media_largos_min": 11.9,
+   "duracion_media_shorts_s": 44,
+   "mediana_vistas": 12455.0,
+   "vistas_top": 554843,
+   "outlier_top": 44.5,
+   "engagement_medio": 0.0501,
    "horas_publicacion": [
     "11:00",
-    "10:00"
+    "10:00",
+    "12:00"
    ],
    "dias_publicacion": [
     "mar",
-    "vie",
-    "dom"
+    "sáb",
+    "lun"
    ],
-   "pct_titulos_con_numero": 23,
-   "pct_videos_con_oferta": 3,
-   "ofertas": [
-    "comunidad"
-   ],
+   "pct_titulos_con_numero": 17,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
    "plataformas": [],
    "top5": [
     {
      "titulo": "Negocios Aburridos que Dejan Mucho dinero. #stickman #negocios #dibujo #animación #finanzas #rico",
-     "vistas": 554596,
+     "vistas": 554843,
      "duracion_s": 50,
      "url": "https://www.youtube.com/watch?v=70_HuFrWRHM",
      "miniatura": "https://i.ytimg.com/vi/70_HuFrWRHM/maxresdefault.jpg"
     },
     {
      "titulo": "Negocios Aburridos que Dejan Mucho dinero #stickman #negocios #dinero #animación #dibujo #finanzas",
-     "vistas": 351295,
+     "vistas": 351878,
      "duracion_s": 54,
      "url": "https://www.youtube.com/watch?v=FVpIjwJfHCU",
      "miniatura": "https://i.ytimg.com/vi/FVpIjwJfHCU/maxresdefault.jpg"
     },
     {
      "titulo": "Negocios Aburridos que Dejan Mucho dinero #stickman #negocios #dibujo #animación #finanzas #dinero",
-     "vistas": 185525,
+     "vistas": 185677,
      "duracion_s": 40,
      "url": "https://www.youtube.com/watch?v=C7v2jqoSqPA",
      "miniatura": "https://i.ytimg.com/vi/C7v2jqoSqPA/maxresdefault.jpg"
     },
     {
      "titulo": "Negocios Que Siempre Funcionarán. #stickman #negocios #dinero #finazas #dibujo #animación #rico",
-     "vistas": 103261,
+     "vistas": 103384,
      "duracion_s": 34,
      "url": "https://www.youtube.com/watch?v=FXB-u88Zn5M",
      "miniatura": "https://i.ytimg.com/vi/FXB-u88Zn5M/maxresdefault.jpg"
     },
     {
      "titulo": "Negocios Aburridos que Dejan Mucho dinero. #stickman #negocios #dibujo #animación #dinero #finanzas",
-     "vistas": 67583,
+     "vistas": 67693,
      "duracion_s": 45,
      "url": "https://www.youtube.com/watch?v=9kT_9_5_sgw",
      "miniatura": "https://i.ytimg.com/vi/9kT_9_5_sgw/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCUFm8b_9cjgOoSs1BjIRpaw",
+   "canal": "Historias de Palito",
+   "url": "https://www.youtube.com/channel/UCUFm8b_9cjgOoSs1BjIRpaw",
+   "suscriptores": 2230,
+   "pais": "",
+   "n_virales_radar": 4,
+   "videos_analizados": 30,
+   "videos_por_semana": 5.4,
+   "pct_shorts": 97,
+   "duracion_media_largos_min": 6.4,
+   "duracion_media_shorts_s": 57,
+   "mediana_vistas": 22861.5,
+   "vistas_top": 667826,
+   "outlier_top": 29.2,
+   "engagement_medio": 0.025,
+   "horas_publicacion": [
+    "10:00",
+    "14:00"
+   ],
+   "dias_publicacion": [
+    "mié",
+    "mar",
+    "jue"
+   ],
+   "pct_titulos_con_numero": 7,
+   "pct_videos_con_oferta": 3,
+   "ofertas": [],
+   "plataformas": [
+    "whatsapp"
+   ],
+   "top5": [
+    {
+     "titulo": "Por qué los pobres trabajan más y ganan menos (un balde lo explica) 🪣",
+     "vistas": 667826,
+     "duracion_s": 60,
+     "url": "https://www.youtube.com/watch?v=xUZcGOyeT4Y",
+     "miniatura": "https://i.ytimg.com/vi/xUZcGOyeT4Y/maxresdefault.jpg"
+    },
+    {
+     "titulo": "La diferencia entre ricos y pobres",
+     "vistas": 96898,
+     "duracion_s": 68,
+     "url": "https://www.youtube.com/watch?v=F7h1ugOKnoM",
+     "miniatura": "https://i.ytimg.com/vi/F7h1ugOKnoM/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿Por qué hay gente que gana mucho y sigue pobre? 🪣",
+     "vistas": 89323,
+     "duracion_s": 59,
+     "url": "https://www.youtube.com/watch?v=7JWOyxr8ZD0",
+     "miniatura": "https://i.ytimg.com/vi/7JWOyxr8ZD0/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Lo construyó 15 cm más corto… y salvó el puente 🌉🔥 #shorts",
+     "vistas": 55162,
+     "duracion_s": 69,
+     "url": "https://www.youtube.com/watch?v=FSXAINWP1bw",
+     "miniatura": "https://i.ytimg.com/vi/FSXAINWP1bw/maxresdefault.jpg"
+    },
+    {
+     "titulo": "El millonario le explicó cómo hacerse rico… y el pescador lo dejó callado 🎣 #shorts",
+     "vistas": 34105,
+     "duracion_s": 35,
+     "url": "https://www.youtube.com/watch?v=jVQPEDAvp7g",
+     "miniatura": "https://i.ytimg.com/vi/jVQPEDAvp7g/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UC0fbk1hLQmVJyL5oj5N8_fA",
+   "canal": "Repostera Luciana",
+   "url": "https://www.youtube.com/channel/UC0fbk1hLQmVJyL5oj5N8_fA",
+   "suscriptores": 3640,
+   "pais": "",
+   "n_virales_radar": 4,
+   "videos_analizados": 30,
+   "videos_por_semana": 4.2,
+   "pct_shorts": 100,
+   "duracion_media_largos_min": 0,
+   "duracion_media_shorts_s": 42,
+   "mediana_vistas": 7363.5,
+   "vistas_top": 139761,
+   "outlier_top": 19.0,
+   "engagement_medio": 0.0324,
+   "horas_publicacion": [
+    "09:00",
+    "10:00",
+    "08:00"
+   ],
+   "dias_publicacion": [
+    "mié",
+    "jue",
+    "mar"
+   ],
+   "pct_titulos_con_numero": 20,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "La realidad de vender bolis / marcianos #emprendimiento  #reposteria  #frozen  #postres  #mujeres",
+     "vistas": 139761,
+     "duracion_s": 41,
+     "url": "https://www.youtube.com/watch?v=iIX320gKUqs",
+     "miniatura": "https://i.ytimg.com/vi/iIX320gKUqs/maxresdefault.jpg"
+    },
+    {
+     "titulo": "50 cupcakes para vender con 1 kilo de harina",
+     "vistas": 107992,
+     "duracion_s": 30,
+     "url": "https://www.youtube.com/watch?v=WWHe_QFwvo8",
+     "miniatura": "https://i.ytimg.com/vi/WWHe_QFwvo8/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Bombones Ferrero Rocher receta fácil y económica #emprendimiento  #chocolate #mujeres #postres",
+     "vistas": 58786,
+     "duracion_s": 43,
+     "url": "https://www.youtube.com/watch?v=hWuJT_6Uk6A",
+     "miniatura": "https://i.ytimg.com/vi/hWuJT_6Uk6A/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Truco para evitar los cupcakes quemados #emprendimiento  #cupcakes  #reposteria  #hack  #postres",
+     "vistas": 58044,
+     "duracion_s": 24,
+     "url": "https://www.youtube.com/watch?v=msBJDxTtzKI",
+     "miniatura": "https://i.ytimg.com/vi/msBJDxTtzKI/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Revelada receta de cake pops para vender 🍭 #emprendimiento #postres #reposteria #chocolate #recetas",
+     "vistas": 32030,
+     "duracion_s": 39,
+     "url": "https://www.youtube.com/watch?v=L4xKogIj_xI",
+     "miniatura": "https://i.ytimg.com/vi/L4xKogIj_xI/maxresdefault.jpg"
     }
    ]
   }
@@ -351,80 +348,80 @@
  "analisis": {
   "formulas_titulo": [
    {
-    "plantilla": "¿Cuánto [dinero/ingreso] necesitas para [meta concreta]?",
+    "plantilla": "¿Por qué [el pobre / el que gana mucho] termina [consecuencia de dinero que no esperas]?",
     "ejemplos": [
-     "cuanto necesitas ganar para comprar una casa en florida",
-     "¿Cuánto dinero necesitas para vivir en España en 2026? 💸🏙️",
-     "¿Puedes permitirte una casa de $350,000 en Florida?"
+     "¿Por qué hay gente que gana mucho y sigue pobre?",
+     "¿Por qué el pobre termina pagando más por lo mismo?",
+     "¿Por qué los ricos tienen cada vez más y los pobres empiezan de cero?"
     ]
    },
    {
-    "plantilla": "[A] vs [B]: ¿cuál te conviene?",
+    "plantilla": "[Opción A] o [Opción B]: dilema corto de dinero en 3 a 6 palabras",
     "ejemplos": [
-     "Hipoteca de 15 vs. 30 años: ¿Cuánto dinero puedes ahorrar?",
+     "GASTAR o INVERTIR",
      "AUTO NUEVO o AUTO USADO?",
      "Acciones o ETF durante 30 años"
     ]
    },
    {
-    "plantilla": "Pregunta íntima y cotidiana sobre tu relación con el dinero",
-    "ejemplos": [
-     "¿Nos enseñaron a ahorrar?",
-     "¿Lo necesitás o lo querés?",
-     "¿Qué es la plata para vos?"
-    ]
-   },
-   {
-    "plantilla": "No hagas X sin saber esto (miedo a perder)",
-    "ejemplos": [
-     "¡NO compres CASA en ORLANDO sin saber esto! Podrías perder $20,000 😱",
-     "¡El ERROR de esperar a que bajen los intereses hipotecarios!",
-     "Tener DINERO no significa que puedas comprar una CASA."
-    ]
-   },
-   {
-    "plantilla": "Mismo punto de partida, distinto final (mini historia con dos personajes)",
+    "plantilla": "Mismo punto de partida, distinto final: caso de dos personas",
     "ejemplos": [
      "Mismo sueldo, distinto final",
      "José y Miguel: ¿quién gana?",
      "La mesada que se volvió un millón"
     ]
+   },
+   {
+    "plantilla": "[Frase de carácter sobre el dinero] + [giro o contraste]",
+    "ejemplos": [
+     "El Dinero No Cambia a las Personas, Solo te Enseña Cómo Eran",
+     "Ser rico o parecerlo",
+     "Si un día te vuelves rico, recuerda estas 10 reglas"
+    ]
+   },
+   {
+    "plantilla": "Historia con giro: hizo [algo pequeño] y terminó [resultado inesperado]",
+    "ejemplos": [
+     "Pidió un grano de arroz y dejó en la ruina al rey",
+     "Lo construyó 15 cm más corto y salvó el puente",
+     "Compró 12,000 pudines y voló gratis por el mundo"
+    ]
    }
   ],
-  "formato_y_cadencia": "Dominan los Shorts: cuatro de los cinco canales publican 70-100% Shorts, y los dos que más vistas mueven (EconomiaGlobal, mediana 9.187; Rutina Stick, 18.593) apuestan por la frecuencia (8-16 videos por semana). Nexestates y Leo Casas logran picos grandes con 3-4 videos por semana, así que la cadencia no es lo único que cuenta. Rutina Stick, el que mejor engancha (engagement 3,9%), usa animación stickman y repite un mismo formato como serie. Los títulos cortos en forma de pregunta funcionan mejor que los informativos. Horario: publican entre 10:00 y 16:00, sobre todo martes y fines de semana. Los videos largos (10-12 min) son pocos y complementan, no sostienen el canal.",
-  "como_venden": "Casi nadie vende de frente. Solo Leo Casas (13% de sus videos) y Rutina Stick (3%) mencionan oferta, y es comunidad o curso, siempre como invitación al final. Nexestates, República AFAP y EconomiaGlobal no tienen oferta visible: su meta es construir audiencia y confianza, o vender un servicio local (inmuebles, una AFAP). El cierre típico es una pregunta o un llamado a seguir el canal, no una venta dura. Para nosotros, la oferta natural es una invitación suave a la comunidad o al libro, sin empujar.",
-  "hueco": "Todos hablan de dinero como cálculo, inversión o negocio (casas, ETF, millonarios, negocios aburridos). Nadie lo trata como hábito y conversación emocional, con una acción diaria y pequeña. República AFAP se acerca con preguntas como «¿Hablamos de plata?», pero lo hace desde la marca institucional, sin método ni cierre de acción. Tampoco hay nadie que cierre cada video con un reto concreto de menos de 5 minutos, ni que use la metáfora del café o del cuaderno. Ese es el terreno de Germancho: dinero sin promesas de riqueza rápida, con una acción para hacer hoy.",
+  "formato_y_cadencia": "El nicho es casi todo Shorts: entre 90 y 100% de los videos, con cadencia de 4 a 15 por semana. Publican entre las 8:00 y las 16:00, sobre todo martes a jueves. Los hilos que mejor funcionan son series repetidas, como el negocio aburrido en versión stickman, y el formato animado con historia o dilema. Los largos son pocos (6 a 12 min de media) y aparecen en Rutina Stick y Historias de Palito. Ojo con los números: la mediana de vistas va de 7 mil a 28 mil, pero el mejor video de cada canal rinde entre 13 y 44 veces la mediana, así que el resultado depende mucho de acertar con un tema. Y las vistas no equivalen a conversación: EconomiaGlobal llega a 21 mil de mediana con 0.13% de engagement, mientras que OtisMMA y Rutina Stick pasan del 3 al 5%. Los canales son pequeños (2 a 8 mil suscriptores), así que el espacio está abierto.",
+  "como_venden": "Casi nadie vende. 0% de ofertas en cuatro de los cinco canales, y solo 3% en Historias de Palito, que apunta a un WhatsApp. Cierran con curiosidad, un giro final o un dilema para que el espectador comente, sin llamado a comprar. Repostera Luciana monetiza de forma indirecta: sus títulos hablan de recetas para vender y de emprendimiento, pero sin enlace ni producto visible. La conclusión es que el nicho compite por atención, no por venta directa. Para Germancho eso es una ventaja: puede cerrar con un Reto de hoy y, de vez en cuando, una invitación suave al libro, sin empujar.",
+  "hueco": "Nadie habla del dinero como un hábito emocional y una conversación personal. Todos van por lo aspiracional (ricos vs pobres, Warren Buffett, negocios que pagan mientras duermes) o por la mecánica financiera (ETF, deudas, inflación). Falta una voz cercana que baje el dinero a lo cotidiano: lo que sientes cuando abres la app del banco, lo que te dices antes de comprar, la charla incómoda con tu pareja o tu familia sobre plata. Tampoco hay acción concreta de menos de 5 minutos al final de cada video: todos cierran con gancho o remate, ninguno con un paso que el espectador pueda hacer ya y comentar. Además, hay terreno sin tocar en el cruce dinero y bienestar, es decir, equilibrio entre salud, dinero y amor, sin promesas de enriquecerse rápido.",
   "plan_replica": [
-   "Días 1-3: graba 6 Shorts con la plantilla de pregunta íntima («¿Cuándo fue la última vez que miraste tu cuenta sin miedo?») y cierra cada uno con Reto de hoy. Prueba el mismo formato visual en todos.",
-   "Días 4-7: lanza una mini serie de 4 Shorts con la fórmula de dos personajes con mismo sueldo y distinto final, pero con hábitos cotidianos (el café diario, el cuaderno de gastos) en lugar de inversiones.",
-   "Semana 2: publica 2 Shorts de tipo A vs B sobre hábitos (anotar gastos vs fiarte de la memoria, ahorrar al inicio vs al final del mes) y en el comentario fijado pide que cuenten su elección.",
-   "Semana 2: sube 1 video largo de 8-10 minutos, «Tu conversación con el dinero», y córtalo en 3 Shorts para reutilizarlo.",
-   "Todo el período: publica al menos 5 videos por semana, entre 10:00 y 14:00 (martes, jueves y domingo), y revisa a los 14 días cuáles tuvieron más comentarios con el reto, para duplicar esa plantilla."
+   "Días 1 a 3: graba 6 Shorts de 30 a 45 segundos con Germancho, uno por día excepto el día 3. Todos con el mismo cierre fijo, Reto de hoy en menos de 5 minutos, para que se vuelva sello del canal.",
+   "Días 4 a 6: lanza la serie dinero en la taza. Cada Short usa una imagen cotidiana (taza, cuaderno, escalera) para explicar un hábito de dinero. Publica de martes a jueves entre las 10:00 y las 14:00, que es cuando publican los competidores con mejor rendimiento.",
+   "Semana 2: prueba la plantilla de dilema corto (A o B) en 2 Shorts. Es la fórmula más barata de producir y la que los competidores más repiten. Pregunta de cierre para comentarios, sin hablar de inversiones.",
+   "Semana 2: publica un video largo de 6 a 8 minutos con una historia de dos personas con el mismo sueldo y distinto hábito. Reutiliza las ideas de 2 Shorts como capítulos. Es el formato largo que casi nadie del nicho está haciendo bien.",
+   "Al cierre de la semana 2: revisa cuál Short tuvo más comentarios, no solo más vistas. Duplica ese tema en el siguiente ciclo. Mide engagement, ya que es la brecha frente a EconomiaGlobal (0.13%) y OtisMMA/Rutina Stick (3 a 5%)."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "¿Sabes cuánto gastaste en café esta semana? Anótalo hoy",
+    "titulo": "¿Por qué cuando cobras el dinero se te va antes de que lo notes?",
     "formato": "short"
    },
    {
-    "titulo": "Mismo sueldo, distinto hábito: ¿quién llega mejor a fin de mes?",
+    "titulo": "Mismo sueldo, distinto cuaderno: ¿quién llega a fin de mes?",
     "formato": "short"
    },
    {
-    "titulo": "Cuaderno o app: ¿qué te conviene para ordenar tu dinero?",
+    "titulo": "Ahorrar o disfrutar: ¿cuál te hace más falta hoy?",
     "formato": "short"
    },
    {
-    "titulo": "¿Qué es el dinero para ti? Tu respuesta lo cambia todo",
-    "formato": "short"
-   },
-   {
-    "titulo": "No empieces a ahorrar sin hacer esto antes (toma 3 minutos)",
-    "formato": "short"
-   },
-   {
-    "titulo": "Tu conversación con el dinero: 5 preguntas para una taza de café",
+    "titulo": "Dos amigos, un café al día: ¿qué pasó con su dinero al año?",
     "formato": "largo"
+   },
+   {
+    "titulo": "Lo que sientes antes de comprar dice más que tu saldo",
+    "formato": "short"
+   },
+   {
+    "titulo": "Pedir un favor de plata sin sentir culpa: 3 frases para empezar",
+    "formato": "short"
    }
   ]
  }

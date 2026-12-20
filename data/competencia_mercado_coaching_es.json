@@ -1,149 +1,13 @@
 {
  "perfil": "mercado_coaching_es",
  "canal": "Mercado · coaching y cursos (investigación)",
- "generado": "2026-12-14T16:46:29",
+ "generado": "2026-12-20T08:59:21",
  "canales": [
-  {
-   "canal_id": "UC-7id2DxSyRSIIUWu7U4ORw",
-   "canal": "Inspiracion y Crecimiento",
-   "url": "https://www.youtube.com/channel/UC-7id2DxSyRSIIUWu7U4ORw",
-   "suscriptores": 2330,
-   "pais": "US",
-   "n_virales_radar": 6,
-   "videos_analizados": 30,
-   "videos_por_semana": 2.6,
-   "pct_shorts": 17,
-   "duracion_media_largos_min": 13.7,
-   "duracion_media_shorts_s": 34,
-   "mediana_vistas": 1694.5,
-   "vistas_top": 128543,
-   "outlier_top": 75.9,
-   "engagement_medio": 0.032,
-   "horas_publicacion": [
-    "11:00",
-    "12:00",
-    "18:00"
-   ],
-   "dias_publicacion": [
-    "mar",
-    "vie",
-    "jue"
-   ],
-   "pct_titulos_con_numero": 33,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "Solo Necesitas 1 DÍA para Cambiar tu Vida PARA SIEMPRE | Jim Rohn",
-     "vistas": 128543,
-     "duracion_s": 812,
-     "url": "https://www.youtube.com/watch?v=bFK7_X78NYU",
-     "miniatura": "https://i.ytimg.com/vi/bFK7_X78NYU/hqdefault.jpg"
-    },
-    {
-     "titulo": "Cómo Cambiar Tu Vida en 1 Año Estableciendo Metas | Seminario de Jim Rohn",
-     "vistas": 44178,
-     "duracion_s": 735,
-     "url": "https://www.youtube.com/watch?v=UfT-ShWsPas",
-     "miniatura": "https://i.ytimg.com/vi/UfT-ShWsPas/hqdefault.jpg"
-    },
-    {
-     "titulo": "Háblate de Esta Manera Durante 3 Días y Mira lo que Sucede | Jim Rohn",
-     "vistas": 28118,
-     "duracion_s": 789,
-     "url": "https://www.youtube.com/watch?v=eE5SOewNEFI",
-     "miniatura": "https://i.ytimg.com/vi/eE5SOewNEFI/hqdefault.jpg"
-    },
-    {
-     "titulo": "Cuando Te Esfuerzas por Crecer, Tu Vida Cambia | Jim Rohn",
-     "vistas": 12158,
-     "duracion_s": 931,
-     "url": "https://www.youtube.com/watch?v=v0GKSkvjo18",
-     "miniatura": "https://i.ytimg.com/vi/v0GKSkvjo18/hqdefault.jpg"
-    },
-    {
-     "titulo": "Cómo Establecer Metas que Transformarán tu Vida | Seminario Jim Rohn",
-     "vistas": 9651,
-     "duracion_s": 652,
-     "url": "https://www.youtube.com/watch?v=QVq3LSj8lV0",
-     "miniatura": "https://i.ytimg.com/vi/QVq3LSj8lV0/hqdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UC5m9KtbXkdzxhvIYOCMGOsA",
-   "canal": "Bernardo Jurado",
-   "url": "https://www.youtube.com/channel/UC5m9KtbXkdzxhvIYOCMGOsA",
-   "suscriptores": 85800,
-   "pais": "US",
-   "n_virales_radar": 4,
-   "videos_analizados": 30,
-   "videos_por_semana": 1.5,
-   "pct_shorts": 50,
-   "duracion_media_largos_min": 14.3,
-   "duracion_media_shorts_s": 93,
-   "mediana_vistas": 45252.0,
-   "vistas_top": 557258,
-   "outlier_top": 12.3,
-   "engagement_medio": 0.0551,
-   "horas_publicacion": [
-    "13:00",
-    "14:00",
-    "12:00"
-   ],
-   "dias_publicacion": [
-    "mié",
-    "jue",
-    "vie"
-   ],
-   "pct_titulos_con_numero": 33,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "Como Hablar de Forma mas Articulada que el 99% de las Personas",
-     "vistas": 557258,
-     "duracion_s": 1020,
-     "url": "https://www.youtube.com/watch?v=2wXl9prtQ3Y",
-     "miniatura": "https://i.ytimg.com/vi/2wXl9prtQ3Y/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Dios te mostrará este vídeo sólo cuando estés listo",
-     "vistas": 516416,
-     "duracion_s": 852,
-     "url": "https://www.youtube.com/watch?v=IcNYcWNy00I",
-     "miniatura": "https://i.ytimg.com/vi/IcNYcWNy00I/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Como ser elegante al hablar?",
-     "vistas": 445554,
-     "duracion_s": 1009,
-     "url": "https://www.youtube.com/watch?v=2o6Qts6G6mw",
-     "miniatura": "https://i.ytimg.com/vi/2o6Qts6G6mw/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Cómo ganar el respeto de la gente (aunque no digas ni una palabra)",
-     "vistas": 401116,
-     "duracion_s": 1373,
-     "url": "https://www.youtube.com/watch?v=_J0NKFPrsjQ",
-     "miniatura": "https://i.ytimg.com/vi/_J0NKFPrsjQ/maxresdefault.jpg"
-    },
-    {
-     "titulo": "3 ejercicios para hablar mejor...",
-     "vistas": 268799,
-     "duracion_s": 131,
-     "url": "https://www.youtube.com/watch?v=0ycVqxUZAt4",
-     "miniatura": "https://i.ytimg.com/vi/0ycVqxUZAt4/maxresdefault.jpg"
-    }
-   ]
-  },
   {
    "canal_id": "UCVW6N0BUpCP2V6IsquYweww",
    "canal": "Conversando Con Jesus",
    "url": "https://www.youtube.com/channel/UCVW6N0BUpCP2V6IsquYweww",
-   "suscriptores": 1290,
+   "suscriptores": 1310,
    "pais": "CO",
    "n_virales_radar": 4,
    "videos_analizados": 15,
@@ -151,10 +15,10 @@
    "pct_shorts": 40,
    "duracion_media_largos_min": 7.9,
    "duracion_media_shorts_s": 53,
-   "mediana_vistas": 4048,
-   "vistas_top": 33916,
+   "mediana_vistas": 4155,
+   "vistas_top": 34698,
    "outlier_top": 8.4,
-   "engagement_medio": 0.0615,
+   "engagement_medio": 0.0604,
    "horas_publicacion": [
     "18:00",
     "20:00",
@@ -172,35 +36,35 @@
    "top5": [
     {
      "titulo": "JESÚS, ¿Por qué no me sanas si sabes cuanto estoy sufriendo?",
-     "vistas": 33916,
+     "vistas": 34698,
      "duracion_s": 419,
      "url": "https://www.youtube.com/watch?v=3Qe6VDROeOc",
      "miniatura": "https://i.ytimg.com/vi/3Qe6VDROeOc/maxresdefault.jpg"
     },
     {
      "titulo": "¿Cómo puedo perdonar a alguien que me destruyó por dentro?",
-     "vistas": 29817,
+     "vistas": 30141,
      "duracion_s": 445,
      "url": "https://www.youtube.com/watch?v=QXJVfq9pDIA",
      "miniatura": "https://i.ytimg.com/vi/QXJVfq9pDIA/maxresdefault.jpg"
     },
     {
      "titulo": "Jesús ¿Cómo puedo calmar mi mente cuando la ansiedad no me deja vivir?",
-     "vistas": 25265,
+     "vistas": 26336,
      "duracion_s": 299,
      "url": "https://www.youtube.com/watch?v=ZC9dPIYu4kg",
      "miniatura": "https://i.ytimg.com/vi/ZC9dPIYu4kg/maxresdefault.jpg"
     },
     {
      "titulo": "Jesús, ¿Por qué Guardas Silencio?",
-     "vistas": 12886,
+     "vistas": 13161,
      "duracion_s": 416,
      "url": "https://www.youtube.com/watch?v=ydbpD6qfHAs",
      "miniatura": "https://i.ytimg.com/vi/ydbpD6qfHAs/maxresdefault.jpg"
     },
     {
      "titulo": "JESÚS, ¿Cómo puedo encontrar mi PROPOSITO si ni siquiera se quien soy?",
-     "vistas": 8588,
+     "vistas": 8950,
      "duracion_s": 636,
      "url": "https://www.youtube.com/watch?v=yjphK3l8CwE",
      "miniatura": "https://i.ytimg.com/vi/yjphK3l8CwE/maxresdefault.jpg"
@@ -211,26 +75,26 @@
    "canal_id": "UCULi2HIpmcHaOeSm_DTliUw",
    "canal": "Move Or Die Stoic Español",
    "url": "https://www.youtube.com/channel/UCULi2HIpmcHaOeSm_DTliUw",
-   "suscriptores": 6730,
+   "suscriptores": 6750,
    "pais": "US",
-   "n_virales_radar": 4,
+   "n_virales_radar": 3,
    "videos_analizados": 30,
-   "videos_por_semana": 2.8,
+   "videos_por_semana": 2.7,
    "pct_shorts": 0,
-   "duracion_media_largos_min": 18.4,
+   "duracion_media_largos_min": 18.7,
    "duracion_media_shorts_s": 0,
-   "mediana_vistas": 2854.5,
-   "vistas_top": 300980,
-   "outlier_top": 105.4,
-   "engagement_medio": 0.0148,
+   "mediana_vistas": 2572.5,
+   "vistas_top": 303157,
+   "outlier_top": 117.8,
+   "engagement_medio": 0.0168,
    "horas_publicacion": [
     "11:00",
     "12:00",
     "10:00"
    ],
    "dias_publicacion": [
-    "mar",
     "dom",
+    "mar",
     "jue"
    ],
    "pct_titulos_con_numero": 60,
@@ -240,35 +104,35 @@
    "top5": [
     {
      "titulo": "7 Razones para Jubilarte Tan Pronto Como Puedas — No Puedes Comprar de Nuevo Tu Tiempo | Estoicismo",
-     "vistas": 300980,
+     "vistas": 303157,
      "duracion_s": 1160,
      "url": "https://www.youtube.com/watch?v=NnZWaZq0SGY",
      "miniatura": "https://i.ytimg.com/vi/NnZWaZq0SGY/maxresdefault.jpg"
     },
     {
      "titulo": "¿Tienes más de 60 años? NECESITAS estas 10 cosas para vivir solo con comodidad | ESTOICISMO",
-     "vistas": 21085,
+     "vistas": 21191,
      "duracion_s": 1187,
      "url": "https://www.youtube.com/watch?v=WjK1k9lt8jk",
      "miniatura": "https://i.ytimg.com/vi/WjK1k9lt8jk/hqdefault.jpg"
     },
     {
      "titulo": "Por Qué los Jubilados Poco a Poco Dejan de Querer Salir de Casa | ESTOICISMO",
-     "vistas": 17691,
+     "vistas": 17766,
      "duracion_s": 1025,
      "url": "https://www.youtube.com/watch?v=EIieBd0hGGk",
      "miniatura": "https://i.ytimg.com/vi/EIieBd0hGGk/maxresdefault.jpg"
     },
     {
      "titulo": "La Jubilación Moderna Está Rota: Lo Hemos Entendido Mal | ESTOICISMO",
-     "vistas": 14918,
+     "vistas": 15094,
      "duracion_s": 949,
      "url": "https://www.youtube.com/watch?v=BStdibVCbgA",
      "miniatura": "https://i.ytimg.com/vi/BStdibVCbgA/maxresdefault.jpg"
     },
     {
      "titulo": "PSICOLOGÍA DE LOS HOMBRES MAYORES QUE APRENDEN A SOLTAR A LAS MUJERES | ESTOICISMO",
-     "vistas": 10412,
+     "vistas": 10444,
      "duracion_s": 942,
      "url": "https://www.youtube.com/watch?v=Z3lHYO0XUfs",
      "miniatura": "https://i.ytimg.com/vi/Z3lHYO0XUfs/maxresdefault.jpg"
@@ -276,73 +140,211 @@
    ]
   },
   {
-   "canal_id": "UCqX-wBvNcOrF9XTNVez1NjA",
-   "canal": "Gran Hermano Uruguay",
-   "url": "https://www.youtube.com/channel/UCqX-wBvNcOrF9XTNVez1NjA",
-   "suscriptores": 36200,
-   "pais": "UY",
+   "canal_id": "UCnlL7XbHEgKDocRrF3YldUw",
+   "canal": "mente, amor y autoestima",
+   "url": "https://www.youtube.com/channel/UCnlL7XbHEgKDocRrF3YldUw",
+   "suscriptores": 1190,
+   "pais": "CL",
    "n_virales_radar": 3,
    "videos_analizados": 30,
-   "videos_por_semana": 30.0,
-   "pct_shorts": 7,
-   "duracion_media_largos_min": 47.7,
-   "duracion_media_shorts_s": 37,
-   "mediana_vistas": 3995.0,
-   "vistas_top": 106022,
-   "outlier_top": 26.5,
-   "engagement_medio": 0.0182,
+   "videos_por_semana": 10.0,
+   "pct_shorts": 83,
+   "duracion_media_largos_min": 6.1,
+   "duracion_media_shorts_s": 179,
+   "mediana_vistas": 918.0,
+   "vistas_top": 84371,
+   "outlier_top": 91.9,
+   "engagement_medio": 0.0226,
    "horas_publicacion": [
     "16:00",
     "17:00",
-    "09:00"
+    "14:00"
    ],
    "dias_publicacion": [
-    "mié",
-    "vie",
-    "jue"
+    "sáb",
+    "dom",
+    "mar"
    ],
-   "pct_titulos_con_numero": 93,
+   "pct_titulos_con_numero": 23,
    "pct_videos_con_oferta": 100,
    "ofertas": [
-    "comunidad",
     "curso"
    ],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "Reaccionamos a Gran Hermano Uruguay  EN VIVO  | Programa 61| 13/12/2026",
-     "vistas": 106022,
-     "duracion_s": 9361,
-     "url": "https://www.youtube.com/watch?v=PPlyB3QPYHk",
-     "miniatura": "https://i.ytimg.com/vi/PPlyB3QPYHk/maxresdefault.jpg"
+     "titulo": "Cuando entiendas ésto verás volver a quien te dejó, ya ya no lo querrás de vuelta.",
+     "vistas": 84371,
+     "duracion_s": 382,
+     "url": "https://www.youtube.com/watch?v=ssWek1eHVp0",
+     "miniatura": "https://i.ytimg.com/vi/ssWek1eHVp0/hqdefault.jpg"
     },
     {
-     "titulo": "Reaccionamos a Gran Hermano Uruguay  EN VIVO  | Programa 59| 9/12/2026",
-     "vistas": 101725,
-     "duracion_s": 8816,
-     "url": "https://www.youtube.com/watch?v=EJyoF6P3dy8",
-     "miniatura": "https://i.ytimg.com/vi/EJyoF6P3dy8/maxresdefault.jpg"
+     "titulo": "\"Cuando eres de esta forma, es el otro el que vive con miedo a perderte\"",
+     "vistas": 5138,
+     "duracion_s": 179,
+     "url": "https://www.youtube.com/watch?v=XHyFvxLtd_8",
+     "miniatura": "https://i.ytimg.com/vi/XHyFvxLtd_8/maxresdefault.jpg"
     },
     {
-     "titulo": "Reaccionamos a Gran Hermano Uruguay  EN VIVO  | Programa 60| 10/12/2026",
-     "vistas": 97055,
-     "duracion_s": 9156,
-     "url": "https://www.youtube.com/watch?v=oI2bo4iuK0I",
-     "miniatura": "https://i.ytimg.com/vi/oI2bo4iuK0I/maxresdefault.jpg"
+     "titulo": "\"Esto pasa con tu pareja si no la buscas después de que te dejo\"",
+     "vistas": 3614,
+     "duracion_s": 377,
+     "url": "https://www.youtube.com/watch?v=1JlfjcDKYp4",
+     "miniatura": "https://i.ytimg.com/vi/1JlfjcDKYp4/hqdefault.jpg"
     },
     {
-     "titulo": "Reaccionamos a Gran Hermano Uruguay  EN VIVO  | Programa 58| 8/12/2026",
-     "vistas": 96452,
-     "duracion_s": 9026,
-     "url": "https://www.youtube.com/watch?v=GC8bYBZn4Yc",
-     "miniatura": "https://i.ytimg.com/vi/GC8bYBZn4Yc/maxresdefault.jpg"
+     "titulo": "Como romper el contacto cero, sin rogar ?",
+     "vistas": 1937,
+     "duracion_s": 179,
+     "url": "https://www.youtube.com/watch?v=KemqOeNj9ZI",
+     "miniatura": "https://i.ytimg.com/vi/KemqOeNj9ZI/maxresdefault.jpg"
     },
     {
-     "titulo": "GRAN HERMANO URUGUAY 2026 | Programa 59 | 10 de diciembre de 2026",
-     "vistas": 65421,
-     "duracion_s": 6273,
-     "url": "https://www.youtube.com/watch?v=A6F3JXNgZsI",
-     "miniatura": "https://i.ytimg.com/vi/A6F3JXNgZsI/maxresdefault.jpg"
+     "titulo": "\"Si te dejó de querer, esta es la forma de recuperar su amor\"",
+     "vistas": 1872,
+     "duracion_s": 179,
+     "url": "https://www.youtube.com/watch?v=zEROyCsASJQ",
+     "miniatura": "https://i.ytimg.com/vi/zEROyCsASJQ/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCAUv6KvqEEXpriK9sNC63dA",
+   "canal": "La Psicología Invisible",
+   "url": "https://www.youtube.com/channel/UCAUv6KvqEEXpriK9sNC63dA",
+   "suscriptores": 260000,
+   "pais": "ES",
+   "n_virales_radar": 1,
+   "videos_analizados": 30,
+   "videos_por_semana": 2.3,
+   "pct_shorts": 0,
+   "duracion_media_largos_min": 9.3,
+   "duracion_media_shorts_s": 0,
+   "mediana_vistas": 17833.5,
+   "vistas_top": 736370,
+   "outlier_top": 41.3,
+   "engagement_medio": 0.0206,
+   "horas_publicacion": [
+    "14:00",
+    "13:00"
+   ],
+   "dias_publicacion": [
+    "sáb",
+    "jue",
+    "mar"
+   ],
+   "pct_titulos_con_numero": 7,
+   "pct_videos_con_oferta": 3,
+   "ofertas": [
+    "mentoria"
+   ],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "La PSICOLOGIA de las personas INFIELES",
+     "vistas": 736370,
+     "duracion_s": 580,
+     "url": "https://www.youtube.com/watch?v=7KMsZ_vetwk",
+     "miniatura": "https://i.ytimg.com/vi/7KMsZ_vetwk/maxresdefault.jpg"
+    },
+    {
+     "titulo": "La PSICOLOGÍA de las personas que ABRAZAN la almohada para dormir",
+     "vistas": 490528,
+     "duracion_s": 587,
+     "url": "https://www.youtube.com/watch?v=HuOxBT7KJgU",
+     "miniatura": "https://i.ytimg.com/vi/HuOxBT7KJgU/maxresdefault.jpg"
+    },
+    {
+     "titulo": "La Psicología de las Personas Que Lloran Cuando se Enfadan",
+     "vistas": 237375,
+     "duracion_s": 525,
+     "url": "https://www.youtube.com/watch?v=P9VQo6q3ctk",
+     "miniatura": "https://i.ytimg.com/vi/P9VQo6q3ctk/maxresdefault.jpg"
+    },
+    {
+     "titulo": "La Psicología del Descanso: Recupérate Tan Bien Que te Vuelves Peligroso",
+     "vistas": 144316,
+     "duracion_s": 623,
+     "url": "https://www.youtube.com/watch?v=4UACHLBtY7c",
+     "miniatura": "https://i.ytimg.com/vi/4UACHLBtY7c/maxresdefault.jpg"
+    },
+    {
+     "titulo": "La Psicología del Carisma: Cómo Lograr Que la Gente te Aprecie de Verdad",
+     "vistas": 123038,
+     "duracion_s": 609,
+     "url": "https://www.youtube.com/watch?v=4EQhXsupyo4",
+     "miniatura": "https://i.ytimg.com/vi/4EQhXsupyo4/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCuRn0NWV49JLmLXQB5iaBsQ",
+   "canal": "Sofia Rays",
+   "url": "https://www.youtube.com/channel/UCuRn0NWV49JLmLXQB5iaBsQ",
+   "suscriptores": 6520,
+   "pais": "ES",
+   "n_virales_radar": 1,
+   "videos_analizados": 21,
+   "videos_por_semana": 0.7,
+   "pct_shorts": 0,
+   "duracion_media_largos_min": 13.6,
+   "duracion_media_shorts_s": 0,
+   "mediana_vistas": 9364,
+   "vistas_top": 60249,
+   "outlier_top": 6.4,
+   "engagement_medio": 0.0543,
+   "horas_publicacion": [
+    "07:00",
+    "11:00",
+    "10:00"
+   ],
+   "dias_publicacion": [
+    "mar",
+    "jue",
+    "vie"
+   ],
+   "pct_titulos_con_numero": 5,
+   "pct_videos_con_oferta": 81,
+   "ofertas": [
+    "curso"
+   ],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "Cómo ser la mujer que recibe.",
+     "vistas": 60249,
+     "duracion_s": 1094,
+     "url": "https://www.youtube.com/watch?v=-UpV3Ty3XLw",
+     "miniatura": "https://i.ytimg.com/vi/-UpV3Ty3XLw/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Cómo ser esa mujer MAGNÉTICA que lo atrae todo.",
+     "vistas": 27079,
+     "duracion_s": 811,
+     "url": "https://www.youtube.com/watch?v=30j2rKt09GQ",
+     "miniatura": "https://i.ytimg.com/vi/30j2rKt09GQ/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Cómo sentirte MERECEDORA.",
+     "vistas": 16930,
+     "duracion_s": 939,
+     "url": "https://www.youtube.com/watch?v=pi1yvWZa2qY",
+     "miniatura": "https://i.ytimg.com/vi/pi1yvWZa2qY/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Cómo enamorar al hombre exitoso",
+     "vistas": 16861,
+     "duracion_s": 1018,
+     "url": "https://www.youtube.com/watch?v=G53hGynME5A",
+     "miniatura": "https://i.ytimg.com/vi/G53hGynME5A/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Cómo despertar una ENERGÍA FEMENINA irresistible",
+     "vistas": 14254,
+     "duracion_s": 789,
+     "url": "https://www.youtube.com/watch?v=Zoq0DdIOJnE",
+     "miniatura": "https://i.ytimg.com/vi/Zoq0DdIOJnE/maxresdefault.jpg"
     }
    ]
   }
@@ -350,71 +352,79 @@
  "analisis": {
   "formulas_titulo": [
    {
-    "plantilla": "Solo necesitas [tiempo corto] para [cambio grande] en tu vida",
+    "plantilla": "JESÚS, ¿[dolor concreto] aunque/cuando [contradicción]?",
     "ejemplos": [
-     "Solo Necesitas 30 Días para Ver Resultados en Tu Vida | Jim Rohn",
-     "Solo Necesitas 1 DÍA para Cambiar tu Vida PARA SIEMPRE | Jim Rohn",
-     "Estos 15 Minutos Te Pondrán Por Delante del 97% de las Personas"
-    ]
-   },
-   {
-    "plantilla": "[Persona] + [pregunta honesta y dolorosa] (voz en primera persona)",
-    "ejemplos": [
-     "JESÚS, ¿Por qué todos avanzan y yo sigo FRACASANDO?",
      "JESÚS, ¿Cómo puedo tener FE cuando no tengo ni para comer?",
-     "¿Cómo puedo perdonar a alguien que me destruyó por dentro?"
+     "JESÚS, ¿Por que todos avanzan y yo sigo FRACASANDO?",
+     "JESÚS, ¿ME SIGUES AMANDO AUNQUE SIEMPRE TE FALLE?"
     ]
    },
    {
-    "plantilla": "Cómo [verbo de habilidad] + [resultado deseado] (según [autoridad] o tipo)",
+    "plantilla": "Después de los 60, [verdad o error] | ESTOICISMO",
     "ejemplos": [
-     "Cómo hablar con cualquier persona (según su tipo)",
-     "Cómo ganar el respeto de la gente (aunque no digas ni una palabra)",
-     "Cómo Cambiar Tu Vida Para Siempre con Disciplina | Brian Tracy"
-    ]
-   },
-   {
-    "plantilla": "[Número] [errores/cosas/verdades] que [nadie te cuenta] + etiqueta de nicho",
-    "ejemplos": [
-     "10 formas de arruinar tu vida en tus 20s",
      "Después de los 60: 7 Verdades Brutales que Debes Conocer | ESTOICISMO",
-     "Evita a las personas que usan estas 3 frases..."
+     "Antes de jubilarte, pregúntate por qué te pesa tanto ir a trabajar | ESTOICISMO",
+     "8 cosas que se van apagando después de jubilarte (de las que nadie habla) | ESTOICISMO"
+    ]
+   },
+   {
+    "plantilla": "La Psicología de [tipo de persona o tema] (y [promesa])",
+    "ejemplos": [
+     "La Psicología de las Personas que Odian la Navidad",
+     "La Psicología de la Autoestima (Y Cómo Dejar de Buscar Validación Externa)",
+     "La Psicología del Descanso: Recupérate Tan Bien Que te Vuelves Peligroso"
+    ]
+   },
+   {
+    "plantilla": "Cuando [conducta tuya], el otro [reacción deseada]",
+    "ejemplos": [
+     "Cuando actúas así el otro es el que te persigue",
+     "Solamente cuando sueltas a la persona, esa persona vuelve rogando hacia ti",
+     "Esto pasa con tu pareja si no la buscas después de que te dejó"
+    ]
+   },
+   {
+    "plantilla": "Cómo ser [identidad aspiracional] que [resultado]",
+    "ejemplos": [
+     "Cómo ser esa mujer MAGNÉTICA que lo atrae todo",
+     "Cómo ser la mujer que recibe",
+     "Hábitos de una mujer magnética"
     ]
    }
   ],
-  "formato_y_cadencia": "Hay dos modelos. El de volumen: cerca de 2,6 a 2,8 videos por semana, casi todo largo (13 a 18 min), con serie y etiqueta fija en el título (Jim Rohn, ESTOICISMO). El de alto rendimiento por video: Bernardo Jurado publica 1,5 por semana, mezcla 50% shorts y obtiene la mediana más alta (45.252 vistas) con 85,8 mil suscriptores. Los canales pequeños con serie temática reconocible (Jesús, 4.048 de mediana con solo 1.290 suscriptores) superan a su tamaño: la voz y el formato repetido pesan más que la escala. Horarios dominantes: 11-13 h entre martes y viernes, o tarde-noche (18-20 h) en contenido emocional. Los outliers (75,9x y 105,4x) salen de títulos con promesa concreta y público específico (jubilados, +60), no de temas amplios.",
-  "como_venden": "Casi nadie vende de frente: 0% de ofertas en los cuatro canales del nicho coaching. Monetizan por audiencia y marca personal, sin llamado a acción ni embudo visible. Solo el canal de Gran Hermano declara oferta (comunidad y curso), pero es entretenimiento, no coaching. Conclusión: el cierre típico es el título más el contenido, sin CTA ni comunidad, y eso deja audiencia sin conversión.",
-  "hueco": "Nadie cierra con una acción pequeña, concreta y comentable. Los canales dan motivación (Rohn), respuestas espirituales (Jesús), consejos de habla (Jurado) o estoicismo para +60, pero ninguno termina con un micro-reto de menos de 5 minutos que invite a comentar. Tampoco hay un personaje con voz propia y humor suave ni un universo cotidiano (taza, cuaderno, escalera). Todo es solemne, de autoridad prestada o clon de otros. Hueco: coaching ontológico cercano, con humor y reto diario, sobre salud, dinero y amor.",
+  "formato_y_cadencia": "El volumen no manda: La Psicología Invisible (260 mil suscriptores) publica solo 2.3 videos por semana, todos largos de unos 9 minutos, y logra 17.8 mil vistas de mediana. Sofia Rays, con 0.7 por semana y largos de 13.6 minutos, saca 9.4 mil de mediana. En cambio, el canal de 10 Shorts semanales (83 % Shorts) queda en 918 de mediana, aunque tiene un outlier de 91.9 veces. Los canales con serie fija y título repetible (Jesús, Estoicismo, La Psicología de…) retienen mejor: el espectador sabe qué va a recibir. Los títulos con número aparecen sobre todo en el canal estoico (60 %) y el sufijo fijo | ESTOICISMO funciona como marca. Horarios dominantes: tarde (14–18 h) en psicología y amor, mañana (10–12 h) en estoicismo, y fines de semana o martes y jueves como días fuertes. Cadencia razonable para nosotros: 2 largos por semana más 3 a 4 Shorts como apoyo.",
+  "como_venden": "Solo dos de cinco canales venden de frente. Sofia Rays pone un curso en el 81 % de sus videos y el canal de amor propio en el 100 % (curso), pero con mucha menos tracción que quien no vende. La Psicología Invisible apenas menciona una mentoría (3 %) y es el canal más grande. Los canales de Jesús y Estoicismo no muestran oferta alguna: construyen audiencia y confianza primero. El patrón: venta fuerte en canales pequeños, venta casi invisible en el grande. Para Germancho conviene lo segundo: invitar, no empujar. Cierre suave con el Reto de hoy y una mención ocasional a los libros Café con Propósito y Vuelve M&3#d@ este libro, sin urgencia ni promesas de resultado.",
+  "hueco": "Nadie combina emoción cotidiana con acción pequeña y concreta. Los canales de fe y estoicismo consuelan o sentencian, la psicología explica sin pedirte nada, y el de amor propio promete que el otro volverá (manipulación, no cambio propio). Ninguno cierra con un reto de menos de 5 minutos que el espectador pueda hacer y comentar. Tampoco hay una voz con identidad visual propia (el barista, la taza, el cuaderno) ni un enfoque de equilibrio en salud, dinero y amor: todos tratan un solo tema. Ese es el terreno de Germancho: un amigo cercano que te sirve un café, te habla de lo que te pasa hoy y te deja una tarea chiquita. Además, casi nadie pregunta al espectador: un reto comentable genera la interacción que estos canales buscan con ofertas.",
   "plan_replica": [
-   "Semana 1: publicar 3 shorts de Germancho con la plantilla pregunta honesta en primera persona (ejemplo: Germancho, ¿por qué empiezo todo y no termino nada?) y cerrar cada uno con Reto de hoy. Horario de prueba: martes, jueves y viernes a las 12:00.",
-   "Semana 1: lanzar 1 video largo de 8 a 10 minutos con la plantilla Solo necesitas [tiempo] para [cambio], cerrando con una sola acción pequeña (el reto) y no con una lista de cinco.",
-   "Semana 2: duplicar el formato que más comentarios traiga y convertirlo en serie con etiqueta fija en el título (ejemplo: | Café con Germancho), como hacen Jim Rohn y Estoicismo.",
-   "Semana 2: abrir un hilo de comentarios fijo con el Reto de hoy y responder a cada comentario en menos de 24 horas para medir qué retos generan más respuesta.",
-   "Semana 2: probar un segmento específico (el outlier de Estoicismo viene de +60) con un video para un público concreto, por ejemplo, gente de 30 a 45 años que siente que va rápido y no avanza, y comparar la mediana de vistas con los videos generales."
+   "Días 1–3: Definir la serie bandera con sufijo fijo, por ejemplo «| Café con Germancho», y una plantilla de título repetible. Grabar y publicar el primer largo (8–10 min) con gancho de dolor cotidiano y cierre con Reto de hoy.",
+   "Días 4–7: Publicar 3 Shorts de 30–45 segundos con la fórmula «Cuando [conducta tuya], [cambio en ti]» (el giro hacia ti, no hacia el otro), cada uno con un Reto de hoy distinto en la última frase.",
+   "Días 8–10: Publicar el segundo largo con el formato lista con número (por ejemplo 5 cosas) aplicado a salud, dinero o amor, y fijar un comentario pidiendo que cuenten cómo les fue con el reto.",
+   "Días 11–12: Responder todos los comentarios del reto y convertir los mejores en un Short de «Retos de la comunidad». Probar la hora de publicación a las 14:00–16:00 contra las 10:00–11:00.",
+   "Días 13–14: Revisar métricas de las dos semanas (vistas, retención, comentarios por reto), repetir la plantilla ganadora y añadir una mención suave de un libro solo en el tercer largo, sin pedir compra."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "Solo necesitas 5 minutos y una taza para ordenar tu semana (Reto de hoy)",
-    "formato": "short"
-   },
-   {
-    "titulo": "Germancho, ¿por qué todos avanzan y yo sigo en el mismo escalón?",
+    "titulo": "¿Por qué me cuesta tanto soltar lo que me hace daño aunque sé que no me conviene?",
     "formato": "largo"
    },
    {
-    "titulo": "3 frases que te cuentas con tu café y te frenan el dinero",
-    "formato": "short"
-   },
-   {
-    "titulo": "Cómo dejar de postergar lo importante (con un cuaderno y 5 minutos)",
+    "titulo": "Después de los 40: 5 cosas que dejé de cargar y mi vida se aligeró | Café con Germancho",
     "formato": "largo"
    },
    {
-    "titulo": "Germancho, ¿cómo vuelvo a confiar en mí cuando ya me fallé tantas veces?",
+    "titulo": "La psicología de las personas que dicen sí a todo (y cómo empezar a decir no)",
+    "formato": "largo"
+   },
+   {
+    "titulo": "Cuando dejas de buscar aprobación, esto empieza a cambiar en ti",
     "formato": "short"
    },
    {
-    "titulo": "7 señales de que tu salud, tu dinero o tu amor piden pausa | Café con Germancho",
+    "titulo": "Cómo ser alguien que se escucha antes de decidir: reto de 5 minutos",
+    "formato": "short"
+   },
+   {
+    "titulo": "Salud, dinero y amor: la taza que casi nadie revisa a tiempo",
     "formato": "largo"
    }
   ]

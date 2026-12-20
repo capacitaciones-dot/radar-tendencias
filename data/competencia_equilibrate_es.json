@@ -1,13 +1,83 @@
 {
  "perfil": "equilibrate_es",
  "canal": "Equilíbrate · Amor",
- "generado": "2026-12-14T16:45:34",
+ "generado": "2026-12-20T08:58:23",
  "canales": [
+  {
+   "canal_id": "UCSKiDFfUVABe1xHFqB133aA",
+   "canal": "SANANDOTRIBU",
+   "url": "https://www.youtube.com/channel/UCSKiDFfUVABe1xHFqB133aA",
+   "suscriptores": 30100,
+   "pais": "",
+   "n_virales_radar": 7,
+   "videos_analizados": 30,
+   "videos_por_semana": 13.1,
+   "pct_shorts": 53,
+   "duracion_media_largos_min": 64.6,
+   "duracion_media_shorts_s": 129,
+   "mediana_vistas": 24903.5,
+   "vistas_top": 276548,
+   "outlier_top": 11.1,
+   "engagement_medio": 0.0276,
+   "horas_publicacion": [
+    "22:00",
+    "00:00",
+    "20:00"
+   ],
+   "dias_publicacion": [
+    "vie",
+    "sáb",
+    "mié"
+   ],
+   "pct_titulos_con_numero": 20,
+   "pct_videos_con_oferta": 73,
+   "ofertas": [],
+   "plataformas": [
+    "wa.me"
+   ],
+   "top5": [
+    {
+     "titulo": "🙅NODAL Y CHESPIRO NO FUERON VÍCTIM@S🧙Limpia De Cierre de 2026",
+     "vistas": 276548,
+     "duracion_s": 4730,
+     "url": "https://www.youtube.com/watch?v=Dl6odZUzCkE",
+     "miniatura": "https://i.ytimg.com/vi/Dl6odZUzCkE/maxresdefault.jpg"
+    },
+    {
+     "titulo": "💔NODAL Y AA TERMINAN EL 2027❓Belinda, Necesita Elegir DIFERENTE❤️‍🩹",
+     "vistas": 260251,
+     "duracion_s": 4458,
+     "url": "https://www.youtube.com/watch?v=FXHjsK6MgL0",
+     "miniatura": "https://i.ytimg.com/vi/FXHjsK6MgL0/maxresdefault.jpg"
+    },
+    {
+     "titulo": "⚠️GABBY PETITO Y BRIAN LAUNDRIE🚩 La TRAGEDIA🚩",
+     "vistas": 234026,
+     "duracion_s": 4075,
+     "url": "https://www.youtube.com/watch?v=wrGFS0fKWrE",
+     "miniatura": "https://i.ytimg.com/vi/wrGFS0fKWrE/maxresdefault.jpg"
+    },
+    {
+     "titulo": "😮NODAL TRAICIONADO POR SU PAPÁ💥Jesse Y Joy, Límites Entre Hermanos",
+     "vistas": 207033,
+     "duracion_s": 4486,
+     "url": "https://www.youtube.com/watch?v=7u00HV3-ndY",
+     "miniatura": "https://i.ytimg.com/vi/7u00HV3-ndY/maxresdefault.jpg"
+    },
+    {
+     "titulo": "💣AMELY NODAL HABLA💥Frida Sofía, Huérfana de Padres Vivos❗",
+     "vistas": 189029,
+     "duracion_s": 5099,
+     "url": "https://www.youtube.com/watch?v=OTBfGIizq1w",
+     "miniatura": "https://i.ytimg.com/vi/OTBfGIizq1w/maxresdefault.jpg"
+    }
+   ]
+  },
   {
    "canal_id": "UCJq2YDNqh_8pM1TxHxiANdA",
    "canal": "El Espíritu Estoico",
    "url": "https://www.youtube.com/channel/UCJq2YDNqh_8pM1TxHxiANdA",
-   "suscriptores": 1760,
+   "suscriptores": 2070,
    "pais": "ES",
    "n_virales_radar": 7,
    "videos_analizados": 17,
@@ -15,10 +85,10 @@
    "pct_shorts": 0,
    "duracion_media_largos_min": 26.5,
    "duracion_media_shorts_s": 0,
-   "mediana_vistas": 3365,
-   "vistas_top": 40351,
-   "outlier_top": 12.0,
-   "engagement_medio": 0.0388,
+   "mediana_vistas": 4113,
+   "vistas_top": 50120,
+   "outlier_top": 12.2,
+   "engagement_medio": 0.0378,
    "horas_publicacion": [
     "09:00",
     "10:00",
@@ -35,36 +105,36 @@
    "plataformas": [],
    "top5": [
     {
+     "titulo": "20 debilidades femeninas que la mayoría de los hombres no saben reconocer | Psicología femenina",
+     "vistas": 50120,
+     "duracion_s": 2104,
+     "url": "https://www.youtube.com/watch?v=S9nPJdibxsw",
+     "miniatura": "https://i.ytimg.com/vi/S9nPJdibxsw/maxresdefault.jpg"
+    },
+    {
      "titulo": "Las razones ocultas por las que las mujeres casadas son infieles pero nunca lo admiten",
-     "vistas": 40351,
+     "vistas": 46701,
      "duracion_s": 1679,
      "url": "https://www.youtube.com/watch?v=722U5YLKbhs",
      "miniatura": "https://i.ytimg.com/vi/722U5YLKbhs/maxresdefault.jpg"
     },
     {
      "titulo": "Ella nunca lo admitirá, pero esto es lo que te hace destacar frente a otros hombres | Estoicismo",
-     "vistas": 40164,
+     "vistas": 40875,
      "duracion_s": 1798,
      "url": "https://www.youtube.com/watch?v=QD21ys9G00E",
      "miniatura": "https://i.ytimg.com/vi/QD21ys9G00E/maxresdefault.jpg"
     },
     {
-     "titulo": "20 debilidades femeninas que la mayoría de los hombres no saben reconocer | Psicología femenina",
-     "vistas": 38560,
-     "duracion_s": 2104,
-     "url": "https://www.youtube.com/watch?v=S9nPJdibxsw",
-     "miniatura": "https://i.ytimg.com/vi/S9nPJdibxsw/maxresdefault.jpg"
-    },
-    {
      "titulo": "4 señales secretas de que una mujer te ama de verdad pero nunca lo dice | Psicología femenina",
-     "vistas": 26242,
+     "vistas": 27262,
      "duracion_s": 868,
      "url": "https://www.youtube.com/watch?v=PuajRrAz2wM",
      "miniatura": "https://i.ytimg.com/vi/PuajRrAz2wM/maxresdefault.jpg"
     },
     {
      "titulo": "Las mujeres anhelan en secreto esta sensación por parte de un hombre | Psicología femenina",
-     "vistas": 17054,
+     "vistas": 21706,
      "duracion_s": 2318,
      "url": "https://www.youtube.com/watch?v=qB7ivqteIfI",
      "miniatura": "https://i.ytimg.com/vi/qB7ivqteIfI/maxresdefault.jpg"
@@ -72,32 +142,170 @@
    ]
   },
   {
+   "canal_id": "UCtmIjeYtwt9beY94aJiP1Zg",
+   "canal": "Jubilarte",
+   "url": "https://www.youtube.com/channel/UCtmIjeYtwt9beY94aJiP1Zg",
+   "suscriptores": 1110,
+   "pais": "BR",
+   "n_virales_radar": 6,
+   "videos_analizados": 21,
+   "videos_por_semana": 1.8,
+   "pct_shorts": 10,
+   "duracion_media_largos_min": 18.4,
+   "duracion_media_shorts_s": 92,
+   "mediana_vistas": 5111,
+   "vistas_top": 445446,
+   "outlier_top": 87.2,
+   "engagement_medio": 0.0115,
+   "horas_publicacion": [
+    "17:00",
+    "16:00",
+    "14:00"
+   ],
+   "dias_publicacion": [
+    "mar",
+    "jue",
+    "vie"
+   ],
+   "pct_titulos_con_numero": 10,
+   "pct_videos_con_oferta": 14,
+   "ofertas": [
+    "curso"
+   ],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "Por Qué Muchas Parejas Mayores Duermen Separadas (y No Es Falta de Amor)",
+     "vistas": 445446,
+     "duracion_s": 1097,
+     "url": "https://www.youtube.com/watch?v=SpBUPfgkmG0",
+     "miniatura": "https://i.ytimg.com/vi/SpBUPfgkmG0/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿Por qué los jubilados van perdiendo las ganas de salir?",
+     "vistas": 85038,
+     "duracion_s": 1797,
+     "url": "https://www.youtube.com/watch?v=Q36LzYWsesY",
+     "miniatura": "https://i.ytimg.com/vi/Q36LzYWsesY/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Por Qué los Jubilados Poco a Poco Dejan de Tener la Casa Como Antes",
+     "vistas": 82462,
+     "duracion_s": 1212,
+     "url": "https://www.youtube.com/watch?v=8P_2OgrJAz4",
+     "miniatura": "https://i.ytimg.com/vi/8P_2OgrJAz4/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Por Qué los Jubilados Prefieren Ver YouTube Antes que Salir de Casa (y No Tiene Nada de Malo)",
+     "vistas": 58838,
+     "duracion_s": 899,
+     "url": "https://www.youtube.com/watch?v=iA0_5dgzQeI",
+     "miniatura": "https://i.ytimg.com/vi/iA0_5dgzQeI/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Por Qué Tantas Abuelas Dejan de Hacer la Cena de Navidad (y No Es Desamor)",
+     "vistas": 55798,
+     "duracion_s": 1050,
+     "url": "https://www.youtube.com/watch?v=xk2Ij2woymw",
+     "miniatura": "https://i.ytimg.com/vi/xk2Ij2woymw/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCIk0V_0eq3QOqKnGulZ8Blw",
+   "canal": "Psicología de Ella",
+   "url": "https://www.youtube.com/channel/UCIk0V_0eq3QOqKnGulZ8Blw",
+   "suscriptores": 2230,
+   "pais": "MX",
+   "n_virales_radar": 6,
+   "videos_analizados": 30,
+   "videos_por_semana": 2.3,
+   "pct_shorts": 77,
+   "duracion_media_largos_min": 6.7,
+   "duracion_media_shorts_s": 90,
+   "mediana_vistas": 2440.5,
+   "vistas_top": 674294,
+   "outlier_top": 276.3,
+   "engagement_medio": 0.0239,
+   "horas_publicacion": [
+    "16:00",
+    "14:00",
+    "03:00"
+   ],
+   "dias_publicacion": [
+    "sáb",
+    "mar",
+    "dom"
+   ],
+   "pct_titulos_con_numero": 30,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "En este pueblo si te ries te crece el trasero",
+     "vistas": 674294,
+     "duracion_s": 70,
+     "url": "https://www.youtube.com/watch?v=yhqSzIEbTY4",
+     "miniatura": "https://i.ytimg.com/vi/yhqSzIEbTY4/maxresdefault.jpg"
+    },
+    {
+     "titulo": "7 Cualidades que Muchas Mujeres Aprecian en un Hombre | Psicología Femenina",
+     "vistas": 211934,
+     "duracion_s": 494,
+     "url": "https://www.youtube.com/watch?v=6ED-Z2de57I",
+     "miniatura": "https://i.ytimg.com/vi/6ED-Z2de57I/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Itachi vs Maito guy",
+     "vistas": 37349,
+     "duracion_s": 92,
+     "url": "https://www.youtube.com/watch?v=VhyA8UMVHG4",
+     "miniatura": "https://i.ytimg.com/vi/VhyA8UMVHG4/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Nunca te bajes del tren música propia",
+     "vistas": 27776,
+     "duracion_s": 112,
+     "url": "https://www.youtube.com/watch?v=pylKM8dIXuk",
+     "miniatura": "https://i.ytimg.com/vi/pylKM8dIXuk/maxresdefault.jpg"
+    },
+    {
+     "titulo": "9 Hábitos de un Hombre Maduro para Mejorar sus Relaciones | Psicología",
+     "vistas": 26047,
+     "duracion_s": 341,
+     "url": "https://www.youtube.com/watch?v=PiaeA66rvao",
+     "miniatura": "https://i.ytimg.com/vi/PiaeA66rvao/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
    "canal_id": "UCIYxN-2aEu4xhAet5aysSUQ",
    "canal": "Corteza femenina",
    "url": "https://www.youtube.com/channel/UCIYxN-2aEu4xhAet5aysSUQ",
-   "suscriptores": 1030,
+   "suscriptores": 1020,
    "pais": "MX",
-   "n_virales_radar": 7,
+   "n_virales_radar": 6,
    "videos_analizados": 30,
-   "videos_por_semana": 2.0,
+   "videos_por_semana": 1.9,
    "pct_shorts": 0,
    "duracion_media_largos_min": 9.5,
    "duracion_media_shorts_s": 0,
    "mediana_vistas": 1403.0,
    "vistas_top": 22316,
    "outlier_top": 15.9,
-   "engagement_medio": 0.021,
+   "engagement_medio": 0.0205,
    "horas_publicacion": [
     "19:00",
     "07:00",
     "04:00"
    ],
    "dias_publicacion": [
-    "sáb",
     "mar",
-    "jue"
+    "sáb",
+    "mié"
    ],
-   "pct_titulos_con_numero": 70,
+   "pct_titulos_con_numero": 73,
    "pct_videos_con_oferta": 0,
    "ofertas": [],
    "plataformas": [],
@@ -111,7 +319,7 @@
     },
     {
      "titulo": "4 señales de que una mujer te ama de verdad (¡la n.º 3 rara vez se nota!) | Psicología femenina",
-     "vistas": 16945,
+     "vistas": 16947,
      "duracion_s": 590,
      "url": "https://www.youtube.com/watch?v=OV-1kWpE84Y",
      "miniatura": "https://i.ytimg.com/vi/OV-1kWpE84Y/maxresdefault.jpg"
@@ -132,216 +340,10 @@
     },
     {
      "titulo": "7 señales de que le interesas a través del lenguaje corporal|¡la número 5 suele pasar desapercibida!",
-     "vistas": 9833,
+     "vistas": 9835,
      "duracion_s": 615,
      "url": "https://www.youtube.com/watch?v=kjkkbGAYnE0",
      "miniatura": "https://i.ytimg.com/vi/kjkkbGAYnE0/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCtmIjeYtwt9beY94aJiP1Zg",
-   "canal": "Jubilarte",
-   "url": "https://www.youtube.com/channel/UCtmIjeYtwt9beY94aJiP1Zg",
-   "suscriptores": 1090,
-   "pais": "BR",
-   "n_virales_radar": 6,
-   "videos_analizados": 20,
-   "videos_por_semana": 1.8,
-   "pct_shorts": 10,
-   "duracion_media_largos_min": 18.4,
-   "duracion_media_shorts_s": 92,
-   "mediana_vistas": 3846.0,
-   "vistas_top": 445261,
-   "outlier_top": 115.8,
-   "engagement_medio": 0.0119,
-   "horas_publicacion": [
-    "17:00",
-    "16:00",
-    "14:00"
-   ],
-   "dias_publicacion": [
-    "jue",
-    "vie",
-    "mar"
-   ],
-   "pct_titulos_con_numero": 10,
-   "pct_videos_con_oferta": 15,
-   "ofertas": [
-    "curso"
-   ],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "Por Qué Muchas Parejas Mayores Duermen Separadas (y No Es Falta de Amor)",
-     "vistas": 445261,
-     "duracion_s": 1097,
-     "url": "https://www.youtube.com/watch?v=SpBUPfgkmG0",
-     "miniatura": "https://i.ytimg.com/vi/SpBUPfgkmG0/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Por qué los jubilados van perdiendo las ganas de salir?",
-     "vistas": 84412,
-     "duracion_s": 1797,
-     "url": "https://www.youtube.com/watch?v=Q36LzYWsesY",
-     "miniatura": "https://i.ytimg.com/vi/Q36LzYWsesY/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Por Qué los Jubilados Poco a Poco Dejan de Tener la Casa Como Antes",
-     "vistas": 82420,
-     "duracion_s": 1212,
-     "url": "https://www.youtube.com/watch?v=8P_2OgrJAz4",
-     "miniatura": "https://i.ytimg.com/vi/8P_2OgrJAz4/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Por Qué los Jubilados Prefieren Ver YouTube Antes que Salir de Casa (y No Tiene Nada de Malo)",
-     "vistas": 58794,
-     "duracion_s": 899,
-     "url": "https://www.youtube.com/watch?v=iA0_5dgzQeI",
-     "miniatura": "https://i.ytimg.com/vi/iA0_5dgzQeI/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Por Qué Tantas Abuelas Dejan de Hacer la Cena de Navidad (y No Es Desamor)",
-     "vistas": 55387,
-     "duracion_s": 1050,
-     "url": "https://www.youtube.com/watch?v=xk2Ij2woymw",
-     "miniatura": "https://i.ytimg.com/vi/xk2Ij2woymw/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UC8TaOPB91w7QmP3B_Y0oUCA",
-   "canal": "Códigos de Riqueza",
-   "url": "https://www.youtube.com/channel/UC8TaOPB91w7QmP3B_Y0oUCA",
-   "suscriptores": 56300,
-   "pais": "",
-   "n_virales_radar": 5,
-   "videos_analizados": 30,
-   "videos_por_semana": 1.0,
-   "pct_shorts": 0,
-   "duracion_media_largos_min": 16.4,
-   "duracion_media_shorts_s": 0,
-   "mediana_vistas": 62958.5,
-   "vistas_top": 1693685,
-   "outlier_top": 26.9,
-   "engagement_medio": 0.0288,
-   "horas_publicacion": [
-    "13:00",
-    "12:00",
-    "14:00"
-   ],
-   "dias_publicacion": [
-    "jue",
-    "mié",
-    "mar"
-   ],
-   "pct_titulos_con_numero": 13,
-   "pct_videos_con_oferta": 3,
-   "ofertas": [
-    "curso"
-   ],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "Este científico japonés DESCUBRIÓ cómo CONTROLAR la energía de tu cuerpo",
-     "vistas": 1693685,
-     "duracion_s": 1078,
-     "url": "https://www.youtube.com/watch?v=y31M192IeGE",
-     "miniatura": "https://i.ytimg.com/vi/y31M192IeGE/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Carl Jung Habla De Dios: La Entrevista Que Sorprendió Al Mundo",
-     "vistas": 859909,
-     "duracion_s": 1177,
-     "url": "https://www.youtube.com/watch?v=dVU_i_ewjQM",
-     "miniatura": "https://i.ytimg.com/vi/dVU_i_ewjQM/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿El Reino De Los Cielos Está Aquí? | La Revelación De Michio Kushi",
-     "vistas": 463119,
-     "duracion_s": 946,
-     "url": "https://www.youtube.com/watch?v=icQkvqZ_eR8",
-     "miniatura": "https://i.ytimg.com/vi/icQkvqZ_eR8/maxresdefault.jpg"
-    },
-    {
-     "titulo": "El Libro de 1925 Que Fue PROHIBIDO por Provocar Milagros Espontáneos",
-     "vistas": 395457,
-     "duracion_s": 1197,
-     "url": "https://www.youtube.com/watch?v=RrO0Pzz3--Q",
-     "miniatura": "https://i.ytimg.com/vi/RrO0Pzz3--Q/maxresdefault.jpg"
-    },
-    {
-     "titulo": "La Técnica Mental de 1912 Tan Peligrosa Que Fue PROHIBIDA en 1933 | Charles Haanel",
-     "vistas": 307704,
-     "duracion_s": 858,
-     "url": "https://www.youtube.com/watch?v=6IGcayOIL6w",
-     "miniatura": "https://i.ytimg.com/vi/6IGcayOIL6w/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UC_YrM9k8txrghaBZCI2uR2Q",
-   "canal": "El Arte de la Comedia",
-   "url": "https://www.youtube.com/channel/UC_YrM9k8txrghaBZCI2uR2Q",
-   "suscriptores": 14200,
-   "pais": "US",
-   "n_virales_radar": 5,
-   "videos_analizados": 30,
-   "videos_por_semana": 1.1,
-   "pct_shorts": 0,
-   "duracion_media_largos_min": 12.0,
-   "duracion_media_shorts_s": 0,
-   "mediana_vistas": 15845.0,
-   "vistas_top": 798924,
-   "outlier_top": 50.4,
-   "engagement_medio": 0.031,
-   "horas_publicacion": [
-    "12:00",
-    "13:00"
-   ],
-   "dias_publicacion": [
-    "sáb",
-    "mié"
-   ],
-   "pct_titulos_con_numero": 3,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "Lo que nadie te contó sobre los cameos de The Big Bang Theory",
-     "vistas": 798924,
-     "duracion_s": 664,
-     "url": "https://www.youtube.com/watch?v=9D2vSrCPYuQ",
-     "miniatura": "https://i.ytimg.com/vi/9D2vSrCPYuQ/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Por qué Georgie Cooper es MÁS INTELIGENTE que Sheldon",
-     "vistas": 749299,
-     "duracion_s": 798,
-     "url": "https://www.youtube.com/watch?v=zkEIkIlQp8w",
-     "miniatura": "https://i.ytimg.com/vi/zkEIkIlQp8w/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Lo que nadie te contó sobre los cameos de The Big Bang Theory | PARTE 2",
-     "vistas": 125263,
-     "duracion_s": 671,
-     "url": "https://www.youtube.com/watch?v=ojflEsA5QTQ",
-     "miniatura": "https://i.ytimg.com/vi/ojflEsA5QTQ/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¡Penny NUNCA existió! La oscura teoría de The Big Bang Theory",
-     "vistas": 93495,
-     "duracion_s": 737,
-     "url": "https://www.youtube.com/watch?v=WnWhPazp6oo",
-     "miniatura": "https://i.ytimg.com/vi/WnWhPazp6oo/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Por qué Dewey siempre fue MÁS INTELIGENTE que Malcolm",
-     "vistas": 88310,
-     "duracion_s": 787,
-     "url": "https://www.youtube.com/watch?v=6yjVuU7Go7U",
-     "miniatura": "https://i.ytimg.com/vi/6yjVuU7Go7U/maxresdefault.jpg"
     }
    ]
   }
@@ -349,79 +351,71 @@
  "analisis": {
   "formulas_titulo": [
    {
-    "plantilla": "[Número] señales de que [ella/él] [verdad oculta] | Psicología",
+    "plantilla": "Lo que ella/ellas piensan en secreto + sufijo de categoría | Psicología femenina",
     "ejemplos": [
-     "4 señales secretas de que una mujer te ama de verdad pero nunca lo dice | Psicología femenina",
-     "7 señales ocultas que revelan que ella está interesada | la psicología de la atracción femenina",
-     "4 señales de que una mujer te ama de verdad (¡la n.º 3 rara vez se nota!)"
+     "Las mujeres anhelan en secreto esta sensación por parte de un hombre | Psicología femenina",
+     "El tipo de hombre que muchas mujeres admiran en secreto | Psicología femenina",
+     "Lo que las mujeres piensan en secreto sobre los hombres mayores, pero nunca dicen"
     ]
    },
    {
-    "plantilla": "Lo que [grupo] piensa en secreto pero nunca dice",
+    "plantilla": "N señales/principios/razones de que + lista numerada con gancho de la número X",
     "ejemplos": [
-     "Lo que las mujeres piensan en secreto sobre los hombres mayores, pero nunca dicen",
-     "Las mujeres anhelan en secreto esta sensación por parte de un hombre",
-     "5 cosas que muchas mujeres no dicen fácilmente (una perspectiva estoica)"
+     "7 principios psicológicos que hacen que ella se sienta atraída por ti | Psicología femenina",
+     "4 señales de que una mujer te ama de verdad (¡la n.º 3 rara vez se nota!)",
+     "7 señales de interés que casi todos los hombres pasan por alto"
     ]
    },
    {
-    "plantilla": "Por qué [conducta que incomoda] (y no es [malentendido])",
+    "plantilla": "Por qué [grupo] hace X (y no es Y): reencuadre de una conducta mal juzgada",
     "ejemplos": [
+     "Por Qué Muchas Viudas No Quieren Volver a Casarse (y No Es Tristeza)",
      "Por Qué Muchas Parejas Mayores Duermen Separadas (y No Es Falta de Amor)",
-     "Por Qué a Muchas Personas Mayores Les Incomodan las Visitas Largas (y No Es Falta de Amor)",
      "Por Qué Tantas Abuelas Dejan de Hacer la Cena de Navidad (y No Es Desamor)"
     ]
    },
    {
-    "plantilla": "Cómo lograr que [alguien] [haga X] sin que tú [esfuerzo]",
+    "plantilla": "Pregunta de chisme o predicción + emoji + ❓ sobre pareja famosa",
     "ejemplos": [
-     "Cómo lograr que ella te busque sin que tú tengas que perseguirla | Psicología femenina",
-     "Cómo recuperar la conexión cuando ella se aleja: 5 claves psicológicas",
-     "Di estas 2 palabras y haz que ella te vea de otra manera"
-    ]
-   },
-   {
-    "plantilla": "[Sujeto] NUNCA [lo que crees]: la verdad oculta de [tema]",
-    "ejemplos": [
-     "Carly Shay NUNCA existió (La verdad oculta de Megan Parker)",
-     "Si Siguen Juntos Después de 40 Años, No Es Solo por Amor",
-     "No veas esto si tienes pareja; nunca volverás a ver las cosas de la misma manera"
+     "Cazzu encuentra un nuevo amor❓",
+     "Nodal terminará rechazando a AA ❓",
+     "Belinda con novio‼️"
     ]
    }
   ],
-  "formato_y_cadencia": "El nicho de amor y psicología relacional es dominado por videos largos (casi 0% shorts en 4 de 5 canales). El canal que más publica, El Espíritu Estoico (7.4 videos por semana, 26.5 min de media), logra una mediana de solo 3,365 vistas. Corteza Femenina publica 2 por semana en 9.5 min y alcanza 1,403. Los títulos con número (41% a 70%) predominan en los canales de psicología de pareja, y los outliers (12x a 115x la mediana) muestran que un solo título con gancho emocional o de misterio puede multiplicar el alcance. Los canales más grandes (Códigos de Riqueza, 56 mil suscriptores) publican apenas 1 por semana, y la constancia con calidad les rinde más que el volumen. Mejor horario: entre semana al mediodía o primera tarde (12:00 a 14:00 y 16:00 a 17:00).",
-  "como_venden": "Casi nadie vende. Tres de los cinco canales tienen 0% de videos con oferta, y Jubilarte (15%) y Códigos de Riqueza (3%) solo mencionan un curso sin plataforma identificada. El modelo dominante es monetizar por vistas con contenido gratuito. No hay cierres con acción concreta: el espectador termina el video sin nada que hacer, y nadie construye comunidad ni lista propia. Para nosotros eso es una ventaja, porque nuestro Reto de hoy ya funciona como cierre y puerta de entrada a los libros, sin empujar la venta.",
-  "hueco": "Los dos canales más cercanos al tema amor (El Espíritu Estoico y Corteza Femenina) hablan casi solo al hombre y sobre cómo atraer, interpretar o conquistar a ella, con promesas de secretos y señales ocultas. Nadie habla del amor desde la relación contigo mismo, nadie ofrece una acción concreta al final, y nadie usa un personaje cercano con humor suave. Tampoco hay contenido en formato corto en este nicho. El hueco es: amor propio y pareja como espejo, para cualquier persona, en tono de amigo con café y con un reto de menos de 5 minutos. Esto encaja con nuestra posición, porque no hacemos recetas para conquistar ni para que alguien vuelva.",
+  "formato_y_cadencia": "No hay un formato único ganador. SANANDOTRIBU (el más grande, 30 mil suscriptores) publica 13 videos por semana, mitad shorts y mitad largos de más de una hora, de noche (20:00 a 00:00) entre viernes y miércoles; su mediana de 24.9 mil vistas sale del chisme de famosos y el tarot en vivo. El Espíritu Estoico y Corteza femenina hacen solo largos de 10 a 26 minutos con listas numeradas, con 2 mil y 1 mil suscriptores. Jubilarte (1.8 videos por semana) tiene un solo gran pico: un outlier de 87 veces su mediana, señal de que un buen reencuadre emocional puede explotar. Psicología de Ella es casi todo shorts (77%) y su outlier de 276 veces su mediana apunta a que un solo short puede romper el techo. Lectura práctica: los nichos pequeños ganan con constancia diaria o semanal y un gancho muy claro; lo que se repite es el horario de tarde-noche y los títulos con un porqué o una lista.",
+  "como_venden": "Casi nadie vende de frente. SANANDOTRIBU es el único con oferta clara (73% de sus videos) y la lleva a WhatsApp (wa.me): la venta es una conversación privada, no un enlace a un curso. Jubilarte menciona un curso solo en 14% de sus videos. Los otros tres canales no muestran ninguna oferta. El cierre más común es la lista numerada que promete un dato oculto, o un llamado a comentar un número o una palabra (por ejemplo, comenta 1212 para decretar). Para nosotros: la oferta natural son los libros y la invitación a una conversación, sin empujar. Germancho invita, no empuja.",
+  "hueco": "Casi todos hablan de amor desde el hombre que quiere atraer, retener o descifrar a una mujer (psicología femenina), o desde el chisme de famosos y la predicción. Nadie habla de amor desde volver a ti: no abandonarte, la pareja como espejo, el proceso interno antes que la estrategia. Tampoco hay voz que acompañe con calidez a la persona que está sola, terminando una relación o dudando de su valor, ni un cierre con una acción mínima de menos de 5 minutos. Ese es el espacio: amor propio práctico, humano y sin recetas de conquista, con el café, el cuaderno y el Reto de hoy como marca reconocible. Además, los títulos de los competidores abusan de secreto y de promesas de poder sobre otra persona, y eso nosotros no lo usamos.",
   "plan_replica": [
-   "Días 1 a 3: grabar 6 shorts de 30 a 45 segundos con la plantilla «Por qué [conducta] (y no es [malentendido])», cada uno cerrando con un Reto de hoy de menos de 5 minutos.",
-   "Días 4 a 7: publicar 1 video largo de 8 a 10 minutos con título numerado, tipo «5 señales de que [situación de pareja]», con el enfoque de volver a ti, y cerrar con un reto escrito en cuaderno.",
-   "Semana 2: publicar 3 shorts y 1 largo, a las 12:00 o 13:00 entre semana (martes, miércoles o jueves), y mantener esa cadencia sin acelerar el volumen.",
-   "Revisar los títulos del día 7 y repetir la plantilla del que tenga más vistas, y pedir en cada cierre que comenten cómo les fue con el reto, para medir la interacción.",
-   "Crear una serie fija llamada «Amor con cafecito», con la misma estructura en cada capítulo (situación, imagen cotidiana, Reto de hoy), para que el espectador reconozca el formato y quiera volver."
+   "Días 1-3: Grabar y publicar 4 shorts con la plantilla Por qué [conducta de amor] (y no es [juicio]): por ejemplo, por qué te cuesta soltar a quien ya se fue. Cada uno termina con un Reto de hoy de menos de 5 minutos.",
+   "Días 4-7: Publicar 1 largo de 8 a 12 minutos con lista numerada pero sin promesas mágicas: 5 señales de que te estás abandonando en tu relación (y qué hacer hoy). Poner en el título el número y un gancho de la señal que casi nadie ve.",
+   "Días 8-10: Probar la fórmula de la pregunta con emoji de SANANDOTRIBU, pero sin chisme de famosos: ¿Y si tu pareja solo te muestra lo que no te das a ti? Usar el formato short con una sola pregunta y el Reto de hoy.",
+   "Días 11-12: Publicar en horario de tarde-noche, entre las 16:00 y las 20:00, y registrar las vistas de cada uno para comparar. Mantener 4 a 5 videos por semana, mezclando shorts y largos, y medir cuál plantilla supera la mediana.",
+   "Días 13-14: Cerrar cada video con un llamado a comentar el reto (por ejemplo, comenta tu reto de hoy en una frase) y mencionar con suavidad Café con Propósito o Vuelve M&3#d@ este libro, sin vender de frente. Revisar qué video superó la mediana y repetir esa plantilla la semana siguiente."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "3 señales de que le estás pidiendo a tu pareja lo que tú no te das",
+    "titulo": "Por qué te cuesta soltar a quien ya se fue (y no es falta de amor propio)",
     "formato": "largo"
    },
    {
-    "titulo": "Lo que tu pareja no te dice, pero tú puedes empezar a decirte",
+    "titulo": "5 señales de que te estás abandonando en tu relación (la 4 duele)",
+    "formato": "largo"
+   },
+   {
+    "titulo": "Lo que tu pareja refleja de ti y casi nadie quiere mirar | Reto de hoy",
+    "formato": "largo"
+   },
+   {
+    "titulo": "¿Y si el amor que buscas empieza en tu propia taza?",
     "formato": "short"
    },
    {
-    "titulo": "Por qué te cuesta quedarte solo/a (y no es falta de amor)",
+    "titulo": "Por qué sigues en una relación que ya no te hace bien (y no es debilidad)",
     "formato": "short"
    },
    {
-    "titulo": "Cómo sentirte en paz cuando no te responden sin perseguir a nadie",
-    "formato": "largo"
-   },
-   {
-    "titulo": "5 cosas que dejé de esperar de mi pareja y mi taza de café lo agradeció",
-    "formato": "largo"
-   },
-   {
-    "titulo": "Tu pareja no es tu salvavidas: es tu espejo (reto de 3 minutos)",
+    "titulo": "Reto de hoy: 3 minutos y un cuaderno para volver a ti",
     "formato": "short"
    }
   ]

@@ -1,36 +1,36 @@
 {
  "perfil": "soyintegral_es",
  "canal": "Soy Integral · Salud",
- "generado": "2026-12-14T16:46:11",
+ "generado": "2026-12-20T08:59:01",
  "canales": [
   {
-   "canal_id": "UCyYDFiGrr7Oe5ROgqMjw14g",
-   "canal": "Refugio Zen",
-   "url": "https://www.youtube.com/channel/UCyYDFiGrr7Oe5ROgqMjw14g",
-   "suscriptores": 16600,
-   "pais": "ES",
-   "n_virales_radar": 5,
-   "videos_analizados": 30,
-   "videos_por_semana": 1.1,
-   "pct_shorts": 3,
-   "duracion_media_largos_min": 19.5,
-   "duracion_media_shorts_s": 49,
-   "mediana_vistas": 7014.0,
-   "vistas_top": 404071,
-   "outlier_top": 57.6,
-   "engagement_medio": 0.0501,
+   "canal_id": "UCMeJvzaz039cSKLMir8mrxQ",
+   "canal": "@MundosPosibles",
+   "url": "https://www.youtube.com/channel/UCMeJvzaz039cSKLMir8mrxQ",
+   "suscriptores": 8900,
+   "pais": "US",
+   "n_virales_radar": 7,
+   "videos_analizados": 24,
+   "videos_por_semana": 3.7,
+   "pct_shorts": 0,
+   "duracion_media_largos_min": 14.0,
+   "duracion_media_shorts_s": 0,
+   "mediana_vistas": 9868.0,
+   "vistas_top": 1926222,
+   "outlier_top": 195.2,
+   "engagement_medio": 0.0069,
    "horas_publicacion": [
-    "13:00",
-    "14:00",
-    "09:00"
+    "16:00",
+    "12:00",
+    "14:00"
    ],
    "dias_publicacion": [
     "dom",
-    "mar",
+    "lun",
     "jue"
    ],
-   "pct_titulos_con_numero": 10,
-   "pct_videos_con_oferta": 23,
+   "pct_titulos_con_numero": 8,
+   "pct_videos_con_oferta": 17,
    "ofertas": [
     "comunidad",
     "curso"
@@ -38,313 +38,315 @@
    "plataformas": [],
    "top5": [
     {
-     "titulo": "Habla Así a Tus Células | Meditación Profunda para Dejar de Exigirte y Sanar Desde Dentro",
-     "vistas": 404071,
-     "duracion_s": 2112,
-     "url": "https://www.youtube.com/watch?v=n7ex8ENZrDw",
-     "miniatura": "https://i.ytimg.com/vi/n7ex8ENZrDw/maxresdefault.jpg"
+     "titulo": "¿Y si cambiaras de cuerpo con un papá violento?",
+     "vistas": 1926222,
+     "duracion_s": 1172,
+     "url": "https://www.youtube.com/watch?v=i2xsQGBs4h0",
+     "miniatura": "https://i.ytimg.com/vi/i2xsQGBs4h0/maxresdefault.jpg"
     },
     {
-     "titulo": "Háblale así a TODOS tus ÓRGANOS ✨ Meditación Guiada para Sanar, Relajar y Conectar con tu Cuerpo",
-     "vistas": 176909,
-     "duracion_s": 2158,
-     "url": "https://www.youtube.com/watch?v=zIceGUxul5k",
-     "miniatura": "https://i.ytimg.com/vi/zIceGUxul5k/maxresdefault.jpg"
+     "titulo": "¿Y si pudieras entender todos los idiomas?",
+     "vistas": 1316948,
+     "duracion_s": 1093,
+     "url": "https://www.youtube.com/watch?v=6bnuU5lcF4I",
+     "miniatura": "https://i.ytimg.com/vi/6bnuU5lcF4I/maxresdefault.jpg"
     },
     {
-     "titulo": "Háblale así a tu ESTÓMAGO y mira lo que ocurre | Meditación para el Segundo Cerebro y la Ansiedad",
-     "vistas": 165905,
-     "duracion_s": 984,
-     "url": "https://www.youtube.com/watch?v=L1I6B2Jc990",
-     "miniatura": "https://i.ytimg.com/vi/L1I6B2Jc990/maxresdefault.jpg"
+     "titulo": "¿Y si pudieras transformarte en cualquier cosa?",
+     "vistas": 168078,
+     "duracion_s": 1381,
+     "url": "https://www.youtube.com/watch?v=9qwdqsNaOm4",
+     "miniatura": "https://i.ytimg.com/vi/9qwdqsNaOm4/maxresdefault.jpg"
     },
     {
-     "titulo": "HÁBLALE ASÍ A TU CUERPO Y MIRA LO QUE OCURRE | Meditación para Recuperar la Calma",
-     "vistas": 146866,
-     "duracion_s": 904,
-     "url": "https://www.youtube.com/watch?v=fKMS3EXnaOw",
-     "miniatura": "https://i.ytimg.com/vi/fKMS3EXnaOw/maxresdefault.jpg"
+     "titulo": "¿Y si reencarnaras como el hijo de tu profesora?",
+     "vistas": 142492,
+     "duracion_s": 963,
+     "url": "https://www.youtube.com/watch?v=y2QAOCLSlbY",
+     "miniatura": "https://i.ytimg.com/vi/y2QAOCLSlbY/maxresdefault.jpg"
     },
     {
-     "titulo": "Háblale Así a Tu Sistema Nervioso | Calma la Ansiedad y el Estrés ",
-     "vistas": 100271,
-     "duracion_s": 1899,
-     "url": "https://www.youtube.com/watch?v=XMbd6NG8484",
-     "miniatura": "https://i.ytimg.com/vi/XMbd6NG8484/maxresdefault.jpg"
+     "titulo": "¿Y si renacieras con dinero ilimitado?",
+     "vistas": 111321,
+     "duracion_s": 1077,
+     "url": "https://www.youtube.com/watch?v=Vw3GU5ee9kg",
+     "miniatura": "https://i.ytimg.com/vi/Vw3GU5ee9kg/maxresdefault.jpg"
     }
    ]
   },
   {
-   "canal_id": "UClIIkuLj0JCVqEZWhDvWQgA",
-   "canal": "Detrás del Uniforme",
-   "url": "https://www.youtube.com/channel/UClIIkuLj0JCVqEZWhDvWQgA",
-   "suscriptores": 1480,
-   "pais": "BR",
-   "n_virales_radar": 5,
+   "canal_id": "UCY2ZvudTKE0rovOHBZflbHQ",
+   "canal": "Supongamos",
+   "url": "https://www.youtube.com/channel/UCY2ZvudTKE0rovOHBZflbHQ",
+   "suscriptores": 7180,
+   "pais": "CO",
+   "n_virales_radar": 7,
    "videos_analizados": 30,
-   "videos_por_semana": 7.0,
-   "pct_shorts": 0,
-   "duracion_media_largos_min": 16.8,
-   "duracion_media_shorts_s": 0,
-   "mediana_vistas": 4001.5,
-   "vistas_top": 83191,
-   "outlier_top": 20.8,
-   "engagement_medio": 0.0114,
+   "videos_por_semana": 6.0,
+   "pct_shorts": 3,
+   "duracion_media_largos_min": 13.0,
+   "duracion_media_shorts_s": 70,
+   "mediana_vistas": 9089.5,
+   "vistas_top": 979913,
+   "outlier_top": 107.8,
+   "engagement_medio": 0.0088,
    "horas_publicacion": [
     "17:00",
-    "19:00",
-    "15:00"
-   ],
-   "dias_publicacion": [
-    "mié",
-    "vie",
-    "dom"
-   ],
-   "pct_titulos_con_numero": 3,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "Por Qué Nadie Quiere Trabajar en Grupo Bimbo Ya",
-     "vistas": 83191,
-     "duracion_s": 948,
-     "url": "https://www.youtube.com/watch?v=FDY_fFphtKs",
-     "miniatura": "https://i.ytimg.com/vi/FDY_fFphtKs/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Por Qué Nadie Quiere Trabajar en Xcaret Ya",
-     "vistas": 43842,
-     "duracion_s": 1133,
-     "url": "https://www.youtube.com/watch?v=K8YaFDuxmag",
-     "miniatura": "https://i.ytimg.com/vi/K8YaFDuxmag/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Por Qué Nadie Quiere Trabajar en Farmacias Similares Ya",
-     "vistas": 22832,
-     "duracion_s": 1085,
-     "url": "https://www.youtube.com/watch?v=QZlom2lXxU4",
-     "miniatura": "https://i.ytimg.com/vi/QZlom2lXxU4/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Los Empleados Nos Advirtieron Sobre Liverpool, Pero Nadie Escuchó…",
-     "vistas": 18094,
-     "duracion_s": 902,
-     "url": "https://www.youtube.com/watch?v=VaMhyfolXUs",
-     "miniatura": "https://i.ytimg.com/vi/VaMhyfolXUs/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Los Empleados Nos Advirtieron Sobre Coppel, Pero Nadie Escuchó…",
-     "vistas": 14455,
-     "duracion_s": 905,
-     "url": "https://www.youtube.com/watch?v=1kLEmctx1t8",
-     "miniatura": "https://i.ytimg.com/vi/1kLEmctx1t8/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCeKDczunJ81vP0YRq61O3kA",
-   "canal": "DoctorChef",
-   "url": "https://www.youtube.com/channel/UCeKDczunJ81vP0YRq61O3kA",
-   "suscriptores": 4530,
-   "pais": "CL",
-   "n_virales_radar": 5,
-   "videos_analizados": 30,
-   "videos_por_semana": 2.5,
-   "pct_shorts": 40,
-   "duracion_media_largos_min": 9.2,
-   "duracion_media_shorts_s": 22,
-   "mediana_vistas": 1710.5,
-   "vistas_top": 142843,
-   "outlier_top": 83.5,
-   "engagement_medio": 0.0322,
-   "horas_publicacion": [
-    "17:00",
-    "18:00",
+    "14:00",
     "16:00"
    ],
    "dias_publicacion": [
-    "dom",
+    "jue",
     "mié",
-    "sáb"
+    "lun"
    ],
-   "pct_titulos_con_numero": 0,
-   "pct_videos_con_oferta": 3,
+   "pct_titulos_con_numero": 13,
+   "pct_videos_con_oferta": 7,
    "ofertas": [
     "curso"
    ],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "¿Tienes el cortisol alto?",
-     "vistas": 142843,
-     "duracion_s": 377,
-     "url": "https://www.youtube.com/watch?v=NZfGAL0pTMs",
-     "miniatura": "https://i.ytimg.com/vi/NZfGAL0pTMs/maxresdefault.jpg"
+     "titulo": "¿Qué Pasaría si Volvieras al Kínder con la Mente de un Navy SEAL?",
+     "vistas": 979913,
+     "duracion_s": 624,
+     "url": "https://www.youtube.com/watch?v=y7qNlAk6HwM",
+     "miniatura": "https://i.ytimg.com/vi/y7qNlAk6HwM/maxresdefault.jpg"
     },
     {
-     "titulo": "¿Hacen bien los fermentados?",
-     "vistas": 55540,
-     "duracion_s": 674,
-     "url": "https://www.youtube.com/watch?v=5IbRn2UUbZw",
-     "miniatura": "https://i.ytimg.com/vi/5IbRn2UUbZw/maxresdefault.jpg"
+     "titulo": "¿Qué Pasaría si Ganaras 1 Dólar Cada Quectosegundo?",
+     "vistas": 562521,
+     "duracion_s": 764,
+     "url": "https://www.youtube.com/watch?v=R3Rtkte5ess",
+     "miniatura": "https://i.ytimg.com/vi/R3Rtkte5ess/maxresdefault.jpg"
     },
     {
-     "titulo": "¿Tengo Que Ocupar Fármacos Para Bajar De Peso?",
-     "vistas": 40773,
-     "duracion_s": 614,
-     "url": "https://www.youtube.com/watch?v=6Xqm_jnW0BA",
-     "miniatura": "https://i.ytimg.com/vi/6Xqm_jnW0BA/maxresdefault.jpg"
+     "titulo": "Despiertas en el Cuerpo de un Padre Alcohólico y Tienes 1 Año para Salvar a Tu Familia",
+     "vistas": 411448,
+     "duracion_s": 870,
+     "url": "https://www.youtube.com/watch?v=nBgCBE_Fbd8",
+     "miniatura": "https://i.ytimg.com/vi/nBgCBE_Fbd8/maxresdefault.jpg"
     },
     {
-     "titulo": "¿Las frutas y verduras cocidas pierden sus nutrientes?",
-     "vistas": 36313,
-     "duracion_s": 555,
-     "url": "https://www.youtube.com/watch?v=DNYbRrnJDh8",
-     "miniatura": "https://i.ytimg.com/vi/DNYbRrnJDh8/maxresdefault.jpg"
+     "titulo": "¿Qué Pasaría si Volvieras al KÍNDER con la Mente de un Peleador de UFC?",
+     "vistas": 158999,
+     "duracion_s": 971,
+     "url": "https://www.youtube.com/watch?v=AU1V0pHMJKM",
+     "miniatura": "https://i.ytimg.com/vi/AU1V0pHMJKM/maxresdefault.jpg"
     },
     {
-     "titulo": "¿Cómo ganarle a la menopausia?",
-     "vistas": 29912,
-     "duracion_s": 648,
-     "url": "https://www.youtube.com/watch?v=cx4q25Ub3G8",
-     "miniatura": "https://i.ytimg.com/vi/cx4q25Ub3G8/maxresdefault.jpg"
+     "titulo": "¿Qué Pasaría si Nacieras con Disciplina Infinita?",
+     "vistas": 122445,
+     "duracion_s": 774,
+     "url": "https://www.youtube.com/watch?v=EU77RFZ5vmo",
+     "miniatura": "https://i.ytimg.com/vi/EU77RFZ5vmo/maxresdefault.jpg"
     }
    ]
   },
   {
-   "canal_id": "UCc_kbewmjKJyBrnrr_ENaoQ",
-   "canal": "Martha Liliana Bautista Niño",
-   "url": "https://www.youtube.com/channel/UCc_kbewmjKJyBrnrr_ENaoQ",
-   "suscriptores": 1490,
-   "pais": "",
-   "n_virales_radar": 5,
-   "videos_analizados": 30,
-   "videos_por_semana": 0.1,
-   "pct_shorts": 20,
-   "duracion_media_largos_min": 14.3,
-   "duracion_media_shorts_s": 149,
-   "mediana_vistas": 557.0,
-   "vistas_top": 77681,
-   "outlier_top": 139.5,
-   "engagement_medio": 0.0121,
+   "canal_id": "UC9uSStv6GGCBkusjY5BRc2A",
+   "canal": "El Quokka Curioso",
+   "url": "https://www.youtube.com/channel/UC9uSStv6GGCBkusjY5BRc2A",
+   "suscriptores": 6000,
+   "pais": "ES",
+   "n_virales_radar": 7,
+   "videos_analizados": 27,
+   "videos_por_semana": 2.7,
+   "pct_shorts": 33,
+   "duracion_media_largos_min": 14.2,
+   "duracion_media_shorts_s": 37,
+   "mediana_vistas": 6776,
+   "vistas_top": 983932,
+   "outlier_top": 145.2,
+   "engagement_medio": 0.0155,
    "horas_publicacion": [
-    "21:00",
-    "18:00",
-    "11:00"
+    "14:00",
+    "15:00",
+    "13:00"
    ],
    "dias_publicacion": [
-    "mar",
+    "lun",
     "jue",
-    "vie"
+    "sáb"
    ],
-   "pct_titulos_con_numero": 13,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
+   "pct_titulos_con_numero": 4,
+   "pct_videos_con_oferta": 4,
+   "ofertas": [
+    "comunidad"
+   ],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "Limpieza y desinfección en baños",
-     "vistas": 77681,
-     "duracion_s": 815,
-     "url": "https://www.youtube.com/watch?v=90THYn7M-KY",
-     "miniatura": "https://i.ytimg.com/vi/90THYn7M-KY/maxresdefault.jpg"
+     "titulo": "Qué Le Hace Cada Bebida a Tu Cuerpo (de la Más Sana a la Más Peligrosa)",
+     "vistas": 983932,
+     "duracion_s": 866,
+     "url": "https://www.youtube.com/watch?v=AWKfW9IroZs",
+     "miniatura": "https://i.ytimg.com/vi/AWKfW9IroZs/maxresdefault.jpg"
     },
     {
-     "titulo": "Manejo de máquina fregadora de pisos hombre de pie - autoscruber",
-     "vistas": 54423,
-     "duracion_s": 1281,
-     "url": "https://www.youtube.com/watch?v=CfRKptDwuio",
-     "miniatura": "https://i.ytimg.com/vi/CfRKptDwuio/maxresdefault.jpg"
+     "titulo": "Qué Le Hace Cada Hábito a Tu Cuerpo (del Más Sano al Más Dañino)",
+     "vistas": 686694,
+     "duracion_s": 977,
+     "url": "https://www.youtube.com/watch?v=jYb2lObHSzQ",
+     "miniatura": "https://i.ytimg.com/vi/jYb2lObHSzQ/maxresdefault.jpg"
     },
     {
-     "titulo": "Manejo máquina fregadora industrial hombre a bordo - hombre sentado",
-     "vistas": 9012,
-     "duracion_s": 1336,
-     "url": "https://www.youtube.com/watch?v=vBq-ApY4wnA",
-     "miniatura": "https://i.ytimg.com/vi/vBq-ApY4wnA/maxresdefault.jpg"
+     "titulo": "Qué le Hace Cada Droga a Tu Cerebro (de Menos a Más Peligrosa)",
+     "vistas": 178160,
+     "duracion_s": 858,
+     "url": "https://www.youtube.com/watch?v=PNM_hfsyn3g",
+     "miniatura": "https://i.ytimg.com/vi/PNM_hfsyn3g/maxresdefault.jpg"
     },
     {
-     "titulo": "Manejo de sustancias químicas",
-     "vistas": 8467,
-     "duracion_s": 706,
-     "url": "https://www.youtube.com/watch?v=ZIFt2jYyc8A",
-     "miniatura": "https://i.ytimg.com/vi/ZIFt2jYyc8A/hqdefault.jpg"
+     "titulo": "Qué Le Hace Cada Comida a Tu Cuerpo (de la Más Sana a la Más Peligrosa)",
+     "vistas": 147374,
+     "duracion_s": 1032,
+     "url": "https://www.youtube.com/watch?v=2Yv3KVhR5k8",
+     "miniatura": "https://i.ytimg.com/vi/2Yv3KVhR5k8/maxresdefault.jpg"
     },
     {
-     "titulo": "Limpieza y desinfección en oficinas",
-     "vistas": 7885,
-     "duracion_s": 1489,
-     "url": "https://www.youtube.com/watch?v=VXQ8XHC4Xfg",
-     "miniatura": "https://i.ytimg.com/vi/VXQ8XHC4Xfg/maxresdefault.jpg"
+     "titulo": "Qué le Hace Cada Parásito a Tu Cuerpo (de Menos a Más Peligroso)",
+     "vistas": 129268,
+     "duracion_s": 888,
+     "url": "https://www.youtube.com/watch?v=8IdvOue559A",
+     "miniatura": "https://i.ytimg.com/vi/8IdvOue559A/maxresdefault.jpg"
     }
    ]
   },
   {
-   "canal_id": "UCVW6N0BUpCP2V6IsquYweww",
-   "canal": "Conversando Con Jesus",
-   "url": "https://www.youtube.com/channel/UCVW6N0BUpCP2V6IsquYweww",
-   "suscriptores": 1290,
-   "pais": "CO",
-   "n_virales_radar": 4,
-   "videos_analizados": 15,
-   "videos_por_semana": 2.8,
-   "pct_shorts": 40,
-   "duracion_media_largos_min": 7.9,
-   "duracion_media_shorts_s": 53,
-   "mediana_vistas": 4048,
-   "vistas_top": 33916,
-   "outlier_top": 8.4,
-   "engagement_medio": 0.0615,
+   "canal_id": "UCX3SJoM07hZ84zV9xh0bZ-A",
+   "canal": "Axolote Explica",
+   "url": "https://www.youtube.com/channel/UCX3SJoM07hZ84zV9xh0bZ-A",
+   "suscriptores": 9490,
+   "pais": "PE",
+   "n_virales_radar": 6,
+   "videos_analizados": 21,
+   "videos_por_semana": 1.4,
+   "pct_shorts": 0,
+   "duracion_media_largos_min": 13.7,
+   "duracion_media_shorts_s": 0,
+   "mediana_vistas": 14420,
+   "vistas_top": 920634,
+   "outlier_top": 63.8,
+   "engagement_medio": 0.016,
    "horas_publicacion": [
-    "18:00",
-    "20:00",
-    "16:00"
+    "12:00",
+    "10:00",
+    "19:00"
    ],
    "dias_publicacion": [
+    "sáb",
     "mié",
-    "dom",
-    "jue"
+    "mar"
    ],
-   "pct_titulos_con_numero": 27,
+   "pct_titulos_con_numero": 10,
    "pct_videos_con_oferta": 0,
    "ofertas": [],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "JESÚS, ¿Por qué no me sanas si sabes cuanto estoy sufriendo?",
-     "vistas": 33916,
-     "duracion_s": 419,
-     "url": "https://www.youtube.com/watch?v=3Qe6VDROeOc",
-     "miniatura": "https://i.ytimg.com/vi/3Qe6VDROeOc/maxresdefault.jpg"
+     "titulo": "Cada Droga de la Calle y Sus Efectos, Explicada",
+     "vistas": 920634,
+     "duracion_s": 907,
+     "url": "https://www.youtube.com/watch?v=ZxScpWviwvo",
+     "miniatura": "https://i.ytimg.com/vi/ZxScpWviwvo/maxresdefault.jpg"
     },
     {
-     "titulo": "¿Cómo puedo perdonar a alguien que me destruyó por dentro?",
-     "vistas": 29817,
-     "duracion_s": 445,
-     "url": "https://www.youtube.com/watch?v=QXJVfq9pDIA",
-     "miniatura": "https://i.ytimg.com/vi/QXJVfq9pDIA/maxresdefault.jpg"
+     "titulo": "Pastillas Psiquiátricas y lo que le Hacen a tu Cerebro",
+     "vistas": 553169,
+     "duracion_s": 766,
+     "url": "https://www.youtube.com/watch?v=j8wjAcWaotI",
+     "miniatura": "https://i.ytimg.com/vi/j8wjAcWaotI/maxresdefault.jpg"
     },
     {
-     "titulo": "Jesús ¿Cómo puedo calmar mi mente cuando la ansiedad no me deja vivir?",
-     "vistas": 25265,
-     "duracion_s": 299,
-     "url": "https://www.youtube.com/watch?v=ZC9dPIYu4kg",
-     "miniatura": "https://i.ytimg.com/vi/ZC9dPIYu4kg/maxresdefault.jpg"
+     "titulo": "Cosas Cotidianas que Antes Eran Mortales",
+     "vistas": 181940,
+     "duracion_s": 836,
+     "url": "https://www.youtube.com/watch?v=auUb4lsPJgk",
+     "miniatura": "https://i.ytimg.com/vi/auUb4lsPJgk/maxresdefault.jpg"
     },
     {
-     "titulo": "Jesús, ¿Por qué Guardas Silencio?",
-     "vistas": 12886,
-     "duracion_s": 416,
-     "url": "https://www.youtube.com/watch?v=ydbpD6qfHAs",
-     "miniatura": "https://i.ytimg.com/vi/ydbpD6qfHAs/maxresdefault.jpg"
+     "titulo": "Cada Tipo de Manía Explicada (¿Cuál Tienes Tú?)",
+     "vistas": 124280,
+     "duracion_s": 840,
+     "url": "https://www.youtube.com/watch?v=8JLkCxz3tVg",
+     "miniatura": "https://i.ytimg.com/vi/8JLkCxz3tVg/maxresdefault.jpg"
     },
     {
-     "titulo": "JESÚS, ¿Cómo puedo encontrar mi PROPOSITO si ni siquiera se quien soy?",
-     "vistas": 8588,
-     "duracion_s": 636,
-     "url": "https://www.youtube.com/watch?v=yjphK3l8CwE",
-     "miniatura": "https://i.ytimg.com/vi/yjphK3l8CwE/maxresdefault.jpg"
+     "titulo": "Cada Trastorno Mental que Nadie te Explica",
+     "vistas": 74978,
+     "duracion_s": 810,
+     "url": "https://www.youtube.com/watch?v=efqwW07wU8Q",
+     "miniatura": "https://i.ytimg.com/vi/efqwW07wU8Q/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCHXeMWSlUunVB5iQ-WXFNqA",
+   "canal": "Fidencio Zarazúa – Servicios Funerarios",
+   "url": "https://www.youtube.com/channel/UCHXeMWSlUunVB5iQ-WXFNqA",
+   "suscriptores": 1660,
+   "pais": "",
+   "n_virales_radar": 6,
+   "videos_analizados": 26,
+   "videos_por_semana": 3.1,
+   "pct_shorts": 0,
+   "duracion_media_largos_min": 20.0,
+   "duracion_media_shorts_s": 0,
+   "mediana_vistas": 923.0,
+   "vistas_top": 216406,
+   "outlier_top": 234.5,
+   "engagement_medio": 0.0182,
+   "horas_publicacion": [
+    "12:00",
+    "05:00",
+    "09:00"
+   ],
+   "dias_publicacion": [
+    "lun",
+    "mié",
+    "sáb"
+   ],
+   "pct_titulos_con_numero": 73,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "9 cosas que le hacen al cuerpo de tu ser querido en el hospital y las enfermeras NUNCA cuentan",
+     "vistas": 216406,
+     "duracion_s": 1070,
+     "url": "https://www.youtube.com/watch?v=aDS1T_feJ6I",
+     "miniatura": "https://i.ytimg.com/vi/aDS1T_feJ6I/maxresdefault.jpg"
+    },
+    {
+     "titulo": "9 cosas que le pasan a tu cuerpo ANTES de entrar a la cámara de cremación y que NUNCA te muestran",
+     "vistas": 179653,
+     "duracion_s": 1170,
+     "url": "https://www.youtube.com/watch?v=T37ApU_TgDY",
+     "miniatura": "https://i.ytimg.com/vi/T37ApU_TgDY/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Lo que las familias NUNCA ven después de que se cierra el ataúd — 35 años cerrando tapas",
+     "vistas": 122827,
+     "duracion_s": 1236,
+     "url": "https://www.youtube.com/watch?v=CyFYtR7CKbs",
+     "miniatura": "https://i.ytimg.com/vi/CyFYtR7CKbs/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Un director de funeraria explica las 12 cosas que le hicieron al cuerpo de la princesa Diana",
+     "vistas": 60159,
+     "duracion_s": 1160,
+     "url": "https://www.youtube.com/watch?v=D2TO2uiVjsU",
+     "miniatura": "https://i.ytimg.com/vi/D2TO2uiVjsU/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Después de 10 años en un ataúd, esto es lo que queda de tu cuerpo — Un director funerario lo explica",
+     "vistas": 19336,
+     "duracion_s": 1209,
+     "url": "https://www.youtube.com/watch?v=HVn76zo2_zM",
+     "miniatura": "https://i.ytimg.com/vi/HVn76zo2_zM/maxresdefault.jpg"
     }
    ]
   }
@@ -352,80 +354,80 @@
  "analisis": {
   "formulas_titulo": [
    {
-    "plantilla": "Háblale así a tu [órgano o sistema] | Meditación guiada para [verbo emocional]",
+    "plantilla": "Qué le hace cada [cosa] a tu [cuerpo/cerebro] (de menos a más)",
     "ejemplos": [
-     "Háblale así a tu ESTÓMAGO y mira lo que ocurre | Meditación para el Segundo Cerebro y la Ansiedad",
-     "Háblale así a tus PULMONES | Meditación guiada para sanar, perdonar y soltar la culpa",
-     "Háblale así a tu COLON | Suelta lo que ya no necesitas Meditación guiada"
+     "Qué Le Hace Cada Hábito a Tu Cuerpo (del Más Sano al Más Dañino)",
+     "Qué Le Hace Cada Comida a Tu Cuerpo (de la Más Sana a la Más Peligrosa)",
+     "Qué Le Hace Cada Bebida a Tu Cuerpo (de la Más Sana a la Más Peligrosa)"
     ]
    },
    {
-    "plantilla": "Por qué nadie quiere [trabajar en / ser] [marca o rol] ya",
+    "plantilla": "Cada [categoría] explicado (¿cuál tienes tú?)",
     "ejemplos": [
-     "Por Qué Nadie Quiere Trabajar en McDonald's México Ya",
-     "Por Qué Nadie Quiere Trabajar en Grupo Bimbo Ya",
-     "Por Qué Nadie Quiere Ser Repartidor en México Ya"
+     "Cada Mala Costumbre al Dormir (¿Cuál Tienes Tú?)",
+     "Cada Tipo de Manía Explicada (¿Cuál Tienes Tú?)",
+     "Cada Fobia Explicada (y Cuál Podrías Tener Sin Saberlo)"
     ]
    },
    {
-    "plantilla": "¿[Pregunta cotidiana de salud que todos se hacen]? (una duda, un video)",
+    "plantilla": "¿Y si [premisa imposible] en [escenario]?",
     "ejemplos": [
-     "¿Cuánta proteína debo comer?",
-     "¿Tienes el cortisol alto?",
-     "¿Hace mal comer gluten?"
+     "¿Y si tuvieras IQ infinito en el billar?",
+     "¿Qué Pasaría si Nacieras con Disciplina Infinita?",
+     "¿Y si nunca más tuvieras que pagar por nada?"
     ]
    },
    {
-    "plantilla": "[Interlocutor], ¿[herida emocional en primera persona]?",
+    "plantilla": "Experto revela N cosas que nadie cuenta",
     "ejemplos": [
-     "JESÚS, ¿Por qué me cuesta tanto encontrar PAZ?",
-     "JESÚS, ¿Por qué todos avanzan y yo sigo FRACASANDO?",
-     "JESÚS, ¿Cómo cal mar mi mente cuando la ansiedad no me deja vivir?"
+     "9 cosas que NUNCA permitiré en mi propio funeral — lo dice un funerario",
+     "Un funerario revela 9 cosas que le hicieron al cuerpo de Paul Walker tras el choque del Porsche",
+     "12 Cosas de Todos los Días que Nadie te Explicó"
     ]
    },
    {
-    "plantilla": "Si [dolor concreto], escucha esto | [promesa de calma]",
+    "plantilla": "Esto le pasa a tu cuerpo si [acción] (hora por hora)",
     "ejemplos": [
-     "SI LLEVAS DOLOR EN EL ALMA, ESCUCHA ESTO ✨ Afirmaciones Poderosas",
-     "Meditación Guiada para Calmar la Mente y Volver a Tu Centro (30 Minutos)",
-     "Meditación para salir del MODO ALERTA: deja de anticipar lo que no ha pasado"
+     "Esto le Pasa a Tu Cuerpo si Dejas de Dormir (Hora por Hora)",
+     "Qué Le Pasa a Tu Cuerpo Cuando Duermes (de lo Más Inofensivo a lo Más Peligroso)",
+     "Qué le pasa a tu cuerpo la primera semana en el ataúd: un funerario lo explica"
     ]
    }
   ],
-  "formato_y_cadencia": "Dos modelos de éxito. Refugio Zen: casi solo videos largos (3 % shorts, ~19 min), 1 por semana, mediana de 7.014 vistas con solo 16.600 suscriptores: una serie repetible con título-molde gana por constancia. Conversando Con Jesus: 40 % shorts, ~8 min en largos, casi 3 por semana, mediana de 4.048 vistas con apenas 1.290 suscriptores y el mejor engagement (6,1 %): una pregunta emocional en primera persona rinde por encima de su tamaño. Detrás del Uniforme: 7 por semana con un solo molde de título y 4.001 de mediana con 1.480 suscriptores (su engagement es bajo, 1,1 %: la plantilla trae vistas, no conversación). DoctorChef: preguntas directas y mucha reutilización (el mismo título aparece 3 veces) con 40 % shorts. Horarios que se repiten: tarde-noche (16:00 a 20:00) y fines de semana. Martha Liliana (0,1 por semana, contenido de capacitación) muestra lo que no funciona: sin serie ni gancho no hay tracción.",
-  "como_venden": "Venden poco y casi siempre de forma suave. Solo Refugio Zen monetiza con claridad: 23 % de sus videos llevan oferta (comunidad y curso), un modelo de cierre tipo «ven a la comunidad» después de dar valor. DoctorChef menciona un curso en solo 3 % de videos. Detrás del Uniforme, Conversando Con Jesus y Martha Liliana no tienen oferta visible ni plataforma de pago. Conclusión: el nicho consigue audiencia antes que ingresos; quien tenga una invitación clara (libro, comunidad, reto) se diferencia sin empujar.",
-  "hueco": "Nadie combina salud con propósito, dinero y relaciones, ni ofrece una acción de menos de 5 minutos al final. Refugio Zen guía en pasivo (escuchas 20 a 30 minutos), DoctorChef informa sin invitar a hacer algo, Detrás del Uniforme critica sin salida y Conversando Con Jesus acompaña emocionalmente sin práctica concreta. Hueco: salud cotidiana en formato breve, con humor suave, voz de barista y un reto accionable (Reto de hoy) que invite a comentar. Tampoco hay ningún canal con personaje reconocible ni con el vínculo cuerpo-mente-trabajo como eje, y la mitad de los títulos con número o pregunta concreta ni siquiera existe en meditación.",
+  "formato_y_cadencia": "Dominan los videos largos de 13 a 15 minutos, casi sin Shorts. Solo El Quokka Curioso mezcla un 33% de Shorts, y lo hace con piezas de 1 dato. Cadencia de 1.4 a 6 videos por semana; los de salud (Axolote, Quokka) publican 1.4 a 2.7. Franja repetida: 12:00 a 17:00, con lunes, jueves y sábado como días fuertes. Los videos de nicho con listas ordenadas (de menos a más) tienen mejor engagement (1.5% a 1.8%) que los de ficción (0.7% a 0.9%), y el canal de salud con más vistas (mediana 14.420) usa series de «Cada X explicado». Un solo video puede romper la media: los outliers llegan a 60x o 230x la mediana.",
+  "como_venden": "Casi nadie vende. Los de salud (Axolote, Quokka) tienen 0% a 4% de videos con oferta; solo Quokka llama a una comunidad. Los de ficción cierran con curso o comunidad en 7% a 17% de sus videos. Ninguno vende libros ni coaching. El cierre dominante es pedir suscripción, comentar o unirse a una comunidad. Oportunidad: un cierre con un reto pequeño y una mención suave del libro encajaría sin empujar.",
+  "hueco": "Todos explican qué le pasa al cuerpo o a la mente (síntomas, trastornos, peligros), con tono de alarma o curiosidad morbosa. Nadie ofrece el siguiente paso: qué hacer hoy con eso. Tampoco hay voz cálida ni rutina cotidiana; el nicho está lleno de catálogos de riesgos y vacío de acciones pequeñas. Nadie conecta cuerpo, mente y trabajo como un solo sistema, ni cierra cada video con una acción de menos de 5 minutos. Ese es el espacio de Germancho: información clara sin miedo, más un reto de hoy.",
   "plan_replica": [
-   "Días 1 a 3: graba 6 shorts con título-pregunta cotidiana (molde DoctorChef) y cada uno cierra con un Reto de hoy de menos de 5 minutos; añade una línea de consulta a profesional en los temas de salud.",
-   "Días 4 a 6: lanza la serie fija «Háblale así a tu [parte del cuerpo]» pero con formato Germancho: 2 minutos, una imagen de café o taza y un reto, en short; es la plantilla con más repetición del nicho, adaptada a tu voz y sin prometer sanación.",
-   "Días 7 a 9: publica 1 largo de 8 a 10 minutos (duración ganadora de los canales pequeños con mejor engagement) con el molde emocional en primera persona: «Germancho, ¿por qué [dolor cotidiano de salud o estrés]?».",
-   "Días 10 a 12: prueba el molde de crítica útil «Por qué nadie [hace X] ya», dirigido a hábitos (no a marcas ni personas) y con salida práctica, para capturar curiosidad sin atacar a nadie.",
-   "Días 13 a 14: fija un calendario de 3 a 4 publicaciones por semana (mezcla de shorts y 1 largo) en ventana de 17:00 a 19:00 y fines de semana, y cierra cada video con la misma invitación suave al libro o al cuaderno de retos; mide cuál molde da más comentarios y duplica ese."
+   "Días 1 a 3: grabar un largo de 12 a 14 min con la plantilla «Cada [hábito] y lo que le hace a tu cuerpo (de menos a más)», adaptado a hábitos diarios (sueño, café, pantallas, sentarse), cerrando con un Reto de hoy.",
+   "Días 4 a 6: cortar 3 Shorts del largo, cada uno con 1 hábito y 1 reto de menos de 5 minutos, y probar la franja de 14:00 a 16:00.",
+   "Días 7 a 9: publicar un segundo largo con la plantilla «Cada [X] explicado (¿cuál tienes tú?)» sobre mañanas, estrés o energía laboral, con un guion que no diagnostica y sugiere consultar a un profesional.",
+   "Días 10 a 12: publicar un largo corto tipo «N cosas de todos los días que nadie te explicó» con un número impar (7 o 9), porque el número en el título rinde en el canal funerario.",
+   "Días 13 a 14: revisar vistas y comentarios de los 2 largos y los Shorts, repetir la plantilla ganadora y fijar un comentario con el Reto de hoy para activar respuestas."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "¿Por qué tu cuerpo te pide pausa antes de que lo escuches?",
-    "formato": "short"
-   },
-   {
-    "titulo": "Háblale así a tu estrés: 3 frases de barista para la mañana",
-    "formato": "short"
-   },
-   {
-    "titulo": "Germancho, ¿por qué me cuesta tanto descansar si estoy agotado?",
+    "titulo": "Qué le hace cada hábito de la mañana a tu cuerpo (de menos a más)",
     "formato": "largo"
    },
    {
-    "titulo": "Si el trabajo te está pasando factura, haz este reto de 5 minutos",
-    "formato": "short"
-   },
-   {
-    "titulo": "¿Tu cansancio es del cuerpo o de la mente? Mira esta señal",
-    "formato": "short"
-   },
-   {
-    "titulo": "Por qué nadie te enseña a parar un día y lo que cambia cuando lo haces",
+    "titulo": "Cada mala costumbre de trabajo que le roba energía a tu cuerpo (¿cuál tienes tú?)",
     "formato": "largo"
+   },
+   {
+    "titulo": "Esto le pasa a tu cuerpo si trabajas sentado 8 horas (hora por hora)",
+    "formato": "largo"
+   },
+   {
+    "titulo": "7 cosas de todos los días que tu cuerpo te pide y no escuchas",
+    "formato": "largo"
+   },
+   {
+    "titulo": "Tu cuerpo después de una taza de café: qué pasa y qué reto hacer hoy",
+    "formato": "short"
+   },
+   {
+    "titulo": "Dormir mal tres noches: qué le pasa a tu cuerpo y tu reto de 5 minutos",
+    "formato": "short"
    }
   ]
  }
