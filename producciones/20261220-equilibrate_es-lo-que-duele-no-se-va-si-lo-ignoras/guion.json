@@ -1,0 +1,117 @@
+{
+ "titulo": "Lo que duele no se va si lo ignoras",
+ "titulos_alternativos": [
+  "Cuando miras tu herida, vuelve tu paz",
+  "Sanar no es olvidar: es volver a ti"
+ ],
+ "descripcion": "Las heridas emocionales no desaparecen por ignorarlas: se calman cuando las miras con cariño. Germancho te cuenta cómo empezar a sanar, recuperar la paz interior y volver a ti, sin prisa. El amor empieza por no abandonarte. Haz el reto de hoy y cuéntame cómo te fue.",
+ "hashtags": [
+  "#sanacionemocional",
+  "#pazinterior",
+  "#amorpropio",
+  "#heridasemocionales",
+  "#bienestaremocional",
+  "#germancho",
+  "#equilibrate"
+ ],
+ "miniatura": {
+  "texto": "Sana tu herida",
+  "emocion": "tristeza",
+  "objeto": "taza de café con un corazón dibujado en la espuma",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Dices que ya lo superaste, pero tu pecho todavía se aprieta cuando lo recuerdas. Eso no es superar. Es esconder.",
+   "emocion": "tristeza",
+   "objeto": "taza de café",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon character lying down next to a steaming coffee cup, soft warm light",
+   "broll": "sad woman window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Todos cargamos heridas que no sabemos que seguimos cargando. Y pesan, aunque no las veas. Por eso a veces te cansas sin haber hecho nada.",
+   "emocion": "tristeza",
+   "objeto": "mochila pesada",
+   "pose": "agachado",
+   "prompt_visual": "character crouching under a heavy backpack, muted warm tones",
+   "broll": "tired woman couch",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Primer paso: dejar de decir «no es nada». Si te duele, te duele. Ponerle nombre no te hace débil: te hace honesta contigo.",
+   "emocion": "sorpresa",
+   "objeto": "cuaderno abierto",
+   "pose": "senalando",
+   "prompt_visual": "character pointing at an open notebook with a pen, cozy desk scene",
+   "broll": "writing journal notebook",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Segundo: entender, sin culparte. Eso que haces hoy, reaccionar fuerte o repetir el mismo tipo de relación, casi siempre tiene un porqué antiguo. Entenderlo no lo justifica, lo aclara.",
+   "emocion": "alegria",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "character sitting on a stool with several coffee cups lined up, thoughtful mood",
+   "broll": "woman thinking coffee",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Tercero: soltar el papel de víctima. No porque no te hicieran daño, sino porque tú decides qué haces ahora con eso. Sanar es una elección de cada día.",
+   "emocion": "alegria",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "character climbing a small staircase, hopeful soft sunrise light",
+   "broll": "woman walking sunrise",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Y cuarto: haz algo pequeño hoy. Respirar, escribir, hablar con alguien de confianza. Si pesa demasiado, un profesional puede acompañarte. Pedir ayuda también es amor propio.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y taza",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "character with open arms beside a notebook and warm coffee cup, welcoming mood",
+   "broll": "deep breath calm woman",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: escribe en tu cuaderno una frase que empiece con «Me duele que…» y léela en voz alta. Solo eso. Sin juzgarte, tres minutos y ya.",
+   "emocion": "alegria",
+   "objeto": "cuaderno",
+   "pose": "letrero",
+   "prompt_visual": "character holding a sign next to a notebook with a handwritten sentence",
+   "broll": "hand writing notebook",
+   "segundos": 8
+  },
+  {
+   "n": 8,
+   "texto": "Recuerda: tú no eres tu herida. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "taza de café",
+   "pose": "saludando",
+   "prompt_visual": "character waving goodbye holding a warm coffee cup, friendly smile",
+   "broll": "woman smiling coffee morning",
+   "segundos": 5
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno una frase que empiece con «Me duele que…», léela en voz alta y respira tres veces, sin juzgarte.",
+ "ganchos_alternativos": [
+  "¿Y si lo que llamas «carácter fuerte» es en realidad una herida que nunca terminó de cerrar? Tu pecho lo sabe. Mírala hoy.",
+  "Dicen que el tiempo lo cura todo, pero hay dolores que el tiempo solo entierra. Y lo enterrado sigue creciendo por debajo. Hoy lo sacamos a la luz.",
+  "Yo también dije «ya pasó» durante años, mientras repetía lo mismo una y otra vez. Hasta que me senté con mi herida. Hoy te cuento cómo."
+ ],
+ "palabras": 190,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

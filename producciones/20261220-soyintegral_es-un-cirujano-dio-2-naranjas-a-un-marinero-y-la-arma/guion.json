@@ -1,0 +1,109 @@
+{
+ "titulo": "Un cirujano dio 2 naranjas a un marinero y la Armada esperó",
+ "titulos_alternativos": [
+  "12 marineros probaron 6 remedios y solo 2 sanaron con fruta",
+  "Un cirujano repartió sidra y limón y tardaron 42 años en creerle"
+ ],
+ "descripcion": "En 1747, a bordo del HMS Salisbury, el cirujano James Lind probó seis remedios distintos en doce marineros con escorbuto. La respuesta apareció en pocos días, pero la Armada tardó décadas en actuar. Fuente: James Lind, A Treatise of the Scurvy (1753); Royal College of Physicians of Edinburgh. ¿Tú habrías probado la naranja o te habrías quedado con la sidra?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#salud",
+  "#bienestar",
+  "#habitos",
+  "#cuerpo"
+ ],
+ "miniatura": {
+  "texto": "LA NARANJA TARDÓ",
+  "emocion": "sorpresa",
+  "objeto": "naranjas y un limón sobre una mesa de madera",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Doce marineros enfermos, una mesa de barco y seis remedios distintos.",
+   "emocion": "intriga",
+   "objeto": "taza de café sobre una mesa de madera",
+   "pose": "senalando",
+   "prompt_visual": "Germancho pointing at a wooden table with six small bowls, old ship cabin, warm light",
+   "broll": "old sailing ship deck",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que en 1747, a bordo del barco británico HMS Salisbury, viajaba un cirujano escocés llamado James Lind. Y tenía un problema grande: el escorbuto, una enfermedad que mataba a miles de marineros en alta mar.",
+   "emocion": "preocupación",
+   "objeto": "cuaderno de bitácora",
+   "pose": "letrero",
+   "prompt_visual": "Germancho holding a sign reading 1747, wooden ship interior, lanterns, sick sailors resting in the background",
+   "broll": "sailing ship at sea",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Lind no adivinó. Eligió a doce hombres con síntomas parecidos y los repartió en seis parejas. A cada pareja le dio algo distinto: sidra, vinagre, agua de mar, un elixir ácido y una pasta de especias.",
+   "emocion": "curiosidad",
+   "objeto": "seis tazas de distintos remedios",
+   "pose": "butaco_tazas",
+   "prompt_visual": "Germancho sitting on a stool with six different cups lined up, ship galley, soft warm light",
+   "broll": "ship galley kitchen",
+   "segundos": 15
+  },
+  {
+   "n": 4,
+   "texto": "A la última pareja le tocó lo más simple: dos naranjas y un limón al día. Pasaron los días. Los barcos seguían en el mar, la enfermedad seguía ahí, y nadie sabía si el experimento serviría de algo.",
+   "emocion": "tensión",
+   "objeto": "naranjas y un limón",
+   "pose": "aburrido",
+   "prompt_visual": "Germancho looking bored and waiting beside a table with oranges and a lemon, ship cabin, slow afternoon light",
+   "broll": "oranges and lemons",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Y entonces pasó. En pocos días, los dos marineros de los cítricos mejoraron de forma notable. Uno de ellos incluso pudo volver al servicio.",
+   "emocion": "sorpresa",
+   "objeto": "naranja partida",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "Germancho jumping in surprise next to a halved orange, bright warm light, wooden ship background",
+   "broll": "sailor eating orange",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Lind publicó el resultado en 1753. Pero la Armada no puso el jugo de limón en las raciones hasta 1795. La respuesta estaba clara con un experimento de doce hombres, y aun así tardaron casi medio siglo en aplicarla.",
+   "emocion": "ironía",
+   "objeto": "calendario antiguo",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "Germancho with open arms and a wry smile, old calendar pages on the wall, ship deck",
+   "broll": "old calendar pages",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "A veces lo que tu cuerpo necesita está en la mesa de siempre, y lo difícil es creerle a lo sencillo. ¿Tú habrías probado la naranja o te habrías quedado con la sidra? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café y una naranja",
+   "pose": "saludando",
+   "prompt_visual": "Germancho waving at the camera holding a coffee cup beside an orange, cozy kitchen table, warm morning light",
+   "broll": "oranges and lemons",
+   "segundos": 10
+  }
+ ],
+ "pregunta_final": "¿Tú habrías probado la naranja o te habrías quedado con la sidra?",
+ "reto_de_hoy": "¿Tú habrías probado la naranja o te habrías quedado con la sidra?",
+ "ganchos_alternativos": [
+  "Seis remedios, doce marineros y solo dos naranjas que funcionaron.",
+  "Un cirujano probó seis cosas en un barco, y la más simple fue la que salvó.",
+  "Sabían la respuesta en 1747. La usaron en 1795."
+ ],
+ "palabras": 224,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-6remedios12marinerosylaa",
+ "visual": "broll"
+}

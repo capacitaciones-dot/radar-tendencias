@@ -1,0 +1,107 @@
+{
+ "titulo": "6 hábitos de tu cuerpo que debes cuidar antes de que acabe el año",
+ "titulos_alternativos": [
+  "5 señales de tu cuerpo que NO debes ignorar antes de diciembre (y cómo cuidarte)",
+  "6 hábitos que debes retomar antes de las posadas (y llegar con energía)"
+ ],
+ "descripcion": "Antes de que llegue el ritmo de fin de año, revisa 6 hábitos de salud: sueño, agua, estrés, pausas en el trabajo, movimiento y comida. Una guía corta para cuidar tu cuerpo y tu bienestar laboral sin miedo y sin complicarte. Esto no reemplaza al médico: si tienes síntomas, consulta a un profesional. Quédate hasta el final y haz el reto de hoy.",
+ "hashtags": [
+  "#Salud",
+  "#Bienestar",
+  "#Habitos",
+  "#Sueño",
+  "#Estres",
+  "#CafeConProposito",
+  "#SoyIntegral"
+ ],
+ "miniatura": {
+  "texto": "6 HÁBITOS ANTES DE DICIEMBRE",
+  "emocion": "sorpresa",
+  "objeto": "taza de café junto a un calendario de fin de año",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Se acaba el año y tu cuerpo ya lo sabe. Quedan seis hábitos que revisar antes de diciembre. No es para asustarte, es para que llegues bien.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con el mes de diciembre",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a year-end calendar with a coffee cup nearby",
+   "broll": "calendar december pages",
+   "segundos": 8
+  },
+  {
+   "n": 2,
+   "texto": "Uno: tu sueño. Mira a qué hora te duermes hoy y mueve esa hora quince minutos antes. Un cuerpo descansado aguanta mejor las posadas.",
+   "emocion": "alegria",
+   "objeto": "reloj despertador",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character yawning next to a bedside alarm clock at night",
+   "broll": "bedroom night clock",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Dos: el agua. Pon un vaso junto a tu taza de café. Si se te olvida tomar agua, ese vaso a la vista te lo recuerda.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua junto a la taza",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character sitting on a stool with a glass of water beside a coffee cup",
+   "broll": "glass of water desk",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Tres: el estrés. Cuando sientas que el pecho se aprieta, respira cuatro segundos, sostén cuatro, suelta cuatro. Tu mente también merece una pausa.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno abierto",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character with open arms breathing calmly beside a notebook",
+   "broll": "person breathing calm",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Cuatro: tu trabajo. Cada hora, levántate dos minutos. Estírate, mira lejos, camina al fondo del pasillo. Tu espalda te lo va a agradecer.",
+   "emocion": "alegria",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character stretching beside a ladder in an office setting",
+   "broll": "office stretching break",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Cinco: tu movimiento. Diez minutos caminando cuentan. Seis: tu plato. Agrega algo natural a cada comida, sin prohibiciones. Y si algo te duele hace días, consulta a un profesional.",
+   "emocion": "alegria",
+   "objeto": "plato con fruta",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign next to a plate of fresh fruit",
+   "broll": "walking healthy fruit",
+   "segundos": 11
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: elige solo uno de los seis y hazlo hoy mismo. Escríbelo en tu cuaderno y cuéntame en comentarios cuál elegiste. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y taza de café",
+   "pose": "saludando",
+   "prompt_visual": "cartoon character waving goodbye with a notebook and a coffee cup",
+   "broll": "writing notebook coffee",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Elige solo uno de los seis hábitos, anótalo en tu cuaderno y hazlo hoy; luego cuéntalo en los comentarios.",
+ "ganchos_alternativos": [
+  "¿Cuántas semanas le quedan a tu cuerpo antes del caos de diciembre? Pocas. Y hay seis hábitos que puedes cuidar desde hoy, sin miedo y sin complicarte.",
+  "Se acaba el año y tu cuerpo te pasa la cuenta: sueño corto, estrés, espalda tensa. Hay seis hábitos que conviene revisar antes de que llegue diciembre, y ninguno es difícil.",
+  "Yo también llegaba a diciembre agotado, con la espalda hecha nudo. Hoy te cuento seis hábitos que conviene retomar antes de que empiece la carrera de fin de año."
+ ],
+ "palabras": 180,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
