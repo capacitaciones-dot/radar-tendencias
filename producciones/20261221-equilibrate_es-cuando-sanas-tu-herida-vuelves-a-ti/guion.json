@@ -1,0 +1,108 @@
+{
+ "titulo": "Cuando sanas tu herida, vuelves a ti",
+ "titulos_alternativos": [
+  "Si te abandonas, ningún amor te alcanza",
+  "Tu herida no se fue: se sentó a tu mesa"
+ ],
+ "descripcion": "Lo que duele en pareja muchas veces viene de una herida vieja que nunca nombraste. En este short, Germancho te muestra cómo empezar a sanar, volver a ti y recuperar tu paz interior, sin recetas mágicas. Amor propio, vínculos y autoconocimiento en 50 segundos. Haz el reto de hoy y cuéntamelo en los comentarios.",
+ "hashtags": [
+  "#amorpropio",
+  "#sanarheridas",
+  "#pazinterior",
+  "#autoconocimiento",
+  "#relacionesdepareja",
+  "#bienestaremocional",
+  "#coachingontologico",
+  "#equilibrate"
+ ],
+ "miniatura": {
+  "texto": "NO ES TU PAREJA",
+  "emocion": "tristeza",
+  "objeto": "taza de café con una grieta",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Ese vacío que sientes en pareja quizá no es de tu pareja. Es una herida vieja que sigue pidiendo mesa.",
+   "emocion": "tristeza",
+   "objeto": "taza con una grieta",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon barista lying down beside a cracked coffee cup, warm light",
+   "broll": "woman sad window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Yo la serví muchos años y le decía: tranquila, ya pasó. Pero lo que no nombras, no se va. Se queda, y vive en tus reacciones.",
+   "emocion": "tristeza",
+   "objeto": "silla vacía junto a una taza",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting at a stool with many coffee cups, one empty chair",
+   "broll": "empty chair cafe",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Primero, ponle nombre. ¿Abandono? ¿Rechazo? ¿No ser suficiente? Nombrarla no duele más: duele menos. Deja de ser sombra y se vuelve una taza que puedes sostener.",
+   "emocion": "sorpresa",
+   "objeto": "cuaderno abierto",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at an open notebook with a heart doodle",
+   "broll": "writing in journal",
+   "segundos": 10
+  },
+  {
+   "n": 4,
+   "texto": "Segundo, entiéndela sin culparte. Esa herida nació de algo que viviste, no de algo que hiciste mal. Tú no eras el problema: eras alguien pequeño haciendo lo que podía.",
+   "emocion": "tristeza",
+   "objeto": "taza pequeña entre dos manos",
+   "pose": "agachado",
+   "prompt_visual": "cartoon barista crouching gently holding a small coffee cup in both hands",
+   "broll": "hands holding warm cup",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Tercero, mira dónde se repite. Los mismos celos, el mismo miedo a que te dejen, la misma pelea con distinto rostro. Tu pareja no es tu solución: es un espejo que te muestra dónde sigues sin abrazarte.",
+   "emocion": "sorpresa",
+   "objeto": "espejo pequeño",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with open arms facing a small mirror reflecting a coffee cup",
+   "broll": "couple mirror reflection",
+   "segundos": 11
+  },
+  {
+   "n": 6,
+   "texto": "Cuarto, dale herramientas a esa herida. Respira lento, escribe lo que sientes, háblate como le hablarías a alguien que quieres. Y si pesa demasiado, pide ayuda profesional. Eso también es amor propio.",
+   "emocion": "alegria",
+   "objeto": "escalera con una taza arriba",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a small ladder toward a steaming coffee cup",
+   "broll": "deep breathing sunrise",
+   "segundos": 11
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: toma tu cuaderno y escribe una frase: «Hoy me prometo no abandonarme». Léela en voz alta. Dos minutos. Cuéntame en comentarios qué sentiste. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno con una frase y una taza humeante",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign next to a notebook and steaming coffee cup, smiling",
+   "broll": "woman writing notebook coffee",
+   "segundos": 10
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno la frase «Hoy me prometo no abandonarme», léela en voz alta y anota una sola emoción que sientas al decirla. Menos de 2 minutos.",
+ "ganchos_alternativos": [
+  "¿Y si lo que te duele en tu relación no empezó en tu relación? A veces la pelea de hoy es una herida vieja pidiendo mesa.",
+  "Tu pareja no es el problema, y tampoco es la solución. Es un espejo. Y lo que te muestra puede ser una herida que llevas años sirviendo en silencio.",
+  "Hace años yo lloraba por una relación que ya había terminado. Tardé en entender que no lloraba por ella: lloraba por una herida que nunca nombré."
+ ],
+ "palabras": 201,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

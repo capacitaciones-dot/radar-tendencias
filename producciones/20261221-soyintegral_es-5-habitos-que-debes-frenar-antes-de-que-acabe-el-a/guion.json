@@ -1,0 +1,107 @@
+{
+ "titulo": "5 hábitos que debes frenar antes de que acabe el año",
+ "titulos_alternativos": [
+  "5 señales de que tu cuerpo pide pausa antes de diciembre",
+  "Antes de que acabe el año: 5 hábitos que tu cuerpo ya no aguanta"
+ ],
+ "descripcion": "El año se acaba y tu cuerpo lleva meses avisándote: sueño corto, estrés acumulado, café de más. Germancho te cuenta 5 hábitos de salud y bienestar laboral que conviene ajustar antes de diciembre, sin miedo y con retos pequeños. Esto no reemplaza al médico: si tienes síntomas, consulta a un profesional. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#SoyIntegral",
+  "#Germancho",
+  "#SaludIntegral",
+  "#HabitosSaludables",
+  "#BienestarLaboral",
+  "#EstresYSueño",
+  "#CafeConPropósito"
+ ],
+ "miniatura": {
+  "texto": "ANTES DE DICIEMBRE",
+  "emocion": "sorpresa",
+  "objeto": "taza de café con un calendario casi sin hojas",
+  "pose": "letrero"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Quedan pocas semanas de año, y tu cuerpo lleva meses mandándote avisos. Hoy te cuento cinco, y ninguno es para que te asustes.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con pocas hojas",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign next to a calendar with few pages left, warm cafe background",
+   "broll": "calendar pages falling",
+   "segundos": 9
+  },
+  {
+   "n": 2,
+   "texto": "Uno: dormir de a poquito. Cinco horas por noche no son ahorro: es una deuda con intereses. Tu cuerpo la cobra en irritabilidad y en cansancio a mitad de tarde.",
+   "emocion": "tristeza",
+   "objeto": "reloj despertador",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon character lying tired next to a big alarm clock, night colors",
+   "broll": "tired person alarm clock",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Dos: el café como combustible único. Una taza disfruta, cinco tapan el cansancio. Mira cuántas llevas hoy, sin culpa, solo para contarlas.",
+   "emocion": "alegria",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with several coffee cups lined up, cozy cafe",
+   "broll": "coffee cups desk",
+   "segundos": 10
+  },
+  {
+   "n": 4,
+   "texto": "Tres: el cuerpo pegado a la silla. Ocho horas sentado y el cuello hace huelga. Una pausa de dos minutos cada hora cambia más de lo que crees.",
+   "emocion": "aburrido",
+   "objeto": "silla de oficina",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon character slumped on an office chair looking bored, laptop in front",
+   "broll": "office worker stretching",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Cuatro: aguantar el estrés en silencio. No lo guardes para diciembre. Cuando se acumula, el cuerpo habla por ti: tensión, mal sueño, mal humor.",
+   "emocion": "ira",
+   "objeto": "taza a punto de rebosar",
+   "pose": "acostado_ira",
+   "prompt_visual": "cartoon character annoyed lying down beside an overflowing cup, tense mood",
+   "broll": "stressed person breathing",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Cinco: dejar tu salud para el próximo año. Enero no es mágico. Un paso pequeño hoy pesa más que diez propósitos gigantes mañana. Y si hay síntomas, consulta a un profesional.",
+   "emocion": "alegria",
+   "objeto": "escalera pequeña",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a short staircase with a cup in hand, hopeful light",
+   "broll": "person climbing stairs",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: elige UNO de los cinco y haz su cambio más pequeño. Toma agua, estírate dos minutos o apaga la pantalla temprano. Escribe en comentarios cuál elegiste. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno con una casilla marcada",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a notebook with one checked box, steaming coffee cup beside it",
+   "broll": "writing in notebook",
+   "segundos": 10
+  }
+ ],
+ "reto_de_hoy": "Elige uno de los cinco hábitos y haz hoy su versión mínima: dos minutos de estiramiento, un vaso de agua o apagar la pantalla 15 minutos antes de dormir.",
+ "ganchos_alternativos": [
+  "¿Cuántas horas dormiste anoche de verdad? Tu cuerpo lleva meses avisándote y se acaba el año. Hoy te cuento cinco hábitos que conviene frenar, sin asustarte.",
+  "Dato incómodo: casi nadie nota el cansancio hasta que ya es costumbre. Quedan pocas semanas de año, así que te traigo cinco hábitos para ajustar ahora, sin miedo.",
+  "El año pasado llegué a diciembre sin energía y pensé: ya descansaré en enero. Error. Hoy te cuento cinco hábitos que te conviene ajustar antes de que acabe el año."
+ ],
+ "palabras": 192,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
