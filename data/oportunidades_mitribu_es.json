@@ -1,172 +1,161 @@
 {
  "perfil": "mitribu_es",
  "canal": "Mi Tribu · Dinero",
- "generado": "2026-12-17T09:07:47",
+ "generado": "2026-12-21T09:23:17",
  "videos_leidos": 16,
- "comentarios_leidos": 547,
+ "comentarios_leidos": 503,
  "temas": [
   {
-   "tema": "Sin capital inicial: «¿de dónde saco la furgoneta, el tubo, el dinero para empezar?»",
+   "tema": "¿Y de dónde saco el dinero para empezar? (capital inicial)",
    "menciones": 22,
-   "cita": "Para eso tendría que tener dinero para invertir",
+   "cita": "¿De dónde saco la furgoneta, el almacén y los insumos?",
    "origen": "viral",
-   "titulo": "No tienes capital: lo que sí puedes empezar hoy",
-   "gancho": "Dicen «empieza un negocio» y tú piensas: ¿con qué plata? Vamos por lo que sí tienes en la mano.",
-   "reto": "Anota en tu cuaderno 3 cosas que ya tienes (tiempo, una habilidad, una herramienta) y cuál podría valer dinero a otros.",
+   "titulo": "No tienes capital: así empieza Germancho igual",
+   "gancho": "Te dicen «emprende» pero nadie te cuenta con qué. Aquí va el primer paso que cuesta cero.",
+   "reto": "Escribe en tu cuaderno una cosa que ya sabes hacer y que alguien pagaría por ahorrarse. Solo eso.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Trabajar duro y seguir sin llegar a fin de mes",
+   "tema": "Ideas de negocio que se ven fáciles pero tienen permisos, impuestos y trabas",
+   "menciones": 20,
+   "cita": "Se te olvida decir los permisos, papeleo, tiempo, clientes, almacén",
+   "origen": "viral",
+   "titulo": "La idea fácil que nadie te dice cuánto cuesta",
+   "gancho": "Toda idea brillante tiene letra pequeña. Antes de soñar, revisa tres cosas de esta lista.",
+   "reto": "Elige una idea que tengas y anota qué permiso, costo o trámite te falta averiguar.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "¿Cuánto necesito realmente para vivir de inversiones? (inflación, impuestos, dónde invertir)",
+   "menciones": 12,
+   "cita": "¿Y el ajuste a la inflación? Lo que gasto hoy no es lo que gastaré en 10 años",
+   "origen": "viral",
+   "titulo": "El número que casi nadie calcula bien",
+   "gancho": "Multiplicar por 25 suena lindo, pero la inflación se sienta contigo en la mesa.",
+   "reto": "Suma tus gastos fijos de un mes en una hoja. Ese es tu punto de partida real.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "¿Con qué app o dónde invertir sin que me estafen?",
+   "menciones": 4,
+   "cita": "Dame una app donde invertir que no sea de la USA y que no estafe",
+   "origen": "viral",
+   "titulo": "Antes de invertir, haz esta pregunta de 30 segundos",
+   "gancho": "No te voy a dar una app. Te doy el filtro para no caer en la próxima estafa.",
+   "reto": "Antes de mover un peso, escribe quién te lo vende y cómo gana dinero con eso.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Dinero vs. libertad vs. felicidad: ¿qué compra realmente?",
    "menciones": 18,
-   "cita": "Los que nos levantamos a las 6h sobrevivimos solo",
+   "cita": "Tener más opciones no es lo mismo que tener libertad",
    "origen": "viral",
-   "titulo": "Trabajas duro y no llegas: qué sí controlas",
-   "gancho": "No es falta de esfuerzo. Es que nadie te enseñó a conversar con tu dinero. Empecemos por lo pequeño.",
-   "reto": "Escribe cuánto entró y cuánto salió esta semana. Sin juzgarte, solo mirar los números.",
+   "titulo": "El dinero no da felicidad, pero tampoco estorba",
+   "gancho": "Dos personas discuten y ninguna se entiende. Te explico la diferencia entre opciones y libertad.",
+   "reto": "Anota una decisión de esta semana que tomaste libre y otra que tomaste por presión.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Ganar mucho y aun así quedar pobre (gasto, ahorro, hábitos)",
-   "menciones": 14,
+   "tema": "Por qué trabajar duro no basta (el cuento del balde y el tubo, y las dudas que genera)",
+   "menciones": 24,
+   "cita": "¿Y con qué compraron los tubos? El tercero ya tenía capital",
+   "origen": "viral",
+   "titulo": "El balde y el tubo: lo que el cuento no dice",
+   "gancho": "El cuento es bonito, pero tus dudas son válidas. Vamos a la versión real, sin humo.",
+   "reto": "Piensa en una tarea tuya que podrías dejar armada para que funcione sin ti. Anótala.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Ganar mucho y seguir pobre: gastar todo lo que entra",
+   "menciones": 6,
    "cita": "Mucha gente que conozco se da lujos que luego no puede pagar",
    "origen": "viral",
-   "titulo": "Ganas bien y se te va igual: el hueco de tu taza",
-   "gancho": "Tu taza puede tener un hoyito. Si no lo tapas, no importa cuánto café le sirvas.",
-   "reto": "Revisa tus últimos 10 gastos y marca el que no volverías a hacer. Solo uno.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Ahorrar sin que se te escape: motivación y trampas del ahorro",
-   "menciones": 10,
-   "cita": "Imagínese que se le pierda la tarjeta, la plata que ahorré",
-   "origen": "viral",
-   "titulo": "3 formas de ahorrar sin depender de la fuerza de voluntad",
-   "gancho": "Ahorrar no es aguantar. Es hacerlo difícil de gastar y fácil de repetir.",
-   "reto": "Aparta hoy una cantidad pequeña (aunque sea mínima) y escríbela en tu cuaderno con la fecha.",
+   "titulo": "Ganas bien y no te queda nada: revisa esto",
+   "gancho": "No es cuánto entra. Es por dónde se va. Un cuaderno y tres minutos bastan.",
+   "reto": "Mira tus últimos 5 gastos y marca cuáles necesitabas de verdad.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Escepticismo con los «negocios fáciles»: permisos, impuestos, logística y realidad",
-   "menciones": 20,
-   "cita": "Es fácil hablar, pero armar todo eso te lleva años",
-   "origen": "viral",
-   "titulo": "«Negocio fácil»: las preguntas que nadie te hace",
-   "gancho": "Antes de soñar con el negocio perfecto, hazle estas 3 preguntas aburridas. Te ahorran años.",
-   "reto": "Escoge una idea que tengas y escribe: ¿qué permiso, qué costo oculto y quién sería mi primer cliente?",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Impuestos y autónomos (IVA, IRPF, Hacienda) al emprender",
+   "tema": "Autónomo y trabajo independiente: ¿con 2.500 al mes se vive? (impuestos y Hacienda)",
    "menciones": 8,
-   "cita": "Autónomo, IVA, IRPF... ese en España estaría en el paro",
+   "cita": "Con 2.500 al mes no aguantas ni 3 meses",
    "origen": "viral",
-   "titulo": "Vas a emprender: la cuenta real después de impuestos",
-   "gancho": "Lo que facturas no es lo que ganas. Aprende a hacer esta cuenta antes de lanzarte.",
-   "reto": "Toma un ingreso imaginario y réstale impuestos y gastos. ¿Cuánto queda? Consulta a un contador para tu caso.",
+   "titulo": "Ganar 2.500 no es lo mismo que quedarte con 2.500",
+   "gancho": "Entre impuestos, cuotas y gastos, la cifra bonita se achica. Hagamos la cuenta honesta.",
+   "reto": "Toma lo que ganas y réstale lo que sí o sí se va antes de tocarlo. ¿Cuánto queda?",
    "formato": "largo",
    "urgencia": "media"
   },
   {
-   "tema": "Cuánto cuesta vivir según la ciudad (alquiler, sueldos bajos)",
-   "menciones": 12,
-   "cita": "Barcelona 1800€, será con piso pagado, porque si pagas alquiler",
+   "tema": "Empezar pequeño con lo que ya tienes (lavar carros, bolis, oficios simples)",
+   "menciones": 7,
+   "cita": "Empecé lavando carros casa por casa. No les urge trabajar, les urge el dinero",
    "origen": "viral",
-   "titulo": "¿Cuánto necesitas para vivir? Haz tu número real",
-   "gancho": "Los números de internet son promedios. Tu vida no es un promedio. Calcula el tuyo en 5 minutos.",
-   "reto": "Suma tus gastos fijos del mes: vivienda, comida, transporte, deudas. Ese es tu piso de supervivencia.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Desconfianza en gurús: «¿tienes curso?» y quienes piden asesoría",
-   "menciones": 6,
-   "cita": "Los gurús nunca te dicen que si no tienes nada, nada puedes emprender",
-   "origen": "viral",
-   "titulo": "Antes de pagar un curso de dinero, mira esto",
-   "gancho": "Cuando alguien te promete el camino fácil, hazle tres preguntas. Te las dejo en la taza.",
-   "reto": "Antes de comprar cualquier curso, escribe qué problema concreto resolvería y cómo medirías si funcionó.",
+   "titulo": "Empezar con una cubeta también es empezar",
+   "gancho": "No todos arrancan con furgoneta. Algunos arrancan con una cubeta y ganas de volver.",
+   "reto": "Ofrécele hoy un servicio pequeño a una sola persona conocida. Solo a una.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Ingresos que trabajan por ti vs. trabajar por horas (la metáfora del tubo y el balde)",
-   "menciones": 15,
-   "cita": "Y que pasa con el mantenimiento del sistema de tubos",
-   "origen": "viral",
-   "titulo": "Balde o tubo: cómo pensar en ingresos sin ilusiones",
-   "gancho": "Construir algo que te sostenga sí es posible, pero tiene mantenimiento y empieza chiquito.",
-   "reto": "Escribe una cosa que haces por horas y que, con el tiempo, podrías convertir en algo repetible.",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Desigualdad y poder: «el sistema no te deja» vs. qué sí está en tu mano",
+   "tema": "Sistema injusto vs. responsabilidad personal: ¿la pobreza es cultural o estructural?",
    "menciones": 9,
-   "cita": "La pobreza es cultural, y muchas veces es hereditaria",
+   "cita": "La pobreza es cultural y muchas veces hereditaria",
    "origen": "viral",
-   "titulo": "El sistema pesa, sí. Y aun así esto es tuyo",
-   "gancho": "No vamos a negar lo difícil. Vamos a mirar la parte pequeña que sí puedes mover hoy.",
-   "reto": "Anota una decisión de dinero que dependa 100% de ti esta semana y cúmplela.",
-   "formato": "short",
+   "titulo": "¿Es culpa tuya o del sistema? Ni lo uno ni lo otro",
+   "gancho": "Hay cosas que no controlas y otras que sí. Hoy separamos las dos sin pelear.",
+   "reto": "Haz dos columnas en tu cuaderno: lo que no controlo y lo que sí. Llena tres de cada una.",
+   "formato": "largo",
    "urgencia": "media"
   },
   {
-   "tema": "Dinero y mentalidad: bendecir, agradecer, abundancia y relación emocional con el dinero",
-   "menciones": 5,
-   "cita": "Cuando gasto el dinero digo ve a bendecir y regresa a mí",
+   "tema": "Tener dinero no basta si no hay equilibrio: salud, familia y tiempo",
+   "menciones": 6,
+   "cita": "La libertad de elegir qué hacer y disfrutar con la familia es ser rico",
    "origen": "viral",
-   "titulo": "Tu relación con el dinero empieza en cómo lo nombras",
-   "gancho": "Hay quien le habla mal a su dinero y luego se pregunta por qué no se queda. Probemos otra conversación.",
-   "reto": "Antes de pagar algo hoy, di en voz baja para qué lo estás pagando. Solo eso.",
+   "titulo": "Rico en dinero, pobre en tiempo: ¿cuál eres tú?",
+   "gancho": "La parábola del pescador sigue vigente. Pregúntate cuánto es suficiente para ti.",
+   "reto": "Escribe cuánto dinero y cuánto tiempo libre necesitas al mes. Dos números, nada más.",
    "formato": "short",
    "urgencia": "baja"
-  },
-  {
-   "tema": "Oficios y negocios pequeños concretos (lavado de autos, bolis, cupcakes, reciclaje) y cómo empezar",
-   "menciones": 12,
-   "cita": "Yo empecé lavando carros casa por casa",
-   "origen": "viral",
-   "titulo": "Empezar chiquito: un servicio que puedes vender esta semana",
-   "gancho": "No necesitas una empresa. Necesitas un cliente, un servicio claro y un precio.",
-   "reto": "Escribe un servicio simple que podrías ofrecer a un vecino esta semana y cuánto cobrarías.",
-   "formato": "short",
-   "urgencia": "media"
   }
  ],
  "objeciones_a_la_oferta": [
-  "No tengo capital ni equipo para empezar (furgoneta, tubo, local)",
-  "Permisos, licencias, impuestos y Hacienda se comen la ganancia",
-  "Ya hay competencia o empresas que lo hacen mejor",
-  "Mi sueldo es bajo y apenas llego a fin de mes, no sobra para ahorrar o invertir",
-  "Todo suena bonito en video pero la logística real es mucho más pesada",
-  "Desconfío de quien vende cursos o asesorías de dinero",
-  "El sistema o los de arriba no dejan que uno progrese"
+  "No tengo capital inicial ni de dónde sacarlo",
+  "Los permisos, impuestos y papeleo hacen inviable la idea",
+  "Con lo que gano apenas llego a fin de mes, no me sobra para ahorrar o invertir",
+  "No confío en apps ni plataformas de inversión por miedo a estafas",
+  "La inflación se come el ahorro y los cálculos «bonitos» no sirven",
+  "Eso suena fácil en video, pero la realidad es otra",
+  "El sistema está armado para que los pobres sigan pobres, así que no hay mucho que yo pueda hacer"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "«Para eso hay que tener dinero para invertir»",
-   "respuesta": "Tienes razón: empezar cuesta. Por eso arrancamos con lo que ya tienes: tiempo, una habilidad, un vecino. Chiquito, pero real. ¿Cuál es tu primera?"
+   "a": "¿Y de dónde saco el dinero para empezar?",
+   "respuesta": "Buena pregunta, y válida. Empieza por lo que ya tienes: una habilidad, tiempo, un contacto. Sirve un café con tu cuaderno y anota qué sabes hacer que otro pagaría. Ese es el paso cero."
   },
   {
-   "a": "«Esto es fácil de decir, pero la realidad es otra»",
-   "respuesta": "Cierto, y por eso no prometo atajos. Prometo un primer paso pequeño y honesto. El resto se construye taza a taza."
+   "a": "Todo muy bonito, pero los permisos, impuestos y trámites lo hacen imposible",
+   "respuesta": "Tienes razón, ahí está la letra pequeña. Por eso conviene probar en pequeño antes de montar nada grande. Revisa qué exige tu país y, si dudas, pregúntale a un contador o asesor."
   },
   {
-   "a": "Quejas sobre sueldo bajo y costo de vida",
-   "respuesta": "Se nota que cargas mucho. No voy a decirte que es fácil. Solo anota hoy cuánto entra y cuánto sale: mirar el número ya es empezar."
+   "a": "Ganar mucho y seguir pobre / «no me alcanza»",
+   "respuesta": "No es cuánto entra, es por dónde sale. Reto de hoy: abre el cuaderno y anota tus últimos cinco gastos. Cinco minutos, sin juzgarte. Ver el mapa ya es avanzar."
   },
   {
-   "a": "«¿Tienes curso o das asesoría?»",
-   "respuesta": "Gracias por preguntar. Aquí lo gratis es lo importante: un reto de menos de 5 minutos. Pruébalo antes de gastar un peso en nadie."
+   "a": "¿Qué app o dónde invierto sin que me estafen?",
+   "respuesta": "Yo no te voy a recomendar una app. Te dejo el filtro: si no entiendes cómo gana quien te lo vende, no pongas tu plata. Y consulta a un profesional financiero antes de mover dinero."
   },
   {
-   "a": "Pedidos de receta, precio o dónde comprar (bolis, mini cajero)",
-   "respuesta": "Qué buen ojo para el detalle. Cuéntame qué parte te interesa: producir, vender o ahorrar. Y armamos el siguiente video."
+   "a": "Comentarios de debate: ricos vs. pobres, ellos tienen razón / no la tienen",
+   "respuesta": "Ni ganar la discusión ni tener la razón te llena la taza. Mejor pregúntate qué significa libertad para ti y qué pequeña decisión puedes tomar hoy en esa dirección."
   }
  ],
  "fuentes": [
@@ -178,27 +167,21 @@
   },
   {
    "origen": "viral",
+   "video_id": "4AlfE-j8frU",
+   "titulo": "Pobre le habla de libertad a un millonario…",
+   "n": 97
+  },
+  {
+   "origen": "viral",
+   "video_id": "_oGslBl7RrI",
+   "titulo": "Cómo calcular cuánto dinero necesitas para vivir de inversiones seguras sin ser millonario",
+   "n": 33
+  },
+  {
+   "origen": "viral",
    "video_id": "70_HuFrWRHM",
    "titulo": "Negocios Aburridos que Dejan Mucho dinero. #stickman #negocios #dibujo #animación #finanzas #rico",
    "n": 67
-  },
-  {
-   "origen": "viral",
-   "video_id": "JeAWVUNQpaA",
-   "titulo": "Este mini cajero alcancía te dará ganas de ahorrar #ahorrointeligente #ahorros",
-   "n": 82
-  },
-  {
-   "origen": "viral",
-   "video_id": "5NMCMYjXENg",
-   "titulo": "\"Dios, bendice las manos que me dan este dinero y las manos que lo reciben. Que se multiplique seten",
-   "n": 85
-  },
-  {
-   "origen": "viral",
-   "video_id": "vKEegvSxDpQ",
-   "titulo": "¡Este Scooter de Madera Es Esencial en el Congo! 😱🛴",
-   "n": 18
   },
   {
    "origen": "viral",
@@ -216,13 +199,13 @@
    "origen": "viral",
    "video_id": "iIX320gKUqs",
    "titulo": "La realidad de vender bolis / marcianos #emprendimiento  #reposteria  #frozen  #postres  #mujeres",
-   "n": 66
+   "n": 70
   },
   {
    "origen": "viral",
-   "video_id": "4XTbU3tam3M",
-   "titulo": "¿Cuánto dinero necesitas para vivir en España en 2026? 💸🏙️",
-   "n": 29
+   "video_id": "_6VrrIGXl1Q",
+   "titulo": "Qué pasa si un país simplemente compra todo afuera cuando imprime más dinero",
+   "n": 10
   },
   {
    "origen": "viral",
@@ -232,15 +215,21 @@
   },
   {
    "origen": "viral",
-   "video_id": "3ecZ-XXEHzw",
-   "titulo": "👉🏻 El respeto se gana así y lo vas a necesitar con los amigos y en el trabajo #crecimientopersonal",
-   "n": 1
+   "video_id": "lrP7PtgsaXo",
+   "titulo": "Dice que el dinero no da felicidad…",
+   "n": 14
   },
   {
    "origen": "viral",
-   "video_id": "dI7vQaIlA4U",
-   "titulo": "Así se trata a los buenos #empleados 🙌🏻 #negocios #liderazgo",
-   "n": 0
+   "video_id": "hWuJT_6Uk6A",
+   "titulo": "Bombones Ferrero Rocher receta fácil y económica #emprendimiento  #chocolate #mujeres #postres",
+   "n": 13
+  },
+  {
+   "origen": "viral",
+   "video_id": "msBJDxTtzKI",
+   "titulo": "Truco para evitar los cupcakes quemados #emprendimiento  #cupcakes  #reposteria  #hack  #postres",
+   "n": 4
   },
   {
    "origen": "viral",
@@ -250,9 +239,9 @@
   },
   {
    "origen": "viral",
-   "video_id": "msBJDxTtzKI",
-   "titulo": "Truco para evitar los cupcakes quemados #emprendimiento  #cupcakes  #reposteria  #hack  #postres",
-   "n": 4
+   "video_id": "ttnN5PPhbrc",
+   "titulo": "Lo que muchos creen que es ser rico vs lo que de verdad es ser rico",
+   "n": 0
   },
   {
    "origen": "viral",

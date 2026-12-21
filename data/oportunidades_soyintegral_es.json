@@ -1,188 +1,293 @@
 {
  "perfil": "soyintegral_es",
  "canal": "Soy Integral · Salud",
- "generado": "2026-12-17T09:08:12",
- "videos_leidos": 4,
- "comentarios_leidos": 130,
+ "generado": "2026-12-21T09:23:46",
+ "videos_leidos": 21,
+ "comentarios_leidos": 911,
  "temas": [
   {
-   "tema": "Ataques de pánico y cómo calmarlos en el momento",
+   "tema": "Poder de la mente: vivencias raras (placebo, pensar y que ocurra)",
    "menciones": 14,
-   "cita": "¿Y qué pasa cuando no puedes parar con el ataque de ansiedad?",
+   "cita": "me pasó algo similar al efecto placebo junto a unos amigos",
    "origen": "viral",
-   "titulo": "Ataque de ansiedad: 3 anclas para calmarte ya",
-   "gancho": "Si el corazón se te dispara, no estás loco: tu cuerpo pide un ancla. Te doy tres.",
-   "reto": "Toca algo frío o rugoso y nombra tres cosas que ves. Dos minutos. Cuéntame cuál usaste.",
+   "titulo": "Tu mente también te engaña (a tu favor)",
+   "gancho": "Tres amigos creyeron estar borrachos sin una gota de alcohol. Tu mente hace lo mismo con tu día.",
+   "reto": "Hoy, antes de tu primer café, di en voz alta una expectativa realista y buena para tu día. Anota si cambió algo.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Ansiedad vs. ataque de pánico: cuál es la diferencia",
-   "menciones": 5,
-   "cita": "Eso es un ataque de pánico. La ansiedad es jodida, pero es otra cosa.",
-   "origen": "viral",
-   "titulo": "Ansiedad o pánico: la diferencia en 40 segundos",
-   "gancho": "La gente los confunde y por eso no sabe qué hacer. Aquí va la taza clara.",
-   "reto": "Escribe en tu cuaderno cuál sentiste la última vez: ¿preocupación larga o ola repentina?",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Emociones reprimidas que explotan cuando menos esperas",
+   "tema": "Meditar, respirar y calmar ansiedad o sobrepensamiento",
    "menciones": 6,
-   "cita": "El cuerpo va a cobrar las lágrimas que no le permitiste soltar.",
+   "cita": "decidí parar y enfocarme en la respiración; en 24 horas hubo un cambio",
    "origen": "viral",
-   "titulo": "Lo que no sueltas, tu cuerpo te lo cobra",
-   "gancho": "Aguantar no es ser fuerte: es acumular en la taza hasta que rebosa.",
-   "reto": "Anota una cosa que callaste esta semana. Una línea, sin explicarla.",
+   "titulo": "Pausa de 3 minutos para una mente ruidosa",
+   "gancho": "Tu mente va a mil como cafetera sin pausa. Hoy le apagas el fuego tres minutos.",
+   "reto": "Pon un timer de 3 minutos, siéntate con tu taza y solo cuenta tus respiraciones. Comenta cuántas lograste.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Hablar con un psicólogo ayudó, pero ¿por dónde empiezo?",
+   "tema": "Estrés agudo: tiempo en cámara lenta, parálisis del sueño, deja vu",
+   "menciones": 6,
+   "cita": "sentía que caminaba en cámara lenta y escuchaba a las personas lejos",
+   "origen": "viral",
+   "titulo": "¿Por qué el tiempo se frena cuando te asustas?",
+   "gancho": "Tu cuerpo tiene un modo de emergencia y a veces se activa sin avisarte. Aquí va cómo bajarle.",
+   "reto": "Haz 4 respiraciones lentas, exhalando más largo que al inhalar. Si lo vives seguido, consúltalo con un profesional.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Rutina de agua en ayunas y café (qué tomar al despertar)",
    "menciones": 5,
-   "cita": "Acudí con una psicóloga y ahora tengo más de un año sin medicamentos.",
+   "cita": "dejo una botella de agua en la mesilla y me la bebo entera al despertar",
    "origen": "viral",
-   "titulo": "Quieres pedir ayuda y no sabes cómo empezar",
-   "gancho": "Dar el primer paso no es contar tu vida entera. Es decir una frase.",
-   "reto": "Escribe la frase «Últimamente me siento…» y termínala. Eso ya es tu primer mensaje.",
+   "titulo": "Agua primero, café después: ¿sí o no?",
+   "gancho": "Antes de tu taza hay un vaso. Dos minutos que le cambian el tono a tu mañana.",
+   "reto": "Mañana deja un vaso de agua junto a tu cama y tómalo antes del café. Cuéntame cómo te sentiste.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Constancia vs. consejos contradictorios en entrenamiento",
+   "menciones": 3,
+   "cita": "no vean tanto youtube porque uno dice una cosa y otro dice otra",
+   "origen": "viral",
+   "titulo": "Deja de cambiar de plan cada semana",
+   "gancho": "Tu problema no es el plan: son los siete que probaste esta semana. Escoge uno y quédate.",
+   "reto": "Escribe en tu cuaderno UN solo hábito de movimiento para 7 días y tácheselo cada noche.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Ansiedad por salud o cirugía (síntomas físicos: pecho, aire, insomnio)",
-   "menciones": 5,
-   "cita": "Presión de pecho constante e insomnio; ni podía subir las escaleras.",
+   "tema": "Rezar y entregar cargas para dormir en paz (oración nocturna)",
+   "menciones": 14,
+   "cita": "Señor, quita todo dolor y deja que yo duerma tranquila",
    "origen": "viral",
-   "titulo": "Cuando la ansiedad se te mete en el cuerpo",
-   "gancho": "Pecho apretado, insomnio, falta de aire: el cuerpo habla. Escúchalo sin asustarte.",
-   "reto": "Haz 5 respiraciones lentas: 4 segundos entra, 6 sale. Y si los síntomas persisten, consulta a un profesional.",
+   "titulo": "Cómo soltar el día antes de dormir",
+   "gancho": "Te acuestas y la mente repasa todo lo pendiente. Hoy le damos un lugar donde dejarlo.",
+   "reto": "Anota 3 cosas que te pesan, cierra el cuaderno y di: «hasta mañana». Apaga la luz.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Familia que invalida, controla o ignora (no por ser familia lo aguantas todo)",
-   "menciones": 9,
-   "cita": "A veces las familias son tóxicas y no por ser familia debes soportar abusos.",
+   "tema": "Duelo, pérdida y miedo a la muerte (cremación, seres queridos)",
+   "menciones": 30,
+   "cita": "nunca olvidaré ese triste día, descansa en paz mamita, te amo",
    "origen": "viral",
-   "titulo": "Que sea familia no significa que debas aguantarlo",
-   "gancho": "Amar a alguien y poner un límite pueden vivir en la misma mesa.",
-   "reto": "Escribe un límite pequeño que necesitas esta semana y cómo lo dirías en una frase.",
+   "titulo": "Cuando extrañas a alguien que ya no está",
+   "gancho": "El duelo no se supera, se carga distinto. Y hoy puedes hacerlo un poco más liviano.",
+   "reto": "Escribe en tu cuaderno una frase para esa persona que no alcanzaste a decir. Si el dolor te desborda, busca acompañamiento profesional.",
    "formato": "largo",
    "urgencia": "alta"
   },
   {
-   "tema": "Sentirse el diferente o el rechazado de la familia",
-   "menciones": 6,
-   "cita": "Mirabel y Bruno tendrían derecho a colapsar tras rechazos y prejuicios.",
-   "origen": "viral",
-   "titulo": "Si en tu familia eres el que no encaja",
-   "gancho": "No encajar no es defecto: a veces eres el que ve lo que otros callan.",
-   "reto": "Anota una cualidad tuya que en casa nunca te reconocieron. Dila en voz alta.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Minimizan tus problemas porque «no son para tanto»",
+   "tema": "Personas mayores asustadas por videos sobre muerte",
    "menciones": 3,
-   "cita": "Comparaban sus problemas con Riley, minimizando lo que pasa un adolescente.",
+   "cita": "Los viejos nos asustamos porque ya estamos pensando en la muerte",
    "origen": "viral",
-   "titulo": "«No es para tanto»: la frase que más duele",
-   "gancho": "Tu problema no se mide con el de otro. Se mide con lo que te hace sentir a ti.",
-   "reto": "Cuando alguien minimice lo tuyo, responde: «Para mí sí lo es». Practícalo hoy frente al espejo.",
+   "titulo": "Pensar en la muerte sin que te quite el sueño",
+   "gancho": "Pensar en el final no es morboso; es humano. Lo malo es hacerlo a las 3 a. m. sin tu taza.",
+   "reto": "Hoy habla con alguien de confianza sobre lo que sientes o deseas. Con eso ya soltaste peso.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Fragilidad de la vida y accidentes: dar gracias y hacer ya lo importante",
+   "menciones": 6,
+   "cita": "hoy estamos vivos, y en cuestión de minutos nos deshacemos como la neblina",
+   "origen": "viral",
+   "titulo": "Si hoy fuera tu último café, ¿qué harías?",
+   "gancho": "No hace falta una tragedia para recordar que el tiempo es corto. Un mensaje hoy vale más que mil mañanas.",
+   "reto": "Escríbele ahora a alguien que quieres tres líneas de agradecimiento. Menos de 5 minutos.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Ansiedad existencial y pensar que no sirves (miedo al futuro, 25 años, inútil)",
-   "menciones": 4,
-   "cita": "Escucho en mi cabeza que soy un inútil, que qué voy a hacer con mi vida.",
+   "tema": "Pedir que Germancho haga la historia de una profesión o mente concreta",
+   "menciones": 35,
+   "cita": "¿Qué pasaría si volvieras al kínder con la mente de un psicólogo?",
    "origen": "viral",
-   "titulo": "Esa voz que te dice «eres un inútil»",
-   "gancho": "Esa voz suena a verdad solo porque la repites tanto. Hoy le cambiamos el guion.",
-   "reto": "Escribe tres cosas que hiciste esta semana, aunque sean pequeñas. Léelas en voz alta.",
+   "titulo": "Y si volvieras al kínder con mente de barista",
+   "gancho": "Un niño de seis años con la calma de quien prepara café mil veces: ¿qué cambia en su salón?",
+   "reto": "Piensa qué haría tu versión de 6 años con lo que sabes hoy y anótalo en tu cuaderno.",
    "formato": "largo",
    "urgencia": "alta"
   },
   {
-   "tema": "Ansiedad en situaciones de rendimiento (examen, exposición) y cómo prevenir el bloqueo",
-   "menciones": 3,
-   "cita": "Me había preparado tanto, pero frente a la profe no podía hablar.",
+   "tema": "Ansiedad, sobreimaginación y control mental (quién controla a quién)",
+   "menciones": 5,
+   "cita": "La mente es poderosa, pero más quien puede controlar la mente",
    "origen": "viral",
-   "titulo": "Te preparas mucho y igual te bloqueas",
-   "gancho": "No es que no sepas: es que tu cuerpo cree que es una amenaza. Se le avisa.",
-   "reto": "Antes de tu próximo reto, apoya los pies en el piso y exhala largo tres veces.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Cuando te explota la ira tras aguantar provocaciones",
-   "menciones": 2,
-   "cita": "Casi colapso con violencia; aguanté seis años de sus provocaciones.",
-   "origen": "viral",
-   "titulo": "Aguantaste tanto que ya casi explotas",
-   "gancho": "La ira no es el problema: es la alarma de que cruzaron tu límite.",
-   "reto": "Sal a caminar cinco minutos antes de responder. Después me cuentas qué cambió.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Calmar la mente con fe o espiritualidad cuando la ansiedad no deja dormir",
-   "menciones": 8,
-   "cita": "Justo lo que necesitaba escuchar en este momento difícil.",
-   "origen": "viral",
-   "titulo": "3 a. m., mente acelerada: qué hacer ya",
-   "gancho": "Si no puedes dormir porque la cabeza no para, no pelees con ella. Bájale el volumen.",
-   "reto": "Escribe en tu cuaderno todo lo que te da vueltas y ciérralo. Mañana lo ves con luz.",
+   "titulo": "Tu mente no manda: tú le pones taza",
+   "gancho": "Piensas 6.000 cosas al día y no escogiste ninguna. Hoy escoges una.",
+   "reto": "Cuando aparezca un pensamiento pesado, dile en voz baja: «te escuché». Y vuelve a tu respiración.",
    "formato": "short",
    "urgencia": "alta"
+  },
+  {
+   "tema": "Visión, vida espiritual y experiencias que otros no entienden",
+   "menciones": 5,
+   "cita": "yo veo cosas que los demás no ven y no estoy loca",
+   "origen": "viral",
+   "titulo": "Lo que vives y no sabes explicar",
+   "gancho": "No todo lo que sientes necesita permiso ni diagnóstico ajeno para ser tuyo.",
+   "reto": "Escribe en tu cuaderno una experiencia que te marcó, sin juzgarla. Si te inquieta o afecta tu día, consúltalo con un profesional.",
+   "formato": "largo",
+   "urgencia": "baja"
   }
  ],
  "objeciones_a_la_oferta": [
-  "No sé cómo explicar lo que me pasa ni a quién decírselo",
-  "Ya tomé medicamentos y no mejoré, así que desconfío de que algo funcione",
-  "Pienso que mi problema no es para tanto o no justifica pedir ayuda",
-  "Mi familia me invalida, así que me da miedo hablar o poner límites",
-  "Estoy harto de escuchar mi cabeza diciéndome que soy un inútil",
-  "Si me da un ataque en público, no sé qué hacer ni cómo pararlo",
-  "Los consejos genéricos de respirar no me funcionan en el momento real"
+  "Es mejor no saber nada para ser feliz (ignorancia como alivio)",
+  "Hay demasiados consejos contradictorios y no sé a quién creerle",
+  "La meditación no es para todos, es para quien no tiene apego",
+  "Ya hago lo mío y me va bien: no necesito cambiar la rutina",
+  "No sé si lo que vivo es real, místico o un problema mental",
+  "Pensar en el dolor o la muerte me da miedo y prefiero evitarlo"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Compartir su propio ataque de pánico o ansiedad con detalle",
-   "respuesta": "Gracias por contarlo, de verdad. Lo que viviste es real y no estás solo. Si se repite, un profesional puede acompañarte. Hoy: respira lento cinco veces."
+   "a": "Experiencias de mente-cuerpo (placebo, cámara lenta, parálisis del sueño)",
+   "respuesta": "Gracias por contarlo. Tu mente cuida de ti de formas raras. Si se repite o te inquieta, cuéntaselo a un profesional. Reto: 4 respiraciones lentas."
   },
   {
-   "a": "Pedir ayuda cuando el ataque no para o no encuentran un ancla",
-   "respuesta": "Prueba esto: nombra cinco cosas que ves y toca algo frío. Si el ataque se repite o no cede, busca apoyo profesional. Ahí no hay nada de qué avergonzarse."
+   "a": "Mensajes de duelo por un ser querido",
+   "respuesta": "Siento mucho tu pérdida. Tu cariño sigue acá, en cómo la recuerdas. Hoy escríbele una línea en tu cuaderno. No estás solo."
   },
   {
-   "a": "Contar que la familia los rechazó, ignoró o invalidó",
-   "respuesta": "Lo que sientes tiene sentido. Amar a tu familia y poner límites no se contradicen. Hoy escribe un límite pequeño. Uno solo, en tu cuaderno."
+   "a": "Peticiones de historias con otra mente o profesión",
+   "respuesta": "¡Anotada! Ese tipo de ideas nos encantan. Cuéntame qué cambiarías tú de tu propio kínder y la sumo al cuaderno."
   },
   {
-   "a": "Dar las gracias o agradecer por el video",
-   "respuesta": "Me alegra que te sirva. Ahora dime: ¿cuál será tu Reto de hoy? Cuéntamelo aquí abajo y me sirvo otro café contigo."
+   "a": "Oraciones y pedidos de paz para dormir",
+   "respuesta": "Qué bonito hacerlo en compañía. Que descanses. Antes de apagar la luz, anota una cosa que sueltas esta noche. Hasta mañana."
+  },
+  {
+   "a": "Dudas sobre qué tomar o hacer al despertar",
+   "respuesta": "Prueba esto: un vaso de agua y luego tu café, dos días. Mira cómo te cae. Si tienes alguna condición, consúltalo con tu médico."
   }
  ],
  "fuentes": [
   {
    "origen": "viral",
-   "video_id": "mrxej6ckEKI",
-   "titulo": "Los colapsos MÁS JUSTIFICADOS de Disney Pixar parte 2",
-   "n": 89
+   "video_id": "Dpk0kXhJ17Q",
+   "titulo": "Lo que sucede en tu CUERPO cuando empiezas el día con AGUA | Nazareth Castellanos",
+   "n": 15
   },
   {
    "origen": "viral",
-   "video_id": "ZC9dPIYu4kg",
-   "titulo": "Jesús ¿Cómo puedo calmar mi mente cuando la ansiedad no me deja vivir?",
-   "n": 17
+   "video_id": "hkde1II9bPI",
+   "titulo": "SALMOS 91, 46 y 23: Duerme bajo la Sombra de Dios — Oración para la Mente Abrumada",
+   "n": 97
   },
   {
    "origen": "viral",
-   "video_id": "8KdF2wHODPo",
-   "titulo": "Así se Siente la Ansiedad | Gato con Botas 2 vs Intensamente 2",
+   "video_id": "KAGldItYIAc",
+   "titulo": "Lo Que REALMENTE Pasa en el Cementerio Cuando Todos se van Del Entierro (las familias NUNCA lo Ven)",
+   "n": 25
+  },
+  {
+   "origen": "viral",
+   "video_id": "KgAhUGJkQOY",
+   "titulo": "7 cosas que haces DESPUÉS de entrenar que frenan tu progreso",
+   "n": 15
+  },
+  {
+   "origen": "viral",
+   "video_id": "WV2NMWTiRCs",
+   "titulo": "7 Cosas que REALMENTE le Pasan a tu Cuerpo Dentro del Horno Crematorio",
+   "n": 99
+  },
+  {
+   "origen": "viral",
+   "video_id": "1dEACTwGKXc",
+   "titulo": "¿Qué pasaría si volvieras al KÍNDER con la mente de un MILITAR?",
+   "n": 97
+  },
+  {
+   "origen": "viral",
+   "video_id": "UJfVvs5HmNw",
+   "titulo": "Accidente de Avión en Florida (Learjet 60): ¿Qué Pasó con los Cuerpos?",
+   "n": 66
+  },
+  {
+   "origen": "viral",
+   "video_id": "lIBu2Kqg9NQ",
+   "titulo": "Salmos 91, 3 y 4 para Dormir en Paz - Oración de la Noche para Calmar la Ansiedad y la Mente",
+   "n": 53
+  },
+  {
+   "origen": "viral",
+   "video_id": "rbgDhhWviz0",
+   "titulo": "Los Misterios del Poder de la Mente Humana",
+   "n": 65
+  },
+  {
+   "origen": "viral",
+   "video_id": "KFvq57aZ_Rg",
+   "titulo": "Salmo 91, 51 y 32 Para Dormir Profundamente — Oración para Limpiar la Mente de Errores y Culpa",
+   "n": 33
+  },
+  {
+   "origen": "viral",
+   "video_id": "EvBp7ZwXcUg",
+   "titulo": "Qué le Pasa a tu Cuerpo la Primera Semana Dentro del Ataúd — Un Director de Tanatorio lo Explica",
+   "n": 9
+  },
+  {
+   "origen": "viral",
+   "video_id": "NrlgxZH3aYA",
+   "titulo": "SALMO 91, 121 PARA DORMIR: Dios Vela tu Sueño — Oración para Entregar tus Preocupaciones y Descansar",
+   "n": 26
+  },
+  {
+   "origen": "viral",
+   "video_id": "D_btn0xGj2k",
+   "titulo": "Salmos 91 para Sentirse Protegido — Oración para Dormir Bajo la Sombra de Dios y Calmar la Ansiedad",
+   "n": 18
+  },
+  {
+   "origen": "viral",
+   "video_id": "xIz46buo5LE",
+   "titulo": "Salmos 91 para dormir en paz — Oración de la noche para calmar la angustia y el miedo",
+   "n": 22
+  },
+  {
+   "origen": "viral",
+   "video_id": "yxEgqvnb7Pk",
+   "titulo": "¿Qué pasaría si volvieras al KÍNDER con la mente de un NEUROCIRUJANO?",
+   "n": 98
+  },
+  {
+   "origen": "viral",
+   "video_id": "GsrTOrYXRfU",
+   "titulo": "¿Qué pasaría si volvieras al KÍNDER con la mente de un VETERINARIO?",
+   "n": 98
+  },
+  {
+   "origen": "viral",
+   "video_id": "3oN6WVxMOaI",
+   "titulo": "Salmo 91 para Dormir en Paz — Oración de Madrugada para la Ansiedad y el Agotamiento Mental",
    "n": 24
+  },
+  {
+   "origen": "viral",
+   "video_id": "KKrzLx_TzXo",
+   "titulo": "9 Cosas que le Pasan a tu Cuerpo ANTES de Entrar en el Horno Crematorio y que NUNCA te Enseñan",
+   "n": 34
+  },
+  {
+   "origen": "viral",
+   "video_id": "Ei2eDdfCbFA",
+   "titulo": "Salmos 91 para Dormir en Paz — Oración Nocturna para Calmar la Ansiedad y el Miedo",
+   "n": 10
+  },
+  {
+   "origen": "viral",
+   "video_id": "DkQT2N1WRqE",
+   "titulo": "Después de 10 Años en un Ataúd, esto es lo que Queda de tu Cuerpo — Director de Tanatorio lo Explica",
+   "n": 7
   },
   {
    "origen": "propio",
