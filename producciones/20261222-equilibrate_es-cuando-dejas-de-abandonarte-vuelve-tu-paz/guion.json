@@ -1,0 +1,117 @@
+{
+ "titulo": "Cuando dejas de abandonarte, vuelve tu paz",
+ "titulos_alternativos": [
+  "Cuando te abrazas a ti, el amor cambia",
+  "Cuando sanas por dentro, vuelves a ti"
+ ],
+ "descripcion": "Hay heridas que no se ven y aun así deciden cómo amas, cómo te vinculas y cómo te tratas. Germancho te cuenta, con una taza de café en la mano, por qué el amor propio empieza por no abandonarte y cómo recuperar tu tranquilidad con un gesto pequeño. Amor propio, sanación emocional, relaciones y paz interior. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#AmorPropio",
+  "#SanacionEmocional",
+  "#PazInterior",
+  "#Equilibrate",
+  "#CafeConProposito",
+  "#ElBaristaDelSer",
+  "#Relaciones"
+ ],
+ "miniatura": {
+  "texto": "Vuelve a ti",
+  "emocion": "tristeza",
+  "objeto": "taza de café con un corazón",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Hay heridas que no se ven y aun así deciden cómo amas hoy. Quédate: esto te interesa.",
+   "emocion": "tristeza",
+   "objeto": "taza humeante",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon man lying down beside a steaming coffee cup, soft warm light",
+   "broll": "person looking out window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Yo tenía una que no quería mirar. Y la tapaba con trabajo, con pareja, con ruido. Funcionó. Hasta que dejó de funcionar.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno cerrado",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon man bored holding a closed notebook, muted colors",
+   "broll": "tired person sitting alone",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Primero, nombra el dolor. Lo que niegas no se va: se queda manejando tu vida desde el asiento de atrás.",
+   "emocion": "tristeza",
+   "objeto": "silla vacía",
+   "pose": "senalando",
+   "prompt_visual": "cartoon man pointing at an empty chair, minimal background",
+   "broll": "empty chair room",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Segundo, entiende de dónde viene. Muchos patrones en pareja son viejos aprendizajes que hoy te cuestan caro. No tienes la culpa, pero sí puedes elegir otra cosa.",
+   "emocion": "sorpresa",
+   "objeto": "escalera pequeña",
+   "pose": "escalera",
+   "prompt_visual": "cartoon man climbing a small ladder, gentle hopeful mood",
+   "broll": "couple walking apart",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Tercero, suelta la versión vieja de la historia. No para justificar a nadie, sino para dejar de cargar con eso a todas partes.",
+   "emocion": "alegria",
+   "objeto": "mochila en el suelo",
+   "pose": "cambio",
+   "prompt_visual": "cartoon man setting down a heavy backpack, relief expression",
+   "broll": "person letting go relief",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Y cuarto: la pareja es un espejo, no una solución. El amor empieza por no abandonarte. Cuando te quedas contigo, la paz vuelve sola.",
+   "emocion": "alegria",
+   "objeto": "espejo",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon man with open arms facing a mirror, warm glow",
+   "broll": "woman hugging herself sunset",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: toma tu cuaderno y escribe una sola frase que empiece con: hoy me duele que... Sin arreglarla. Solo míralo. Si sientes que pesa mucho, busca acompañamiento profesional.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "letrero",
+   "prompt_visual": "cartoon man holding a sign with a notebook and pencil drawn on it",
+   "broll": "writing in journal",
+   "segundos": 9
+  },
+  {
+   "n": 8,
+   "texto": "Cuéntame en comentarios qué escribiste. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "taza de café",
+   "pose": "saludando",
+   "prompt_visual": "cartoon man waving with a coffee cup, cheerful",
+   "broll": "coffee cup morning light",
+   "segundos": 4
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno una sola frase que empiece con «hoy me duele que...», sin corregirla ni explicarla, y léela en voz alta una vez.",
+ "ganchos_alternativos": [
+  "¿Y si lo que te cuesta en el amor no es de ahora? Hay una herida vieja que sigue decidiendo por ti. Quédate un minuto.",
+  "Dato incómodo: muchas veces no peleas con tu pareja, peleas con algo que te pasó hace años. Y nadie te lo dijo. Te lo cuento.",
+  "Hace un tiempo me di cuenta de que llevaba años tapando una herida con ruido y con trabajo. Hoy te cuento cómo dejé de hacerlo."
+ ],
+ "palabras": 173,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

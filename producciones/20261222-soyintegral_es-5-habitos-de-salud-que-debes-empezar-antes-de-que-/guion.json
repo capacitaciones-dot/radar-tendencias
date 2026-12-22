@@ -1,0 +1,108 @@
+{
+ "titulo": "5 hábitos de salud que debes empezar antes de que acabe el año",
+ "titulos_alternativos": [
+  "5 hábitos que DEBES empezar antes de diciembre (y no dejar para enero)",
+  "Antes de que acabe el año: 5 hábitos para tu cuerpo"
+ ],
+ "descripcion": "Quedan pocas semanas del año y tu cuerpo, tu sueño y tu estrés no esperan a enero. Estos 5 hábitos de salud son pequeños, caben en una taza de café y puedes empezarlos hoy. Cuerpo, mente y trabajo son un solo sistema. Si hay síntomas, consulta a un profesional. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#salud",
+  "#habitos",
+  "#bienestar",
+  "#sueño",
+  "#estres",
+  "#bienestarlaboral",
+  "#cafeconproposito",
+  "#germancho"
+ ],
+ "miniatura": {
+  "texto": "5 ANTES DE DICIEMBRE",
+  "emocion": "sorpresa",
+  "objeto": "taza de café humeante junto a un calendario con los días tachados",
+  "pose": "letrero"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Se acaba el año y tu cuerpo no se enteró. Quedan pocas semanas para llegar a diciembre distinto. No es para asustarte: es para adelantarte. Te traigo cinco hábitos.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con días tachados",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character jumping in surprise next to a calendar with crossed-out days",
+   "broll": "calendar pages flipping",
+   "segundos": 9
+  },
+  {
+   "n": 2,
+   "texto": "Uno: duerme a la misma hora. No la cantidad perfecta, la hora fija. Tu cuerpo ama la rutina más que el domingo de maratón de sueño.",
+   "emocion": "alegria",
+   "objeto": "reloj despertador",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at an alarm clock on a nightstand",
+   "broll": "person sleeping bedroom",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Dos: toma agua antes del café. Un vaso al despertar. Es un gesto pequeño que le dice a tu cuerpo: empezamos el día contigo.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua junto a una taza",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character sitting with a glass of water beside a coffee cup",
+   "broll": "pouring glass of water",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Tres: levántate cada hora de trabajo. Dos minutos, no más. Estira, camina al fondo del pasillo y vuelve. Tu espalda te lo va a agradecer.",
+   "emocion": "alegria",
+   "objeto": "silla de oficina",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character stretching next to an office chair",
+   "broll": "office worker stretching",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Cuatro: respira antes de contestar ese mensaje que te enciende. Tres respiraciones lentas. Tu estrés baja un escalón, y tú decides mejor.",
+   "emocion": "tristeza",
+   "objeto": "celular con mensaje",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character calmly breathing while holding a phone",
+   "broll": "person deep breathing",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Cinco: apaga las pantallas treinta minutos antes de dormir. Cambia el celular por un cuaderno. Escribe una sola cosa que sí salió bien hoy.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "cambio",
+   "prompt_visual": "cartoon character swapping a phone for a notebook and pencil",
+   "broll": "writing in notebook",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: elige solo uno de los cinco y hazlo en menos de cinco minutos. Toma un vaso de agua ahora mismo y cuéntame en comentarios cuál elegiste. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "taza de café y un vaso de agua",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character with open arms next to a coffee cup and a glass of water",
+   "broll": "drinking water morning",
+   "segundos": 10
+  }
+ ],
+ "reto_de_hoy": "Elige uno de los cinco hábitos, tómate un vaso de agua ahora mismo y escribe en comentarios cuál vas a empezar.",
+ "ganchos_alternativos": [
+  "¿Cuántas semanas le quedan a tu año? Pocas. Y tu cuerpo todavía no sabe que existe diciembre. No te asustes: adelántate. Te doy cinco hábitos.",
+  "Dicen que enero es para empezar. Mentira cómoda: tu cuerpo no espera al calendario. Quedan pocas semanas y hay cinco hábitos que puedes arrancar hoy mismo.",
+  "El año pasado dejé todo para enero. Llegué a febrero igual de cansado y con la misma excusa. Esta vez empecé antes de diciembre, y te cuento cómo, con cinco hábitos."
+ ],
+ "palabras": 184,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
