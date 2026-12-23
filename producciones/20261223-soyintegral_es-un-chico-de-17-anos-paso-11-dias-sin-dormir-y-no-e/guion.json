@@ -1,0 +1,99 @@
+{
+ "titulo": "Un chico de 17 años pasó 11 días sin dormir y no enloqueció",
+ "titulos_alternativos": [
+  "Un estudiante de 17 años dejó de dormir 11 días a propósito",
+  "Un científico vigiló a un joven que no durmió en 11 días"
+ ],
+ "descripcion": "Entre diciembre de 1963 y enero de 1964, Randy Gardner, de 17 años, aguantó 264 horas sin dormir por un proyecto de feria de ciencias, con un investigador de Stanford mirando de cerca. Muchos esperaban un colapso mental. Lo que pasó al final sorprendió. Fuente: William Dement, The Promise of Sleep (1999); Stanford Medicine. ¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#salud",
+  "#sueño",
+  "#descanso",
+  "#bienestar"
+ ],
+ "miniatura": {
+  "texto": "11 DÍAS SIN DORMIR",
+  "emocion": "sorpresa",
+  "objeto": "taza de café y reloj despertador",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Un chico de 17 años pasó once días sin dormir. Y los científicos miraban.",
+   "emocion": "sorpresa",
+   "objeto": "reloj despertador",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise next to a giant alarm clock at night",
+   "broll": "alarm clock night",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que entre diciembre de 1963 y enero de 1964, en San Diego, California, un estudiante llamado Randy Gardner tuvo una idea para su feria de ciencias: no dormir. Nada. Para ver qué pasaba.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista waving, holding a notebook, 1960s San Diego high school science fair background",
+   "broll": "1960s science fair",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Sus amigos Bruce McAllister y Joe Marciano se turnaron para mantenerlo despierto. Y pronto se sumó el investigador del sueño William Dement, de Stanford, para observarlo de cerca.",
+   "emocion": "expectativa",
+   "objeto": "taza de café",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at three figures around a teenager in a 1960s bedroom, coffee cups on a table",
+   "broll": "1960s sleep laboratory",
+   "segundos": 15
+  },
+  {
+   "n": 4,
+   "texto": "Pasaron los días y Randy empezó a fallar. Se le iba la memoria, no podía concentrarse, el humor se le torcía. Aguantó 264 horas, unos once días. Muchos esperaban que su mente se rompiera de verdad.",
+   "emocion": "tensión",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a long staircase of clock numbers, tired expression, dim night light",
+   "broll": "sleepless night bed",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Pero no hubo colapso. Al terminar, Randy durmió unas 14 horas y 40 minutos. Y después volvió a un ritmo normal. No tuvo que devolver cada hora perdida, una por una.",
+   "emocion": "asombro",
+   "objeto": "cama",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with arms wide open beside a cozy bed with soft morning light",
+   "broll": "person sleeping peacefully",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Ojo: el propio Dement desaconsejó repetirlo. El sueño no es una deuda que se paga hora por hora, pero tampoco es para ponerlo a prueba. Si duermes mal seguido, habla con un profesional. ¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "letrero",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign with a question mark, a warm cup of coffee and a moon in the background",
+   "broll": "sleeping at night",
+   "segundos": 14
+  }
+ ],
+ "pregunta_final": "¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo.",
+ "reto_de_hoy": "¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo.",
+ "ganchos_alternativos": [
+  "Once días sin dormir. Un adolescente. Y un científico de Stanford tomando notas.",
+  "Cuentan que un chico de 17 años apagó el sueño por completo durante 264 horas.",
+  "¿Qué le pasa a tu mente si no duermes once días? En 1963, alguien lo comprobó."
+ ],
+ "palabras": 194,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-unestudiantepaso11diassi",
+ "visual": "broll"
+}

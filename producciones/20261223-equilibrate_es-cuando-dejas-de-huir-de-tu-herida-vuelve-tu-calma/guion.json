@@ -1,0 +1,108 @@
+{
+ "titulo": "Cuando dejas de huir de tu herida, vuelve tu calma",
+ "titulos_alternativos": [
+  "Tu paz no se fue: la dejaste de escuchar",
+  "Sana lo que duele y vuelve a ti"
+ ],
+ "descripcion": "Esa calma que sientes perdida no se fue: quizá solo está esperando a que dejes de huir de lo que duele. Germancho te cuenta, con un café en la mano, por qué el amor empieza por no abandonarte y cómo mirar tus heridas emocionales sin juzgarte. Un video corto sobre amor propio, bienestar emocional y vínculos. Si te sirvió, haz el reto de hoy y cuéntalo en los comentarios.",
+ "hashtags": [
+  "#amorpropio",
+  "#sanarheridas",
+  "#pazinterior",
+  "#bienestaremocional",
+  "#germancho",
+  "#equilibrate",
+  "#reto",
+  "#vinculos"
+ ],
+ "miniatura": {
+  "texto": "Vuelve tu calma",
+  "emocion": "tristeza",
+  "objeto": "taza de café",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Tu calma no se fue a ningún lado. La dejaste sola con lo que te dolía.",
+   "emocion": "tristeza",
+   "objeto": "taza de café vacía",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon character lying down next to an empty coffee cup, soft warm light",
+   "broll": "person alone window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Todos cargamos una herida vieja: un rechazo, un silencio, un «no eres suficiente». Y lo curioso es que se nos nota en cómo amamos hoy.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno cerrado",
+   "pose": "agachado",
+   "prompt_visual": "character crouching holding a closed notebook, muted tones",
+   "broll": "old photo hands",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Primero, nómbrala. No la niegues ni la juzgues. Lo que no se nombra se queda mandando desde la sombra.",
+   "emocion": "calma",
+   "objeto": "cuaderno y lápiz",
+   "pose": "senalando",
+   "prompt_visual": "character pointing at a notebook with a pencil, warm kitchen table",
+   "broll": "writing in journal",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Segundo, conecta los puntos. Esa reacción que te sale con tu pareja o tu familia quizá no es de hoy. Es un eco. Entenderlo no es justificarte: es darte sentido.",
+   "emocion": "sorpresa",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "character climbing a small staircase of memories, soft glow",
+   "broll": "couple talking sunset",
+   "segundos": 11
+  },
+  {
+   "n": 5,
+   "texto": "Tercero, suelta de a poquito. Perdonar no es decir que estuvo bien; es dejar de cargar la taza caliente con la mano abierta.",
+   "emocion": "calma",
+   "objeto": "taza humeante",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "character with open arms releasing a steaming cup, gentle light",
+   "broll": "hands releasing light",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Y cuarto, sostén el cambio con gestos pequeños: respirar, parar, hablarte bonito. Ojo: si duele mucho, un terapeuta es buena compañía en este camino.",
+   "emocion": "alegria",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "character sitting on a stool with several coffee cups, smiling softly",
+   "broll": "deep breath calm",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: pon la mano en el pecho, respira tres veces y escribe en tu cuaderno una sola frase: «Hoy me elijo». Cuéntame en comentarios cómo te sentiste. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno",
+   "pose": "letrero",
+   "prompt_visual": "character holding a sign that reads Reto de hoy, notebook beside, cheerful",
+   "broll": "hand on heart",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Pon una mano en el pecho, respira tres veces y escribe en tu cuaderno una sola frase: «Hoy me elijo».",
+ "ganchos_alternativos": [
+  "¿Y si lo que llamas «perder la calma» es solo que dejaste de escucharte? Quédate un minuto y miramos cómo volver.",
+  "Dicen que el tiempo lo cura todo. Mentira: el tiempo solo tapa. Lo que sana es mirar la herida, sin juzgarte.",
+  "Hace años fingí que no me dolía. Me sonreía en las fotos y me abandonaba por dentro. Así fue como empecé a recuperar mi calma."
+ ],
+ "palabras": 171,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

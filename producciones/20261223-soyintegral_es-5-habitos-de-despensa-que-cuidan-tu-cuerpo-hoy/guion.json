@@ -1,0 +1,117 @@
+{
+ "titulo": "5 hábitos de despensa que cuidan tu cuerpo hoy",
+ "titulos_alternativos": [
+  "Tu despensa también es salud (haz esto hoy)",
+  "4 alimentos que conviene tener antes de fin de mes"
+ ],
+ "descripcion": "Tu despensa puede cuidar tu energía, tu sueño y tu estrés sin gastar de más. Germancho te cuenta cinco hábitos simples para comer mejor, planear compras y no vivir a las carreras. Si tienes síntomas o una condición de salud, consulta a un profesional. Haz el reto de hoy y cuéntame en comentarios qué anotaste.",
+ "hashtags": [
+  "#SoyIntegral",
+  "#Germancho",
+  "#Despensa",
+  "#HabitosSaludables",
+  "#Bienestar",
+  "#RetoDeHoy",
+  "#CafeConProposito"
+ ],
+ "miniatura": {
+  "texto": "TU DESPENSA",
+  "emocion": "sorpresa",
+  "objeto": "estante de despensa con cuaderno y taza",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Se acaba el mes y tu despensa dice más de tu salud de lo que crees. Tranquilo, no es para asustarte: es para adelantarte.",
+   "emocion": "sorpresa",
+   "objeto": "estante de despensa",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character jumping with surprise in front of a kitchen pantry shelf",
+   "broll": "kitchen pantry shelf",
+   "segundos": 9
+  },
+  {
+   "n": 2,
+   "texto": "Cuando no sabes qué hay en casa, terminas comiendo lo primero que aparece. Y casi siempre lo primero que aparece no es lo mejor para tu cuerpo.",
+   "emocion": "tristeza",
+   "objeto": "plato de comida rápida",
+   "pose": "aburrido",
+   "prompt_visual": "bored cartoon character looking at a fast food box on a table",
+   "broll": "fast food takeout",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Hábito uno: revisa tu despensa con un cuaderno en la mano. Anota lo que tienes y lo que falta. Menos improvisar, menos estrés a la hora de comer.",
+   "emocion": "alegria",
+   "objeto": "cuaderno",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a notebook next to pantry shelves",
+   "broll": "writing grocery list",
+   "segundos": 10
+  },
+  {
+   "n": 4,
+   "texto": "Hábito dos: ten una base sencilla. Arroz, frijol, avena, un enlatado y algo de fruta. Comida simple que te saca de apuros sin gastar de más.",
+   "emocion": "alegria",
+   "objeto": "arroz y frijol",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character with open arms beside bowls of rice and beans",
+   "broll": "rice beans pantry",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Hábito tres: ten agua lista en casa. Beber agua durante el día ayuda a tu energía. Es lo más básico y casi nadie lo planea.",
+   "emocion": "alegria",
+   "objeto": "jarra de agua",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching to pick up a water jug",
+   "broll": "pouring glass water",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Hábito cuatro: compra con calma, no con prisa. Un estómago vacío en el supermercado compra de todo menos tranquilidad.",
+   "emocion": "ira",
+   "objeto": "carrito de supermercado",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign next to a shopping cart",
+   "broll": "shopping cart supermarket",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Hábito cinco: un café y cinco minutos para decidir tus comidas de la semana. Ordenar la cocina también ordena la cabeza.",
+   "emocion": "alegria",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character sitting on a stool with coffee cups on a table",
+   "broll": "coffee cup morning",
+   "segundos": 9
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: abre tu despensa y anota tres cosas que ya tienes y tres que te faltan. Cinco minutos. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y taza",
+   "pose": "saludando",
+   "prompt_visual": "cartoon character waving next to a notebook and a coffee cup",
+   "broll": "open kitchen cabinet",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Abre tu despensa y anota en un cuaderno tres cosas que tienes y tres que te faltan.",
+ "ganchos_alternativos": [
+  "¿Sabes qué hay realmente en tu despensa ahora mismo? Si dudaste, este video es para ti, y solo toma cinco minutos.",
+  "Dato curioso: tu cuerpo no solo se cuida en el gimnasio, también se cuida en tu cocina. Y empieza por mirar lo que ya tienes.",
+  "Hace poco abrí mi despensa y me di cuenta de que llevaba semanas comiendo lo primero que veía. Ahí entendí que algo había que cambiar."
+ ],
+ "palabras": 195,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
