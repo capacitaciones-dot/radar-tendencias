@@ -1,0 +1,117 @@
+{
+ "titulo": "Sana lo que duele y vuelve tu paz",
+ "titulos_alternativos": [
+  "Cuando sanas, tu paz vuelve a casa",
+  "Esa inquietud tiene un origen. Míralo"
+ ],
+ "descripcion": "Esa inquietud que no sabes de dónde viene puede tener una historia. Hoy, con una taza de café en la mano, Germancho te cuenta cómo mirar tus heridas emocionales con calma, sin culpa y sin prisa. Sanación emocional, paz interior y amor propio en menos de un minuto. No sustituye a un profesional, pero es un buen primer paso. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#sanacionemocional",
+  "#pazinterior",
+  "#amorpropio",
+  "#heridasemocionales",
+  "#bienestaremocional",
+  "#equilibrate",
+  "#retodehoy"
+ ],
+ "miniatura": {
+  "texto": "RECUPERA TU PAZ",
+  "emocion": "tristeza",
+  "objeto": "taza humeante con un corazón",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Esa inquietud que cargas sin saber por qué no es tu carácter. Es una herida que nadie te enseñó a mirar.",
+   "emocion": "tristeza",
+   "objeto": "taza de café humeante",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "gentle cartoon character with open arms, steaming cup in front, soft warm light",
+   "broll": "woman sitting quietly window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "A veces explotas por algo mínimo. O repites el mismo tipo de vínculo, una y otra vez. No es casualidad: es un patrón.",
+   "emocion": "sorpresa",
+   "objeto": "cuaderno con una flecha circular",
+   "pose": "senalando",
+   "prompt_visual": "character pointing at a notebook with a looping arrow, simple line art",
+   "broll": "person frustrated at home",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Primer paso: reconocerlo. Ponle nombre a lo que sientes, sin juzgarte. Lo que no se nombra, manda desde la sombra.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno abierto y lápiz",
+   "pose": "agachado",
+   "prompt_visual": "character crouching writing in an open notebook, calm mood, minimal background",
+   "broll": "hand writing in journal",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Segundo paso: entender de dónde viene. Comprender no es justificar a nadie. Es dejar de culparte por cómo aprendiste a protegerte.",
+   "emocion": "alegria",
+   "objeto": "escalera pequeña hacia una luz",
+   "pose": "escalera",
+   "prompt_visual": "character climbing a small ladder toward a soft glowing light, gentle illustration",
+   "broll": "sunrise through window",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Esas heridas también se meten en tu pareja y en tu familia: el miedo a que te dejen, o a poner límites. Eso se puede aprender a mirar.",
+   "emocion": "miedo",
+   "objeto": "dos tazas separadas por una grieta",
+   "pose": "butaco_tazas",
+   "prompt_visual": "character on a stool between two cups with a small crack between them, soft tones",
+   "broll": "couple talking at table",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Y sanar se siente simple: respiras más hondo, te hablas con ternura y los vínculos pesan menos. Si duele mucho, un profesional es un gran aliado.",
+   "emocion": "alegria",
+   "objeto": "corazón pequeño entre las manos",
+   "pose": "cambio",
+   "prompt_visual": "character holding a small heart with both hands, relieved smile, warm colors",
+   "broll": "person breathing deeply outdoors",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: pon una mano en el pecho, respira tres veces y escribe en una línea qué herida te pide atención. Nada más.",
+   "emocion": "alegria",
+   "objeto": "mano en el pecho y una taza",
+   "pose": "letrero",
+   "prompt_visual": "character holding a sign, hand on chest, cup beside, encouraging mood",
+   "broll": "hand on chest calm",
+   "segundos": 7
+  },
+  {
+   "n": 8,
+   "texto": "Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "taza con campana de notificación",
+   "pose": "saludando",
+   "prompt_visual": "character waving goodbye, cup with a small bell icon, bright friendly ending",
+   "broll": "coffee cup morning light",
+   "segundos": 3
+  }
+ ],
+ "reto_de_hoy": "Mano en el pecho, tres respiraciones lentas y una línea en tu cuaderno: ¿qué herida me pide atención hoy?",
+ "ganchos_alternativos": [
+  "¿Y si esa inquietud que sientes sin razón no fuera tuya, sino una herida vieja que sigue esperando que la mires?",
+  "Dicen que el tiempo lo cura todo. Falso: el tiempo solo tapa. Lo que no miras sigue ahí, quitándote la paz.",
+  "Yo pasé años pensando que algo andaba mal conmigo. No era eso: era una herida que nunca me atreví a mirar."
+ ],
+ "palabras": 168,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

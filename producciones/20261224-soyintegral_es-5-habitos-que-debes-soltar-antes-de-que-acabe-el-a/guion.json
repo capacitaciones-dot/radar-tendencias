@@ -1,0 +1,117 @@
+{
+ "titulo": "5 hábitos que DEBES soltar antes de que acabe el año",
+ "titulos_alternativos": [
+  "5 cosas que tu cuerpo te pide antes de que cierre el año",
+  "Antes de que termine el año: 5 hábitos que sí puedes ajustar"
+ ],
+ "descripcion": "5 hábitos de salud para ajustar antes de que acabe el año: sueño, estrés, cuerpo y bienestar en el trabajo. Sin miedo, solo con previsión y un reto pequeño. Cuerpo, mente y trabajo son un solo sistema. Si hay síntomas, consulta a un profesional. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#saludintegral",
+  "#habitossaludables",
+  "#bienestar",
+  "#sueño",
+  "#estres",
+  "#cafeconproposito",
+  "#retodehoy"
+ ],
+ "miniatura": {
+  "texto": "5 HÁBITOS YA",
+  "emocion": "sorpresa",
+  "objeto": "taza de café junto a un calendario de diciembre",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "El año se acaba. Tu cuerpo lleva meses avisándote y tú le sigues dando snooze.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con hojas cayendo",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a calendar with falling pages, warm cafe tones",
+   "broll": "calendar pages flipping",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Tranquilo, esto no es para asustarte. Es para que te adelantes, antes de que diciembre te pase por encima.",
+   "emocion": "alegria",
+   "objeto": "taza humeante",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with open arms holding a steaming cup, calm mood",
+   "broll": "steaming coffee cup",
+   "segundos": 7
+  },
+  {
+   "n": 3,
+   "texto": "Uno: tu sueño. Dormir con el celular en la mano no es descansar. Déjalo cargando lejos de la cama.",
+   "emocion": "tristeza",
+   "objeto": "cama con celular",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon character lying tired in bed with phone glowing, night scene",
+   "broll": "person phone bed night",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Dos: tus pausas. Trabajar ocho horas sin levantarte te pasa factura. Párate, estírate, respira. Dos minutos bastan.",
+   "emocion": "aburrido",
+   "objeto": "silla de oficina",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon worker slumped at desk, then stretching, office setting",
+   "broll": "office stretching break",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Tres: tu estrés. No lo guardes en el pecho. Anótalo en un cuaderno: lo que no se nombra, pesa el doble.",
+   "emocion": "miedo",
+   "objeto": "cuaderno y lápiz",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching writing in a notebook, soft light",
+   "broll": "writing in notebook",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Cuatro: tu cuerpo se mueve o se oxida. Diez minutos caminando cuentan. Cinco: tu comida. Un plato de verdad antes que otra dosis de cafeína.",
+   "emocion": "alegria",
+   "objeto": "zapatos y escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a short staircase, sneakers, sunny morning",
+   "broll": "walking morning city",
+   "segundos": 11
+  },
+  {
+   "n": 7,
+   "texto": "Si algo te duele hace semanas, no lo aguantes: consulta a un profesional. Esto no reemplaza al médico.",
+   "emocion": "tristeza",
+   "objeto": "taza sobre la mesa",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign with a cross symbol, gentle expression",
+   "broll": "doctor consultation talking",
+   "segundos": 7
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: elige UN hábito y hazlo antes de dormir. Cuéntame cuál en comentarios. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "taza con un check",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista waving with a cup and a green check mark, bright cafe",
+   "broll": "coffee cup morning",
+   "segundos": 8
+  }
+ ],
+ "reto_de_hoy": "Elige un solo hábito de la lista y haz la versión mínima antes de dormir: celular lejos de la cama, dos minutos de estiramiento o tres líneas en tu cuaderno sobre lo que te pesa hoy. Luego cuéntalo en comentarios.",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que dormiste bien de verdad? Porque el año se acaba y tu cuerpo lleva meses pidiéndote lo mismo.",
+  "Dato incómodo: casi todos llegamos a diciembre más cansados que en enero, y no es por falta de ganas. Es por cinco hábitos que ya puedes ajustar.",
+  "El año pasado llegué a diciembre sin voz, sin sueño y con tres cafés encima. Mi cuerpo me avisó meses antes. Esta vez te cuento cómo escucharlo."
+ ],
+ "palabras": 154,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
