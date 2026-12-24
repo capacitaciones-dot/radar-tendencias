@@ -1,171 +1,152 @@
 {
  "perfil": "soyintegral_es",
  "canal": "Soy Integral · Salud",
- "generado": "2026-12-21T09:23:46",
+ "generado": "2026-12-24T09:10:45",
  "videos_leidos": 21,
- "comentarios_leidos": 911,
+ "comentarios_leidos": 1017,
  "temas": [
   {
-   "tema": "Poder de la mente: vivencias raras (placebo, pensar y que ocurra)",
+   "tema": "Qué tomar cada día para la memoria (cacao, café, té)",
+   "menciones": 45,
+   "cita": "Tengo 90 años y tomo café y como chocolate amargo, duermo muy bien, tengo buena memoria",
+   "origen": "viral",
+   "titulo": "Tu taza de la mañana y tu memoria",
+   "gancho": "Todos juran que su taza favorita les cuida la cabeza. Mira qué sí y qué no.",
+   "reto": "Mañana prepara tu taza y anota en el cuaderno cómo te sientes después.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Ayuno, comer temprano y grasa abdominal",
+   "menciones": 22,
+   "cita": "El tema es, que haces cuando tus horarios laborales no te dan para esos ajustes",
+   "origen": "viral",
+   "titulo": "Cenar temprano: ¿y si trabajas de noche?",
+   "gancho": "Cenar a las 6 suena lindo, pero tu turno no lo permite. Hay plan B.",
+   "reto": "Hoy camina 10 minutos después de tu comida principal, a la hora que sea.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Desconfianza ante «revelaciones» de Premios Nobel y clickbait",
+   "menciones": 10,
+   "cita": "Existe una evidente contradicción entre el título del video y su descripción",
+   "origen": "viral",
+   "titulo": "Nobel dijo X: lo que sí dijo (sin humo)",
+   "gancho": "Te prometen un secreto Nobel. Yo te cuento lo que de verdad se sabe, al grano.",
+   "reto": "Antes de compartir un consejo de salud, busca quién lo dijo y dónde.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Dieta y evidencia en conflicto (carbohidratos, grasas, insulina)",
+   "menciones": 8,
+   "cita": "Paradójico que proponga reducir las grasas animales y dieta basada en carbohidratos",
+   "origen": "viral",
+   "titulo": "Cada experto dice algo distinto, ¿a quién creo?",
+   "gancho": "Uno dice grasa, otro carbos. Cómo elegir sin volverte loco.",
+   "reto": "Elige UN hábito de comida y sosténlo 7 días antes de cambiarlo.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Recuperar fuerza y músculo después de los 50-60",
+   "menciones": 10,
+   "cita": "No hay otra que entrenar ejercicio de fuerza y sufrir.",
+   "origen": "viral",
+   "titulo": "Fuerza a los 60: empieza con 3 minutos",
+   "gancho": "No necesitas gimnasio para empezar a cuidar tus piernas hoy.",
+   "reto": "Haz 5 sentadillas lentas apoyado en una silla y cuéntame cómo te fue.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Dormir mal y rutinas de sueño",
+   "menciones": 10,
+   "cita": "Gracias por la info científica. Tengo 75 años. Saludos desde Buenos Aires",
+   "origen": "viral",
+   "titulo": "Duermes mal: tu taza de la tarde importa",
+   "gancho": "El sueño no se arregla por la noche, se prepara desde la tarde.",
+   "reto": "Hoy apaga las pantallas 30 minutos antes de dormir.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Poder de la mente: placebo, imaginar, meditar",
    "menciones": 14,
-   "cita": "me pasó algo similar al efecto placebo junto a unos amigos",
+   "cita": "Meditar y la hipnosis esta infravaloradisimo",
    "origen": "viral",
-   "titulo": "Tu mente también te engaña (a tu favor)",
-   "gancho": "Tres amigos creyeron estar borrachos sin una gota de alcohol. Tu mente hace lo mismo con tu día.",
-   "reto": "Hoy, antes de tu primer café, di en voz alta una expectativa realista y buena para tu día. Anota si cambió algo.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Meditar, respirar y calmar ansiedad o sobrepensamiento",
-   "menciones": 6,
-   "cita": "decidí parar y enfocarme en la respiración; en 24 horas hubo un cambio",
-   "origen": "viral",
-   "titulo": "Pausa de 3 minutos para una mente ruidosa",
-   "gancho": "Tu mente va a mil como cafetera sin pausa. Hoy le apagas el fuego tres minutos.",
-   "reto": "Pon un timer de 3 minutos, siéntate con tu taza y solo cuenta tus respiraciones. Comenta cuántas lograste.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Estrés agudo: tiempo en cámara lenta, parálisis del sueño, deja vu",
-   "menciones": 6,
-   "cita": "sentía que caminaba en cámara lenta y escuchaba a las personas lejos",
-   "origen": "viral",
-   "titulo": "¿Por qué el tiempo se frena cuando te asustas?",
-   "gancho": "Tu cuerpo tiene un modo de emergencia y a veces se activa sin avisarte. Aquí va cómo bajarle.",
-   "reto": "Haz 4 respiraciones lentas, exhalando más largo que al inhalar. Si lo vives seguido, consúltalo con un profesional.",
-   "formato": "largo",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Rutina de agua en ayunas y café (qué tomar al despertar)",
-   "menciones": 5,
-   "cita": "dejo una botella de agua en la mesilla y me la bebo entera al despertar",
-   "origen": "viral",
-   "titulo": "Agua primero, café después: ¿sí o no?",
-   "gancho": "Antes de tu taza hay un vaso. Dos minutos que le cambian el tono a tu mañana.",
-   "reto": "Mañana deja un vaso de agua junto a tu cama y tómalo antes del café. Cuéntame cómo te sentiste.",
+   "titulo": "La mente sí influye (y esto es lo que se sabe)",
+   "gancho": "Placebo, respiración y atención: lo que tu cabeza puede y no puede hacer.",
+   "reto": "Siéntate 2 minutos, respira lento y anota qué pasó por tu mente.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Constancia vs. consejos contradictorios en entrenamiento",
-   "menciones": 3,
-   "cita": "no vean tanto youtube porque uno dice una cosa y otro dice otra",
+   "tema": "Ansiedad, sobrepensar y calmar la cabeza",
+   "menciones": 4,
+   "cita": "sufria de ansiedad, miedo, sobrepensamiento... me acoste y deje que mi mente se enfocara en la respiracion",
    "origen": "viral",
-   "titulo": "Deja de cambiar de plan cada semana",
-   "gancho": "Tu problema no es el plan: son los siete que probaste esta semana. Escoge uno y quédate.",
-   "reto": "Escribe en tu cuaderno UN solo hábito de movimiento para 7 días y tácheselo cada noche.",
+   "titulo": "Sobrepensar: la salida de 2 minutos",
+   "gancho": "Tu mente corre a mil. Aquí un freno pequeño y real.",
+   "reto": "Cuenta 10 respiraciones lentas ahora mismo, sin hacer nada más.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Ejercicio y salud con poco tiempo y cansancio (60+)",
+   "menciones": 8,
+   "cita": "llego a limpiar y cocinar... ya estoy muy cansada tengo 60 años",
+   "origen": "viral",
+   "titulo": "Cansado todo el día: movimiento de 5 minutos",
+   "gancho": "Si ya trabajas parado todo el día, no necesitas más: necesitas mejor.",
+   "reto": "Camina 5 minutos después de cenar, sin celular.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Rezar y entregar cargas para dormir en paz (oración nocturna)",
+   "tema": "Qué comer y tomar para el cerebro (arándanos, frutos secos, romero)",
    "menciones": 14,
-   "cita": "Señor, quita todo dolor y deja que yo duerma tranquila",
+   "cita": "El te de romero es bueno para la memoria, la sopa de cabeza de pescado tambien.",
    "origen": "viral",
-   "titulo": "Cómo soltar el día antes de dormir",
-   "gancho": "Te acuestas y la mente repasa todo lo pendiente. Hoy le damos un lugar donde dejarlo.",
-   "reto": "Anota 3 cosas que te pesan, cierra el cuaderno y di: «hasta mañana». Apaga la luz.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Duelo, pérdida y miedo a la muerte (cremación, seres queridos)",
-   "menciones": 30,
-   "cita": "nunca olvidaré ese triste día, descansa en paz mamita, te amo",
-   "origen": "viral",
-   "titulo": "Cuando extrañas a alguien que ya no está",
-   "gancho": "El duelo no se supera, se carga distinto. Y hoy puedes hacerlo un poco más liviano.",
-   "reto": "Escribe en tu cuaderno una frase para esa persona que no alcanzaste a decir. Si el dolor te desborda, busca acompañamiento profesional.",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Personas mayores asustadas por videos sobre muerte",
-   "menciones": 3,
-   "cita": "Los viejos nos asustamos porque ya estamos pensando en la muerte",
-   "origen": "viral",
-   "titulo": "Pensar en la muerte sin que te quite el sueño",
-   "gancho": "Pensar en el final no es morboso; es humano. Lo malo es hacerlo a las 3 a. m. sin tu taza.",
-   "reto": "Hoy habla con alguien de confianza sobre lo que sientes o deseas. Con eso ya soltaste peso.",
-   "formato": "largo",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Fragilidad de la vida y accidentes: dar gracias y hacer ya lo importante",
-   "menciones": 6,
-   "cita": "hoy estamos vivos, y en cuestión de minutos nos deshacemos como la neblina",
-   "origen": "viral",
-   "titulo": "Si hoy fuera tu último café, ¿qué harías?",
-   "gancho": "No hace falta una tragedia para recordar que el tiempo es corto. Un mensaje hoy vale más que mil mañanas.",
-   "reto": "Escríbele ahora a alguien que quieres tres líneas de agradecimiento. Menos de 5 minutos.",
+   "titulo": "Tu cerebro y 3 alimentos del súper",
+   "gancho": "No es magia: es lo que ya puedes poner en tu mesa esta semana.",
+   "reto": "Suma un puñado de nueces o frutos rojos a tu desayuno de mañana.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Pedir que Germancho haga la historia de una profesión o mente concreta",
-   "menciones": 35,
-   "cita": "¿Qué pasaría si volvieras al kínder con la mente de un psicólogo?",
-   "origen": "viral",
-   "titulo": "Y si volvieras al kínder con mente de barista",
-   "gancho": "Un niño de seis años con la calma de quien prepara café mil veces: ¿qué cambia en su salón?",
-   "reto": "Piensa qué haría tu versión de 6 años con lo que sabes hoy y anótalo en tu cuaderno.",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Ansiedad, sobreimaginación y control mental (quién controla a quién)",
+   "tema": "Videos que dan vueltas, manipulan y no van al punto",
    "menciones": 5,
-   "cita": "La mente es poderosa, pero más quien puede controlar la mente",
+   "cita": "me jode lo de «y te lo digo al final» esa manipulación no la soporto",
    "origen": "viral",
-   "titulo": "Tu mente no manda: tú le pones taza",
-   "gancho": "Piensas 6.000 cosas al día y no escogiste ninguna. Hoy escoges una.",
-   "reto": "Cuando aparezca un pensamiento pesado, dile en voz baja: «te escuché». Y vuelve a tu respiración.",
+   "titulo": "Salud sin rodeos: lo útil en 30 segundos",
+   "gancho": "Aquí no te hago esperar: la respuesta va primero.",
+   "reto": "Elige un consejo de salud que viste hoy y ponlo en práctica en 5 minutos.",
    "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Visión, vida espiritual y experiencias que otros no entienden",
-   "menciones": 5,
-   "cita": "yo veo cosas que los demás no ven y no estoy loca",
-   "origen": "viral",
-   "titulo": "Lo que vives y no sabes explicar",
-   "gancho": "No todo lo que sientes necesita permiso ni diagnóstico ajeno para ser tuyo.",
-   "reto": "Escribe en tu cuaderno una experiencia que te marcó, sin juzgarla. Si te inquieta o afecta tu día, consúltalo con un profesional.",
-   "formato": "largo",
    "urgencia": "baja"
   }
  ],
  "objeciones_a_la_oferta": [
-  "Es mejor no saber nada para ser feliz (ignorancia como alivio)",
-  "Hay demasiados consejos contradictorios y no sé a quién creerle",
-  "La meditación no es para todos, es para quien no tiene apego",
-  "Ya hago lo mío y me va bien: no necesito cambiar la rutina",
-  "No sé si lo que vivo es real, místico o un problema mental",
-  "Pensar en el dolor o la muerte me da miedo y prefiero evitarlo"
+  "No tengo tiempo: mis horarios de trabajo no me dejan cenar temprano ni hacer ejercicio",
+  "No sé a quién creerle: cada experto dice algo distinto",
+  "Desconfío de los títulos exagerados y de que dejen la respuesta para el final",
+  "Estoy muy cansado/a al terminar el día para hacer algo más",
+  "Mi cuerpo o condición (vesícula, tiroides, diabetes) es distinta: ¿me sirve esto?",
+  "Quiero algo puntual y organizado, no tantos rodeos"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Experiencias de mente-cuerpo (placebo, cámara lenta, parálisis del sueño)",
-   "respuesta": "Gracias por contarlo. Tu mente cuida de ti de formas raras. Si se repite o te inquieta, cuéntaselo a un profesional. Reto: 4 respiraciones lentas."
+   "a": "Y si mis horarios no me dejan cenar temprano o hacer ejercicio",
+   "respuesta": "Tu turno no se cambia, pero tu pequeño paso sí cabe. Elige 5 minutos de caminata después de comer, a la hora que sea. Esa es tu escalera."
   },
   {
-   "a": "Mensajes de duelo por un ser querido",
-   "respuesta": "Siento mucho tu pérdida. Tu cariño sigue acá, en cómo la recuerdas. Hoy escríbele una línea en tu cuaderno. No estás solo."
+   "a": "Cada experto dice algo distinto, ¿a quién le creo?",
+   "respuesta": "Quédate con lo simple que se repite: moverte, dormir, comer natural. Prueba un hábito 7 días y mira tu taza. Si tienes una condición, pregúntale a tu médico."
   },
   {
-   "a": "Peticiones de historias con otra mente o profesión",
-   "respuesta": "¡Anotada! Ese tipo de ideas nos encantan. Cuéntame qué cambiarías tú de tu propio kínder y la sumo al cuaderno."
-  },
-  {
-   "a": "Oraciones y pedidos de paz para dormir",
-   "respuesta": "Qué bonito hacerlo en compañía. Que descanses. Antes de apagar la luz, anota una cosa que sueltas esta noche. Hasta mañana."
-  },
-  {
-   "a": "Dudas sobre qué tomar o hacer al despertar",
-   "respuesta": "Prueba esto: un vaso de agua y luego tu café, dos días. Mira cómo te cae. Si tienes alguna condición, consúltalo con tu médico."
+   "a": "Tomo cacao/café y me cae mal o tengo una condición de salud",
+   "respuesta": "Cada cuerpo es distinto. Si algo te cae mal o tienes una condición como piedras en la vesícula, consulta a tu médico antes. Tu salud no se negocia."
   }
  ],
  "fuentes": [
@@ -177,15 +158,21 @@
   },
   {
    "origen": "viral",
-   "video_id": "hkde1II9bPI",
-   "titulo": "SALMOS 91, 46 y 23: Duerme bajo la Sombra de Dios — Oración para la Mente Abrumada",
-   "n": 97
-  },
-  {
-   "origen": "viral",
    "video_id": "KAGldItYIAc",
    "titulo": "Lo Que REALMENTE Pasa en el Cementerio Cuando Todos se van Del Entierro (las familias NUNCA lo Ven)",
    "n": 25
+  },
+  {
+   "origen": "viral",
+   "video_id": "klgIeOK_idw",
+   "titulo": "Eric Kandel REVELÓ que Comer Cada Día Rejuvenece Tu Cerebro",
+   "n": 83
+  },
+  {
+   "origen": "viral",
+   "video_id": "PGFEcrcN3Ac",
+   "titulo": "Premio Nobel Japonés REVELÓ: La Forma Más Rápida de Eliminar Grasa Visceral (Es Simple)",
+   "n": 88
   },
   {
    "origen": "viral",
@@ -201,9 +188,15 @@
   },
   {
    "origen": "viral",
+   "video_id": "AQlTSLGzptU",
+   "titulo": "Ganador del Premio Nobel REVELÓ: Bebe Esto Cada Día Para Rejuvenecer Tu Cerebro",
+   "n": 98
+  },
+  {
+   "origen": "viral",
    "video_id": "1dEACTwGKXc",
    "titulo": "¿Qué pasaría si volvieras al KÍNDER con la mente de un MILITAR?",
-   "n": 97
+   "n": 94
   },
   {
    "origen": "viral",
@@ -213,9 +206,15 @@
   },
   {
    "origen": "viral",
-   "video_id": "lIBu2Kqg9NQ",
-   "titulo": "Salmos 91, 3 y 4 para Dormir en Paz - Oración de la Noche para Calmar la Ansiedad y la Mente",
-   "n": 53
+   "video_id": "i38iiiil8qA",
+   "titulo": "Cómo Recuperar Músculo de la Forma Más Rápida Según un Premio Nobel (Es Muy Simple)",
+   "n": 63
+  },
+  {
+   "origen": "viral",
+   "video_id": "YImN92pCk7w",
+   "titulo": "¿El azúcar te envejece? cuidado con los picos de glucosa",
+   "n": 0
   },
   {
    "origen": "viral",
@@ -225,33 +224,39 @@
   },
   {
    "origen": "viral",
-   "video_id": "KFvq57aZ_Rg",
-   "titulo": "Salmo 91, 51 y 32 Para Dormir Profundamente — Oración para Limpiar la Mente de Errores y Culpa",
-   "n": 33
+   "video_id": "wylraq2QB9w",
+   "titulo": "Hígado graso y resistencia a la insulina: aprende a elegir tus alimentos.",
+   "n": 0
+  },
+  {
+   "origen": "viral",
+   "video_id": "8BkDWtI16ws",
+   "titulo": "Tu intestino y la grasa visceral: LO QUE DEBES SABER.",
+   "n": 0
+  },
+  {
+   "origen": "viral",
+   "video_id": "eEcuiUNPGLQ",
+   "titulo": "¡Dejó a su amiga dormir en la cama nupcial! Su prometida canceló la boda y vació la casa",
+   "n": 68
   },
   {
    "origen": "viral",
    "video_id": "EvBp7ZwXcUg",
    "titulo": "Qué le Pasa a tu Cuerpo la Primera Semana Dentro del Ataúd — Un Director de Tanatorio lo Explica",
-   "n": 9
+   "n": 10
   },
   {
    "origen": "viral",
-   "video_id": "NrlgxZH3aYA",
-   "titulo": "SALMO 91, 121 PARA DORMIR: Dios Vela tu Sueño — Oración para Entregar tus Preocupaciones y Descansar",
-   "n": 26
+   "video_id": "XPYCq7vXls0",
+   "titulo": "Ayuno:¿Qué sucede en tu cuerpo cuando dejas de comer?",
+   "n": 0
   },
   {
    "origen": "viral",
-   "video_id": "D_btn0xGj2k",
-   "titulo": "Salmos 91 para Sentirse Protegido — Oración para Dormir Bajo la Sombra de Dios y Calmar la Ansiedad",
-   "n": 18
-  },
-  {
-   "origen": "viral",
-   "video_id": "xIz46buo5LE",
-   "titulo": "Salmos 91 para dormir en paz — Oración de la noche para calmar la angustia y el miedo",
-   "n": 22
+   "video_id": "SoeGDyU6NVg",
+   "titulo": "¿Duermes mal? Eduard Estivill explica qué hacer para dormir mejor",
+   "n": 32
   },
   {
    "origen": "viral",
@@ -264,30 +269,6 @@
    "video_id": "GsrTOrYXRfU",
    "titulo": "¿Qué pasaría si volvieras al KÍNDER con la mente de un VETERINARIO?",
    "n": 98
-  },
-  {
-   "origen": "viral",
-   "video_id": "3oN6WVxMOaI",
-   "titulo": "Salmo 91 para Dormir en Paz — Oración de Madrugada para la Ansiedad y el Agotamiento Mental",
-   "n": 24
-  },
-  {
-   "origen": "viral",
-   "video_id": "KKrzLx_TzXo",
-   "titulo": "9 Cosas que le Pasan a tu Cuerpo ANTES de Entrar en el Horno Crematorio y que NUNCA te Enseñan",
-   "n": 34
-  },
-  {
-   "origen": "viral",
-   "video_id": "Ei2eDdfCbFA",
-   "titulo": "Salmos 91 para Dormir en Paz — Oración Nocturna para Calmar la Ansiedad y el Miedo",
-   "n": 10
-  },
-  {
-   "origen": "viral",
-   "video_id": "DkQT2N1WRqE",
-   "titulo": "Después de 10 Años en un Ataúd, esto es lo que Queda de tu Cuerpo — Director de Tanatorio lo Explica",
-   "n": 7
   },
   {
    "origen": "propio",

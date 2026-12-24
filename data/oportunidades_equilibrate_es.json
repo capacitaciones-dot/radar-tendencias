@@ -1,176 +1,190 @@
 {
  "perfil": "equilibrate_es",
  "canal": "Equilíbrate · Amor",
- "generado": "2026-12-21T09:22:48",
+ "generado": "2026-12-24T09:09:54",
  "videos_leidos": 35,
- "comentarios_leidos": 1141,
+ "comentarios_leidos": 1094,
  "temas": [
   {
-   "tema": "El contacto cero: qué pasa cuando ambos se callan y cómo sostener el silencio",
-   "menciones": 28,
-   "cita": "Crei que nos dabamos un tiempo para pensar pero el ya esta con otra",
+   "tema": "Qué pasa cuando ambos dejan de escribirse (contacto cero)",
+   "menciones": 22,
+   "cita": "El silencio también tiene algo que decir",
    "origen": "viral",
-   "titulo": "Si los dos se callan, ¿qué pasa de verdad?",
-   "gancho": "El silencio no es castigo ni estrategia: es una taza que por fin te dejas de servir a ti.",
-   "reto": "Escribe en tu cuaderno qué esperas que pase con su silencio y qué puedes hacer tú hoy en 5 minutos.",
+   "titulo": "Contacto cero: ¿qué te dice tu silencio?",
+   "gancho": "Llevas semanas sin escribirle y no sabes si es orgullo, paz o miedo. Vamos a mirarlo con calma.",
+   "reto": "Escribe en tu cuaderno qué sientes cuando ves su chat vacío. Solo eso, sin enviar nada.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Cómo soltar a alguien que todavía amas sin esperar cierre ni explicaciones",
-   "menciones": 14,
-   "cita": "Quiero soltar y a la vez no quiero, pero mientras no suelte no seré feliz",
-   "origen": "viral",
-   "titulo": "Amas a alguien que ya no está: cómo soltar",
-   "gancho": "Soltar no es dejar de amar de golpe, es dejar de sostener con tu energía lo que ya no te sostiene.",
-   "reto": "Haz una lista de 3 cosas que hoy haces por él o ella y elige una que desde hoy harás por ti.",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Relaciones con hombre casado o comprometido: cómo salir de la confusión",
+   "tema": "Cómo soltar el apego y dejar de sufrir por alguien",
    "menciones": 10,
-   "cita": "Dice amarme y no suelta a la esposa, debe darle dinero para que pueda salir",
+   "cita": "Quiero soltar y a la vez no quiero",
    "origen": "viral",
-   "titulo": "Él está con otra y te dice que te ama",
-   "gancho": "Una relación compartida te deja con las sobras y te hace creer que son un banquete.",
-   "reto": "Escribe qué te prometió y qué ha hecho realmente en los últimos 30 días. Mira las dos columnas.",
+   "titulo": "Soltar sin odiar: tres pasos pequeños",
+   "gancho": "Soltar no es dejar de querer. Es dejar de sostener sola lo que pesa de a dos.",
+   "reto": "Anota una cosa que hoy hiciste por ti, no por esa persona.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Cómo saber si alguien te ama de verdad o solo se acomoda",
+   "tema": "Cuando das más que el otro: reciprocidad en la relación",
    "menciones": 9,
-   "cita": "Estamos empezando una relación, quiero saber qué tanto le importo a mi pareja",
+   "cita": "Yo he querido mantenerlo pero es necesario reciprocidad",
    "origen": "viral",
-   "titulo": "¿Te ama o solo se acomoda a ti?",
-   "gancho": "El amor se nota en lo que hace cuando no le conviene, no en lo que dice cuando sí.",
-   "reto": "Anota 3 momentos en que esa persona eligió algo incómodo por ti. Si no salen, ya tienes una pista.",
+   "titulo": "¿Y si solo tú estás sosteniendo el vínculo?",
+   "gancho": "Si llevas la cuenta de quién escribe primero, algo ya te está hablando.",
+   "reto": "Dibuja dos columnas: lo que doy, lo que recibo. Sé honesta, no justa.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Priorizarse sin sentirse egoísta: dejar de agradar a los demás para sentirse bien",
-   "menciones": 12,
-   "cita": "Vivía pensando en agradar a los demás para sentirme bien y mi situación era caótica",
-   "origen": "viral",
-   "titulo": "Dejar de agradar a todos: ¿egoísmo o sanidad?",
-   "gancho": "Ponerte primero no es quitarle el café a nadie: es dejar de servir con la taza vacía.",
-   "reto": "Hoy di un «no» pequeño a algo que no quieres hacer y observa qué sientes durante 5 minutos.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Vivir sola/o y estar en paz: ¿hace falta pareja para estar completa?",
-   "menciones": 9,
-   "cita": "Estoy solo humanamente pero espiritualmente me siento completa",
-   "origen": "viral",
-   "titulo": "No te falta una media naranja",
-   "gancho": "Estar solo no es estar incompleto: es tener la mesa libre para elegir quién se sienta.",
-   "reto": "Cena hoy contigo con un plato bonito, sin celular, y escribe una cosa que disfrutaste de tu compañía.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Reconocer señales para no caer en relaciones dañinas desde el inicio (apuro, fantasía, no conocer a la persona)",
-   "menciones": 12,
-   "cita": "Tienes que conocer a la persona antes de irte de tu país",
-   "origen": "viral",
-   "titulo": "3 señales de que te enamoraste de una idea",
-   "gancho": "Si lo viste dos veces y ya planeas la vida con él, quizás estás enamorada de la película.",
-   "reto": "Escribe 3 cosas que SABES de esa persona por haberlas visto, no por haberlas escuchado.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Culparse a sí misma o reconocer los propios patrones sin revictimizarse",
-   "menciones": 6,
-   "cita": "Para sanar hay que asumir también nuestros fallos",
-   "origen": "viral",
-   "titulo": "Tu parte en la historia (sin culparte)",
-   "gancho": "Asumir tu parte no es decir que mereciste lo que pasó: es recuperar el volante.",
-   "reto": "Escribe una frase: «Lo que yo puedo cambiar de aquí en adelante es…» y complétala.",
-   "formato": "largo",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Soledad y dolor tras una pérdida de pareja larga (viudez, separación a los 70, divorcio)",
+   "tema": "Elegirme sin miedo: merecer a alguien que me elija",
    "menciones": 8,
-   "cita": "Después de 50 años de matrimonio salí sin nada, rento una casa",
+   "cita": "Merezco a alguien que me elija sin miedo",
    "origen": "viral",
-   "titulo": "Empezar de nuevo a los 60, 70",
-   "gancho": "No hay edad límite para volver a ti: hay edades en que por fin tienes tiempo de hacerlo.",
-   "reto": "Haz hoy algo que habías pospuesto «para cuando tuviera pareja» y cuéntalo en comentarios.",
+   "titulo": "Antes de que te elijan, elígete tú",
+   "gancho": "No esperes a que alguien te elija para sentir que vales. Empieza tú esta mañana.",
+   "reto": "Di en voz alta frente al espejo una frase que empiece con «Me elijo hoy para…».",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Aprender a decir no y poner límites (a hijos, familia, cuidado de nietos)",
+   "menciones": 12,
+   "cita": "Me cuesta mucho decir NO",
+   "origen": "viral",
+   "titulo": "Cómo decir «no» sin sentirte mala persona",
+   "gancho": "Decir no a otros muchas veces es decir sí a tu propia vida.",
+   "reto": "Hoy di un no pequeño a algo que no quieres hacer. Uno solo, y anota cómo te sentiste.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Hijos que abandonan, abusan o no valoran a sus padres",
+   "menciones": 14,
+   "cita": "Muchos hijos utilizan a sus padres como sirvientes",
+   "origen": "viral",
+   "titulo": "Cuando tus hijos no te valoran: qué hacer",
+   "gancho": "Amar a tus hijos no significa borrarte. Hay una forma de dar sin desaparecer.",
+   "reto": "Escribe una cosa que solo tú decides en tu casa y compártela con alguien de confianza.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Independencia y autonomía en la vejez (no depender ni entregarlo todo)",
+   "menciones": 10,
+   "cita": "Hay que procurar vivir en nuestra casa, independientes",
+   "origen": "viral",
+   "titulo": "Tu independencia también es una forma de amor",
+   "gancho": "Cuidar tu espacio y tu tiempo no te hace egoísta, te hace libre.",
+   "reto": "Haz hoy una actividad solo para ti, aunque sean 10 minutos de café en silencio.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Sentirse perdido cuando toda la vida giró alrededor de los hijos",
+   "menciones": 3,
+   "cita": "Ahora no sé vivir sola, no sé qué hacer con mi vida",
+   "origen": "viral",
+   "titulo": "Y ahora que se fueron, ¿qué hago conmigo?",
+   "gancho": "Dedicaste años a cuidar. Ahora te toca descubrir quién eres tú.",
+   "reto": "Anota tres cosas que te gustaba hacer antes de ser mamá o papá. Elige una y planéala.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Mujer fuerte y amor propio: cómo llegar ahí tras años de aprender a golpes",
+   "menciones": 14,
+   "cita": "La vida me hizo fuerte, tuve que aprender",
+   "origen": "viral",
+   "titulo": "Amor propio no es dureza: es no abandonarte",
+   "gancho": "Ser fuerte no es aguantarlo todo. Es dejar de dejarte para después.",
+   "reto": "Escribe una regla de amor propio que ya cumples y una que quieres empezar.",
    "formato": "largo",
    "urgencia": "media"
   },
   {
-   "tema": "Ansiedad por el ghosting o por esperar que la otra persona dé el próximo paso",
-   "menciones": 7,
-   "cita": "El tiempo me dará la razón y dirá quién perdió a quién, pero yo me cansé de rogar",
-   "origen": "viral",
-   "titulo": "Dejaste de rogar: ¿y ahora qué?",
-   "gancho": "Cuando dejas de rogar, el silencio ya no es un castigo: es espacio para volver a ti.",
-   "reto": "Silencia el chat de esa persona 24 horas y anota cómo te sientes al final del día.",
+   "tema": "Duelo y tristeza por problemas con mamá o la familia (lo que se calla)",
+   "menciones": 2,
+   "cita": "Las veces que lloré sin que nadie se entere",
+   "origen": "propio",
+   "titulo": "Las veces que dijiste «estoy bien» y no",
+   "gancho": "Este año cargaste cosas en silencio. Hoy las ponemos en la mesa, sin juzgarlas.",
+   "reto": "Escribe en una hoja una cosa que callaste este año y rómpela o guárdala, como prefieras.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Fe, Dios y espiritualidad como sostén emocional al soltar y sanar",
-   "menciones": 15,
-   "cita": "Voy a depender de mi Dios que me fortalece",
+   "tema": "No esperar a enero: empezar a ordenar la vida hoy",
+   "menciones": 6,
+   "cita": "No voy a esperar a enero, hoy empieza mi mejor versión",
    "origen": "viral",
-   "titulo": "Cuando solo te sostiene tu fe",
-   "gancho": "Tu fe no es sustituto de tu proceso, pero sí puede ser la silla donde te sientas a hacerlo.",
-   "reto": "Dedica 3 minutos a agradecer en voz baja algo que hoy sí está en pie en tu vida.",
+   "titulo": "No esperes a enero: 5 minutos hoy",
+   "gancho": "El que empieza en diciembre no arranca de cero en enero, solo continúa.",
+   "reto": "Ordena un solo cajón o papel durante 5 minutos, ya.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Proceso propio de cierre de año: qué dejar atrás (dolor callado, familia, fingir estar bien)",
-   "menciones": 3,
-   "cita": "Las veces que dije que estaba bien pero no",
-   "origen": "propio",
-   "titulo": "Lo que no cuentas pero cargas",
-   "gancho": "El dolor que no se nombra se vuelve cansancio: ponle nombre antes de que te ponga el suyo.",
-   "reto": "Escribe en un papel una cosa que no le has dicho a nadie y rómpelo o guárdalo. Tú decides.",
-   "formato": "short",
-   "urgencia": "alta"
+   "tema": "Reconciliación y duda: cuándo volver y cuándo dejarlo ir",
+   "menciones": 6,
+   "cita": "Estoy en plena reconciliación de mi matrimonio",
+   "origen": "viral",
+   "titulo": "Volver o soltar: la pregunta que sí puedes responder",
+   "gancho": "No decidas por la nostalgia. Decide por lo que hoy cambió de verdad.",
+   "reto": "Escribe tres cambios concretos que has visto en la otra persona, no promesas.",
+   "formato": "largo",
+   "urgencia": "media"
   }
  ],
  "objeciones_a_la_oferta": [
-  "«Duele demasiado y no puedo soltar aunque sepa que me hace mal»",
-  "«Ya es tarde: tengo 60-70 años y empezar de cero me parece imposible»",
-  "«Dependo económicamente de la pareja y no puedo irme»",
-  "«Si dejo de escribirle, él me va a olvidar o ya está con otra»",
-  "«Siento que soy la única que da y la única que sufre»",
-  "«Me siento culpable o egoísta si me pongo primero»",
-  "«Mi fe me dice que aguante, no sé si soltar es lo correcto»"
+  "Me cuesta soltar: quiero y no quiero a la vez, y me da miedo quedarme sola",
+  "Siento culpa si digo no o pongo límites, sobre todo a mis hijos o mi familia",
+  "No sé si el silencio de la otra persona es amor o indiferencia, y espero una señal",
+  "Ya di demasiado de mí y ahora no sé qué hacer con mi vida ni por dónde empezar",
+  "Pienso que cambiar es cosa de enero o de cuando las cosas mejoren, no de hoy"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Quiero soltar pero no puedo, llevo meses llorando",
-   "respuesta": "Soltar no es un día, es una práctica. Hoy no te pido que sueltes: te pido un paso pequeño. Un café, un cuaderno, una frase para ti. Eso ya es volver."
+   "a": "Quiero soltar pero no puedo, sigo pensando en esa persona",
+   "respuesta": "Soltar no es de un día. Hoy haz una sola cosa por ti, aunque sea tomarte un café sin celular. Pequeño también cuenta."
   },
   {
-   "a": "Él/ella ya está con otra y yo sigo pensando en esa persona",
-   "respuesta": "Duele ser la única que siente. Pero su velocidad no mide tu valor. Hoy llévate la energía que le das a su vida y ponla en la tuya, aunque sea 5 minutos."
+   "a": "Mis hijos no me valoran y abusan de mi tiempo o mi dinero",
+   "respuesta": "Amar no es desaparecer. Elige hoy una cosa que solo tú decides, dila con calma y mira qué pasa. Empieza pequeño."
   },
   {
-   "a": "Mi pareja casada dice que me ama pero no deja a su esposa",
-   "respuesta": "Mira lo que hace, no lo que dice. Una relación en pausa indefinida te deja a ti esperando. Escribe lo que te prometió versus lo que cumplió y decide con esa lista."
+   "a": "Merezco a alguien que me elija sin miedo",
+   "respuesta": "Sí lo mereces. Pero ese «alguien» empieza en ti. Hoy elígete tú: haz algo pequeño solo para ti y cuéntanos."
   },
   {
-   "a": "Tengo más de 60 años, ¿ya es tarde para empezar de nuevo?",
-   "respuesta": "Tarde es una palabra que usa el miedo. Empezar de nuevo puede ser tan simple como elegir hoy algo para ti. No es tarde: es tu turno. Si lo necesitas, busca apoyo profesional."
+   "a": "Mi pareja dejó de escribirme y no sé si volverá",
+   "respuesta": "No puedo decirte qué hará la otra persona. Sí puedes mirar qué necesitas tú. Escríbelo en tu cuaderno hoy."
+  },
+  {
+   "a": "Me cuesta mucho decir no",
+   "respuesta": "Practica con un no chiquito hoy, sin explicaciones largas. Es como un músculo: se entrena de a poquito."
   }
  ],
  "fuentes": [
   {
    "origen": "viral",
+   "video_id": "coUdp3a3xKw",
+   "titulo": "Abandonaron a sus padres en la sierra con una maleta… sin saber qué escondía el sombrero",
+   "n": 100
+  },
+  {
+   "origen": "viral",
+   "video_id": "5bVpEVQ6P0E",
+   "titulo": "Oblígate a Organizar Tu vida antes de Cerrar el año y Empieza Tu 2027 Siendo Exitoso | Yokoi Kenji",
+   "n": 57
+  },
+  {
+   "origen": "viral",
    "video_id": "JJ4VYVYzxHw",
    "titulo": "SI AMBOS DEJAN DE CONTACTARSE, ESTO TERMINARÁ PASANDO | Gabriel Rolon",
-   "n": 99
+   "n": 98
   },
   {
    "origen": "viral",
@@ -180,21 +194,9 @@
   },
   {
    "origen": "viral",
-   "video_id": "TqSawW52wuA",
-   "titulo": "EL DÍA QUE APRENDAS A VALORARTE, TODO COMENZARÁ A CAMBIAR | Yokoi Kenji",
-   "n": 25
-  },
-  {
-   "origen": "viral",
-   "video_id": "4aKJoCq-w1M",
-   "titulo": "SOLO EL 1% DE LAS PERSONAS SIGUE ESTA REGLA MATUTINA | Yokoi Kenji",
-   "n": 18
-  },
-  {
-   "origen": "viral",
-   "video_id": "CFLbXmb-bOs",
-   "titulo": "Cómo Convertirte en una Mujer Poderosa | Domina Tu Mente y Conoce Tu Valor",
-   "n": 20
+   "video_id": "KP6bAN7Nio4",
+   "titulo": "7 cosas que nunca debes darles a tus hijos en vida — Schopenhauer (Lee Nikita)",
+   "n": 55
   },
   {
    "origen": "viral",
@@ -204,9 +206,21 @@
   },
   {
    "origen": "viral",
+   "video_id": "CFLbXmb-bOs",
+   "titulo": "Cómo Convertirte en una Mujer Poderosa | Domina Tu Mente y Conoce Tu Valor",
+   "n": 20
+  },
+  {
+   "origen": "viral",
    "video_id": "TXUsVf7FdVc",
    "titulo": "Cómo la Fe en Dios Puede Hacerte Más Fuerte Mentalmente - Reflexión Cristiana",
    "n": 79
+  },
+  {
+   "origen": "viral",
+   "video_id": "zPM7sPUpYuo",
+   "titulo": "NADIE LE VENDÍA LECHE a la forastera y su bebé… hasta que el viudo del rancho le abrió su casa 😭💔",
+   "n": 100
   },
   {
    "origen": "viral",
@@ -216,21 +230,21 @@
   },
   {
    "origen": "viral",
-   "video_id": "Z5bazKQRGUs",
-   "titulo": "CÓMO SOLTAR A ALGUIEN QUE TODAVÍA AMAS Y RECUPERAR TU PAZ | Desapego Emocional – Gabriel Rolón",
-   "n": 21
+   "video_id": "QPeeIU63zrQ",
+   "titulo": "Cuida tu apariencia: es la forma más silenciosa de amor propio | Yokoi Kenji",
+   "n": 6
   },
   {
    "origen": "viral",
-   "video_id": "mCsWVm2g4lA",
-   "titulo": "7 Señales de que un Hombre TE AMA DE VERDAD y No Puede Fingir| WALTER RISO",
-   "n": 51
+   "video_id": "V7gsuJLV-zI",
+   "titulo": "NO SEAS TAN  SENTIMENTAL SE MAS ASTUTA  EL CAMBIO DE MENTALIDAD QUE LO OBSESIONA",
+   "n": 9
   },
   {
    "origen": "viral",
-   "video_id": "8WwQB3T5QgA",
-   "titulo": "Cuando un Hombre Casado Te Persigue Sus VERDADERAS INTENCIONES al Descubierto! Nilda Chiaraviglio",
-   "n": 100
+   "video_id": "DZ-AjMnbIHQ",
+   "titulo": "7 COSAS QUE NUNCA DEBES DAR A TUS HIJOS MIENTRAS ESTÉS VIVO — OMAR KHAYYAM",
+   "n": 73
   },
   {
    "origen": "viral",
@@ -240,33 +254,15 @@
   },
   {
    "origen": "viral",
-   "video_id": "KzkXaxvevhQ",
-   "titulo": "5 Posiciones ORALES que los Hombres DESEAN en Secreto _ Nilda Chiaraviglio",
-   "n": 95
-  },
-  {
-   "origen": "viral",
-   "video_id": "cIB92GESyrE",
-   "titulo": "El día que empiezas a ponerte primero, tu vida cambia para siempre | Nilda Chiaraviglio",
-   "n": 30
-  },
-  {
-   "origen": "viral",
    "video_id": "M792ZNlLS2A",
    "titulo": "Esa Persona Hará El Próximo Movimiento, No Quiere Dejarte Ir | Gabriel Rolón",
-   "n": 48
+   "n": 49
   },
   {
    "origen": "viral",
    "video_id": "hiYak9gh4fs",
    "titulo": "DIOS TE DICE HOY: ESTA ES LA SABIDURÍA QUE NECESITAS PARA TU VIDA | Dante Gebel",
-   "n": 50
-  },
-  {
-   "origen": "viral",
-   "video_id": "b3ylUmii6Jo",
-   "titulo": "7 SEÑALES de que un HOMBRE TE AMA DE VERDAD | Walter RisoAI| WALTER RISO",
-   "n": 33
+   "n": 51
   },
   {
    "origen": "viral",
@@ -276,15 +272,33 @@
   },
   {
    "origen": "viral",
-   "video_id": "IX86gdzIvgE",
-   "titulo": "4 documentales PERTURBADORES sobre PAREJAS TÓXICAS",
-   "n": 98
+   "video_id": "akLZNC8QO2Y",
+   "titulo": "ESTA PRÉDICA TE HARÁ LLORAR | La prédica más hermosa del mundo | Dante Gebel",
+   "n": 97
   },
   {
    "origen": "viral",
-   "video_id": "nTRPqc7dLw0",
-   "titulo": "Haz ESTO cuando él se aleje y lo volverás loco por ti |GABRIEL ROLÓN",
-   "n": 100
+   "video_id": "8R3U_W346cQ",
+   "titulo": "LO QUE LOS BUENOS PADRES HACEN DIFERENTE: SECRETOS DE LA CRIANZA POSITIVA",
+   "n": 23
+  },
+  {
+   "origen": "viral",
+   "video_id": "n2Pa-mCQTYs",
+   "titulo": "Cómo Soltar a Alguien que Todavía Amas La Guía Práctica para Sanar y Avanzar  Gabriel Rolón",
+   "n": 3
+  },
+  {
+   "origen": "propio",
+   "video_id": "qj4dgsOCXlk",
+   "titulo": "Si discutes con quien quieres, lo peor es intentar arreglarlo en ese momento ❤️ #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "0EMjZj9Asq4",
+   "titulo": "Tu vida en Navidades: solo tienes unas 80 🎄 #shorts",
+   "n": 0
   },
   {
    "origen": "propio",
@@ -362,18 +376,6 @@
    "origen": "propio",
    "video_id": "mKZcd7GdyGA",
    "titulo": "Si ninguno escribe primero, esto es lo que pasa #shorts",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "TmnHmdzcT-k",
-   "titulo": "Si ninguno escribe, esto termina pasando #shorts",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "-C3DdfO9oWo",
-   "titulo": "3 señales de que extrañas a alguien que nunca existió #shorts",
    "n": 0
   }
  ]

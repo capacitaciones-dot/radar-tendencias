@@ -1,154 +1,158 @@
 {
  "perfil": "barista_es",
  "canal": "El Barista del Ser · Historias",
- "generado": "2026-12-21T09:24:08",
+ "generado": "2026-12-24T09:11:08",
  "videos_leidos": 15,
- "comentarios_leidos": 11,
+ "comentarios_leidos": 12,
  "temas": [
   {
-   "tema": "Por qué el tinto sale amargo (receta casera sin complicarse)",
-   "menciones": 3,
-   "cita": "Solo añade azúcar y ya",
+   "tema": "Cómo preparar un tinto sencillo en casa, sin complicarse",
+   "menciones": 2,
+   "cita": "Póngalo todo junto a hervir y apenas empieza a hervir déjelo un rato",
    "origen": "propio",
-   "titulo": "Tu tinto amargo tiene arreglo en 3 pasos",
-   "gancho": "Antes de culpar a la cafetera, mira lo que le echas a la olla.",
-   "reto": "Prepara hoy tu tinto con una sola variable distinta (agua, tiempo o dulce) y anota cómo sabe.",
+   "titulo": "El tinto de olla que no necesita máquina",
+   "gancho": "Tu abuela nunca tuvo cafetera y su tinto era el mejor del barrio.",
+   "reto": "Prepara hoy un tinto en olla, sin máquina, y cuéntame cómo te quedó.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Agua filtrada vs agua de la llave en el café",
-   "menciones": 1,
+   "tema": "Cuánto azúcar y qué hacer con el amargor",
+   "menciones": 2,
+   "cita": "XD SOLO AÑADE AZÚCAR Y YA",
+   "origen": "propio",
+   "titulo": "¿Azúcar al café? Lo que tapa y lo que no",
+   "gancho": "El azúcar suaviza lo amargo, pero no arregla de dónde viene.",
+   "reto": "Prueba hoy tu café sin azúcar, un solo sorbo, y anota qué notas.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "El agua como ingrediente del café",
+   "menciones": 2,
    "cita": "Entonces usas agua filtrada. Esa es el Agua",
    "origen": "propio",
-   "titulo": "El ingrediente del café que nadie mide",
-   "gancho": "El 98% de tu taza es agua. ¿Cuándo fue la última vez que la probaste sola?",
-   "reto": "Prueba un vaso de tu agua sola y decide si esa agua merece tu café.",
+   "titulo": "El ingrediente del café que nadie mira: el agua",
+   "gancho": "El 98 % de tu taza es agua. ¿Cuándo la elegiste tú?",
+   "reto": "Haz hoy dos tazas iguales, una con agua del grifo y otra filtrada, y compara.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Qué significa «tinto» y cómo se llama el café según el país",
+   "tema": "Cómo se llama cada café según el país o la región",
    "menciones": 1,
-   "cita": "Así le decimos los colombianos al café tinto, al café con leche le decimos perico",
+   "cita": "Así le decimos los colombianos al café tinto... al café con leche le decimos perico",
    "origen": "propio",
-   "titulo": "Tinto, perico, cortado: ¿cómo pides tu café?",
-   "gancho": "Cada país le dice distinto a su café, y detrás de cada nombre hay una costumbre.",
-   "reto": "Cuéntame en comentarios cómo se llama tu café favorito en tu tierra.",
+   "titulo": "Tinto, perico, pintado: ¿cómo le dices a tu café?",
+   "gancho": "Un mismo café tiene cinco nombres según dónde lo pidas.",
+   "reto": "Comenta cómo le dicen al café en tu ciudad. Yo leo todas.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Amargura o dulce: cuánto azúcar es razonable",
-   "menciones": 2,
-   "cita": "Agua 2000 gramos, café 40 gramos, azúcar 100 gramos",
-   "origen": "propio",
-   "titulo": "¿Tu café va con azúcar o sin ella?",
-   "gancho": "Endulzar no es trampa. Lo que importa es que sepas por qué lo haces.",
-   "reto": "Mañana toma tu café con la mitad del azúcar de siempre y fíjate qué notas.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Sabor vs aroma: el café no sabe a lo que huele",
+   "tema": "Dónde conseguir buen café de tu tierra",
    "menciones": 1,
-   "cita": "El café no sabe a lo que huele. Pruébenlo con los ojos cerrados",
+   "cita": "Te mudas en donde exportan ese café y ya tienes un buen café de tu tierra",
    "origen": "propio",
-   "titulo": "Cierra los ojos: así se prueba un café de verdad",
-   "gancho": "Casi todos disfrutamos el aroma y creemos que es el sabor.",
-   "reto": "Toma tres sorbos de tu café con los ojos cerrados y di en voz alta qué notas.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Ego vs amistad: pedir ayuda en vez de poder solo",
-   "menciones": 1,
-   "cita": "Ego vs amistad",
-   "origen": "propio",
-   "titulo": "¿Ego o amistad? Lo que te cuesta pedir ayuda",
-   "gancho": "Poder con todo solo suena a fortaleza, pero a veces es una forma de aislarte.",
-   "reto": "Hoy pide una ayuda pequeña a alguien de confianza, aunque no la necesites tanto.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Proyección: lo que ves en otros es tuyo",
-   "menciones": 1,
-   "cita": "A mí me proyecto",
-   "origen": "propio",
-   "titulo": "Lo que te molesta de otros dice algo de ti",
-   "gancho": "Esa persona que te irrita tanto quizá te muestra algo que no quieres mirar.",
-   "reto": "Anota una cosa que te molesta de alguien y pregúntate dónde la ves en ti.",
-   "formato": "largo",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Cansancio escondido por la cafeína",
-   "menciones": 1,
-   "cita": "Qué bien explicado",
-   "origen": "propio",
-   "titulo": "Tu café no te da energía: te la presta",
-   "gancho": "La cafeína no quita el cansancio, solo lo esconde un rato. ¿Y después qué?",
-   "reto": "Hoy, antes del segundo café, bebe un vaso de agua y revisa cuánto sueño tienes de verdad.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Espuma de la leche: qué la hace fallar",
-   "menciones": 2,
-   "cita": "Si le hechas agua en polvo al agua se vuelve en agua",
-   "origen": "propio",
-   "titulo": "Leche sin espuma: casi nunca es culpa del espumador",
-   "gancho": "Antes de comprar otro aparato, revisa la leche que estás usando.",
-   "reto": "Prueba espumar la misma leche fría y luego tibia, y compara cuál hace más espuma.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Cultura cafetera: café propio, de tu tierra, del origen",
-   "menciones": 1,
-   "cita": "Te mudas donde exportan ese café y ya tienes un buen café de tu tierra",
-   "origen": "propio",
-   "titulo": "El mejor café no siempre es el más caro",
-   "gancho": "El café de tu tierra puede decirte más de ti que el de moda.",
-   "reto": "Compra hoy un café de un productor local y cuéntame de dónde es.",
+   "titulo": "El mejor café suele estar donde se cultiva",
+   "gancho": "El buen café se exporta; el que te queda puede ser otra historia.",
+   "reto": "Anota hoy de dónde viene el café de tu alacena y búscalo en el paquete.",
    "formato": "short",
    "urgencia": "baja"
   },
   {
-   "tema": "Humor y gamificación: gente que se identifica con el mundo del café",
+   "tema": "El aroma del café y el sabor: ¿son lo mismo?",
    "menciones": 1,
-   "cita": "Los que jugamos Good Coffee",
+   "cita": "El café no sabe a lo que huele. Pruébenlo con los ojos cerrados",
    "origen": "propio",
-   "titulo": "Si preparas café en el juego, pásate a la taza",
-   "gancho": "El café virtual no huele. El de verdad te invita a quedarte quieto cinco minutos.",
-   "reto": "Prepara hoy tu café sin celular durante cinco minutos y míralo enfriar un poco.",
+   "titulo": "El café no sabe a lo que huele",
+   "gancho": "Cierra los ojos, tápate la nariz y dime si sigue siendo el mismo café.",
+   "reto": "Toma hoy tu primer sorbo con los ojos cerrados y describe el sabor en una palabra.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Pedir ayuda vs. hacerlo todo solo (ego y amistad)",
+   "menciones": 2,
+   "cita": "Ego vs amistad",
+   "origen": "propio",
+   "titulo": "Ego vs amistad: lo que cuesta no pedir ayuda",
+   "gancho": "Cargarlo todo solo no es fortaleza: a veces es miedo con buena fama.",
+   "reto": "Pídele hoy a alguien una ayuda pequeña. Una sola. Sin explicar de más.",
+   "formato": "largo",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Espuma de la leche en el café",
+   "menciones": 2,
+   "cita": "Si le hechas agua en polvo al agua se vuelve en agua",
+   "origen": "propio",
+   "titulo": "Tu leche no hace espuma: lo que sí puedes cambiar",
+   "gancho": "Antes de culpar al espumador, revisa qué leche estás usando.",
+   "reto": "Calienta hoy la leche sin que hierva y espúmala con un frasco. Cuéntame.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Las historias con trampa: cómo nos engañamos al juzgar",
+   "menciones": 1,
+   "cita": "El caballo leyendo las expresiones",
+   "origen": "propio",
+   "titulo": "El caballo que sumaba y lo que nos enseña de ti",
+   "gancho": "El caballo no sabía matemáticas, pero sabía leerte a ti.",
+   "reto": "Observa hoy a alguien un minuto sin hablar y anota qué dice su cuerpo.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Cafeína: energía real o cansancio disimulado",
+   "menciones": 1,
+   "cita": "Que bien explicado",
+   "origen": "propio",
+   "titulo": "El café no te da energía: te esconde el cansancio",
+   "gancho": "Tu taza no recarga la batería: apaga la alarma de que se acaba.",
+   "reto": "Hoy, antes de tu segundo café, pregúntate si tienes sueño o solo hábito.",
    "formato": "short",
    "urgencia": "baja"
   }
  ],
  "objeciones_a_la_oferta": [
-  "«Esto lo resuelvo con azúcar y ya, ¿para qué complicarme?»",
-  "«El café no me da tanta energía como dices, solo lo uso por costumbre.»",
-  "«Yo siempre puedo solo; pedir ayuda me suena a debilidad.»",
-  "«Eso de la proyección suena a psicología barata, no a algo que me cambie el día.»",
-  "«Cada país lo llama distinto, ¿cuál es la forma correcta?»"
+  "Creen que el café se arregla solo con azúcar, sin buscar la causa del amargor",
+  "Piensan que preparar bien el café exige equipo caro o complicado",
+  "Les parece que pedir ayuda es debilidad o una pérdida de independencia",
+  "Dudan que los trucos de preparación funcionen igual en su región o con su café"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Comentarios de truco rápido (solo añade azúcar y ya)",
-   "respuesta": "Y está bien: el azúcar también es una decisión. Mi reto es que pruebes una variante más y notes cuál te gusta."
+   "a": "Receta propia o truco casero que comparte el espectador",
+   "respuesta": "Esa receta tiene alma de abuela, y eso vale oro. Gracias por compartirla. ¿Y a ti, a qué sabe tu taza hoy? Cuéntame y sigo la conversación contigo."
   },
   {
-   "a": "Comentarios sobre palabras y costumbres cafeteras (tinto, perico)",
-   "respuesta": "Ese es el encanto del café: cada tierra lo nombra a su manera. Cuéntame cómo le dices tú y lo anoto en la libreta."
+   "a": "El azúcar arregla el amargor y listo",
+   "respuesta": "Sí, endulza y suaviza, no te lo discuto. Mi invitación es otra: prueba un sorbo sin azúcar, solo para conocer tu café. Después decides tú."
   },
   {
-   "a": "Comentarios cortos de ego, amistad o proyección",
-   "respuesta": "Buena pista. Ese tema da para otra taza: dime qué parte te pegó más y lo conversamos en el próximo video."
+   "a": "Comentarios de ego, amistad o pedir ayuda",
+   "respuesta": "Qué buen punto. Pedir ayuda no te resta, te suma gente. Hoy haz una sola petición pequeña y cuéntame cómo se sintió. Aquí te leo."
+  },
+  {
+   "a": "Elogios cortos tipo «qué bien explicado»",
+   "respuesta": "Gracias, de verdad. Me alegra que te haya servido. Si hay algo del café o de la vida que quieras que explique con taza en mano, escríbelo aquí."
   }
  ],
  "fuentes": [
+  {
+   "origen": "propio",
+   "video_id": "ptHfxRSLAKY",
+   "titulo": "Un caballo resolvía sumas… y nadie podía descubrir el truco 🐴 #shorts",
+   "n": 1
+  },
+  {
+   "origen": "propio",
+   "video_id": "TKyTGvsoFVU",
+   "titulo": "Unos monos bebés podían elegir: la mamá que daba leche o la que abrazaba ☕ #shorts",
+   "n": 0
+  },
   {
    "origen": "propio",
    "video_id": "TaA_PRyF_uE",
@@ -226,18 +230,6 @@
    "video_id": "5DQMIWkT15Q",
    "titulo": "¿Y si de verdad pudieras con todo tú solo? ☕ #shorts",
    "n": 2
-  },
-  {
-   "origen": "propio",
-   "video_id": "n7E8wlLXHYE",
-   "titulo": "¿Y si pudieras ver cuántos cafés te quedan con cada persona?",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "07mMXeylX7k",
-   "titulo": "Tu café es más complejo que un diamante ☕💎 #shorts",
-   "n": 0
   }
  ]
 }
