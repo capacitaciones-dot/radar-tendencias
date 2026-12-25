@@ -1,0 +1,108 @@
+{
+ "titulo": "Cuando sanas lo que duele, vuelve tu paz",
+ "titulos_alternativos": [
+  "Lo que duele sin curar también ama contigo",
+  "Sanar lo que duele: así vuelve tu calma"
+ ],
+ "descripcion": "¿Sientes que algo en ti no te deja estar en paz? Germancho te cuenta cómo las heridas emocionales se cuelan en tu pareja, tu familia y tu amor propio, y cómo empezar a sanar con un gesto pequeño. Sanación emocional, paz interior y amor propio en menos de un minuto. Haz el reto de hoy y cuéntame cómo te fue.",
+ "hashtags": [
+  "#sanacionemocional",
+  "#pazinterior",
+  "#amorpropio",
+  "#heridasemocionales",
+  "#relaciones",
+  "#bienestaremocional",
+  "#germancho",
+  "#retodehoy"
+ ],
+ "miniatura": {
+  "texto": "Recupera tu paz",
+  "emocion": "tristeza",
+  "objeto": "taza humeante",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "¿Sientes que hay algo en ti que no te deja estar en paz, aunque todo afuera parezca normal?",
+   "emocion": "tristeza",
+   "objeto": "taza humeante",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon character lying down next to a steaming cup, warm soft light",
+   "broll": "person looking out window",
+   "segundos": 6
+  },
+  {
+   "n": 2,
+   "texto": "Tranquilo, no estás roto. Eso que duele se llama herida emocional, y tiene cura en el sentido más humano: se puede mirar, entender y aliviar.",
+   "emocion": "alegria",
+   "objeto": "taza con vapor",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "friendly cartoon barista with open arms offering a coffee cup",
+   "broll": "warm coffee pouring",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Se nota en reacciones que no entiendes: te molesta de más un silencio, te da miedo que te dejen, o evitas pedir lo que necesitas.",
+   "emocion": "sorpresa",
+   "objeto": "cuaderno abierto",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at an open notebook with question marks",
+   "broll": "person writing notebook",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Casi siempre viene de atrás: una infancia, una pérdida, un vínculo que te dejó una huella. Hoy reaccionas con esa memoria, no con lo que pasa ahora.",
+   "emocion": "tristeza",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a staircase of memories, soft sepia tones",
+   "broll": "old family photographs",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Y si no la miras, se repite: en tu pareja, en tu familia, en cómo te hablas a ti. El amor empieza por no abandonarte, y no por encontrar a alguien que te arregle.",
+   "emocion": "miedo",
+   "objeto": "dos tazas",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character sitting on a stool between two cups, one cracked",
+   "broll": "couple sitting apart",
+   "segundos": 11
+  },
+  {
+   "n": 6,
+   "texto": "Sanar no es olvidar. Es dejar de pelear con lo que sentiste, ponerle nombre y tratarte con la ternura que le darías a un amigo. Si pesa mucho, un terapeuta es un gran aliado.",
+   "emocion": "alegria",
+   "objeto": "mano en el pecho",
+   "pose": "cambio",
+   "prompt_visual": "cartoon character placing hand on heart, soft glow, calm expression",
+   "broll": "hand on chest calm",
+   "segundos": 11
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: toma tu cuaderno y escribe una frase que empiece con «Me dolió cuando…». Sin juzgarla. Solo mírala cinco minutos. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign reading challenge of the day, notebook and pencil",
+   "broll": "writing in journal morning",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno una frase que empiece con «Me dolió cuando…» y léela en voz baja, sin juzgarla, durante cinco minutos como máximo.",
+ "ganchos_alternativos": [
+  "Dicen que el tiempo lo cura todo, pero hay dolores que el tiempo solo esconde. ¿Y si tu falta de paz no es cansancio, sino algo viejo que nunca miraste?",
+  "Hace años perdí la calma sin saber por qué. Hasta que entendí que no era el presente: era una herida vieja haciendo ruido. Si te pasa, escucha esto.",
+  "¿Sientes que hay algo en ti que no te deja estar en paz? No es mala suerte ni falta de ganas: es una herida que pide que la mires."
+ ],
+ "palabras": 190,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

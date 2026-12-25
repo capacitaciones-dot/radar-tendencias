@@ -1,0 +1,108 @@
+{
+ "titulo": "5 hábitos que DEBES retomar antes de que acabe el año",
+ "titulos_alternativos": [
+  "5 cosas de tu cuerpo que arreglas hoy (y mañana lo agradeces)",
+  "Noviembre llega: 5 hábitos para no llegar quemado"
+ ],
+ "descripcion": "Cinco hábitos simples de sueño, estrés y movimiento para llegar con energía a fin de año, sin dietas locas ni promesas mágicas. Pequeñas acciones de bienestar laboral y salud que cabe en tu día. Haz el reto de hoy y cuéntame cómo te fue en comentarios. Si tienes síntomas, consulta a un profesional.",
+ "hashtags": [
+  "#salud",
+  "#habitos",
+  "#bienestar",
+  "#sueño",
+  "#estres",
+  "#bienestarlaboral",
+  "#SoyIntegral",
+  "#CafeConProposito"
+ ],
+ "miniatura": {
+  "texto": "5 HÁBITOS ANTES DE NOVIEMBRE",
+  "emocion": "sorpresa",
+  "objeto": "taza de café con un calendario",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Octubre se acaba, y tu cuerpo ya va pidiendo auxilio. Te cuento cinco hábitos para llegar mejor a fin de año.",
+   "emocion": "sorpresa",
+   "objeto": "calendario",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a torn calendar page, warm cafe background",
+   "broll": "calendar pages flipping",
+   "segundos": 9
+  },
+  {
+   "n": 2,
+   "texto": "Primero: una hora fija para dormir. No ocho horas perfectas, solo la misma hora. Tu cuerpo ama la rutina, igual que tu café de las mañanas.",
+   "emocion": "alegria",
+   "objeto": "reloj",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista beside a big bedside clock at night, calm blue tones",
+   "broll": "bedroom night alarm clock",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Segundo: pantallas fuera veinte minutos antes de dormir. Deja el celular lejos de la cama. El cuaderno sí puede quedarse.",
+   "emocion": "tristeza",
+   "objeto": "celular",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign with a crossed-out phone, soft night light",
+   "broll": "phone on nightstand night",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Tercero: cinco minutos de pausa activa cada dos horas de trabajo. Levántate, estira el cuello, camina hasta la ventana. Tu espalda te lo va a agradecer.",
+   "emocion": "alegria",
+   "objeto": "silla de oficina",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista stretching arms up next to an office chair, bright office",
+   "broll": "office stretching break",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Cuarto: agua antes del café. Un vaso al despertar. Así de simple. El café es compañero, no sustituto del agua.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista on a stool with a glass of water next to coffee cups, morning kitchen",
+   "broll": "glass of water morning",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Quinto: tres respiraciones lentas cuando sientas que el estrés te agarra el cuello. Inhalas cuatro segundos, sueltas seis. Se hace en cualquier lugar, hasta en una reunión.",
+   "emocion": "alegria",
+   "objeto": "pecho con aire",
+   "pose": "agachado",
+   "prompt_visual": "cartoon barista breathing deeply with eyes closed, soft glow around chest",
+   "broll": "person deep breathing calm",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: elige solo uno de los cinco y ponlo en tu cuaderno con una hora exacta. Menos de cinco minutos. Y cuéntame en comentarios cuál elegiste. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y taza",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a small staircase of notebooks with a coffee cup at the top",
+   "broll": "writing in notebook coffee",
+   "segundos": 11
+  }
+ ],
+ "reto_de_hoy": "Elige uno de los cinco hábitos, anótalo en tu cuaderno con una hora exacta (por ejemplo: dormir a las 10:30) y compártelo en comentarios.",
+ "ganchos_alternativos": [
+  "¿Te ha pasado que llegas a noviembre sin energía y no sabes por qué? Quedan semanas: te dejo cinco hábitos para llegar mejor a fin de año.",
+  "Dato incómodo: no necesitas más fuerza de voluntad, necesitas hábitos más pequeños. Y octubre se acaba: te dejo cinco para llegar mejor a fin de año.",
+  "El año pasado llegué a diciembre agotado, con la espalda tiesa y el sueño roto. Este año, antes de noviembre, hice cinco cambios. Te los cuento."
+ ],
+ "palabras": 173,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
