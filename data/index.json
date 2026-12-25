@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T09:07:13Z",
+ "actualizado": "2026-12-25T09:03:09Z",
  "perfiles": [
   {
    "id": "barista_es",
@@ -7,7 +7,7 @@
    "nicho": "Amor (Equilíbrate)",
    "idioma": "es",
    "formato": "shorts",
-   "generado": "2026-12-24T09:07:13Z",
+   "generado": "2026-12-25T09:03:09Z",
    "videos": 0,
    "canales": 0
   },
@@ -17,9 +17,9 @@
    "nicho": "Amor (Equilíbrate)",
    "idioma": "en",
    "formato": "largo",
-   "generado": "2026-12-24T09:07:13Z",
-   "videos": 29,
-   "canales": 9
+   "generado": "2026-12-25T09:03:09Z",
+   "videos": 12,
+   "canales": 8
   },
   {
    "id": "equilibrate_es",
@@ -27,9 +27,9 @@
    "nicho": "Amor (Equilíbrate)",
    "idioma": "es",
    "formato": "largo",
-   "generado": "2026-12-24T09:07:13Z",
-   "videos": 44,
-   "canales": 12
+   "generado": "2026-12-25T09:03:09Z",
+   "videos": 31,
+   "canales": 14
   },
   {
    "id": "mercado_coaching_es",
@@ -37,9 +37,9 @@
    "nicho": "Mercado coaching y cursos",
    "idioma": "es",
    "formato": "largo",
-   "generado": "2026-12-24T09:07:13Z",
-   "videos": 132,
-   "canales": 96
+   "generado": "2026-12-25T09:03:09Z",
+   "videos": 58,
+   "canales": 51
   },
   {
    "id": "mitribu_en",
@@ -47,8 +47,8 @@
    "nicho": "Dinero (Mi Tribu)",
    "idioma": "en",
    "formato": "shorts",
-   "generado": "2026-12-24T09:07:13Z",
-   "videos": 6,
+   "generado": "2026-12-25T09:03:09Z",
+   "videos": 9,
    "canales": 5
   },
   {
@@ -57,8 +57,8 @@
    "nicho": "Dinero (Mi Tribu)",
    "idioma": "es",
    "formato": "shorts",
-   "generado": "2026-12-24T09:07:13Z",
-   "videos": 14,
+   "generado": "2026-12-25T09:03:09Z",
+   "videos": 16,
    "canales": 11
   },
   {
@@ -67,9 +67,9 @@
    "nicho": "Salud (Soy Integral)",
    "idioma": "en",
    "formato": "largo",
-   "generado": "2026-12-24T09:07:13Z",
-   "videos": 15,
-   "canales": 7
+   "generado": "2026-12-25T09:03:09Z",
+   "videos": 18,
+   "canales": 11
   },
   {
    "id": "soyintegral_es",
@@ -77,10 +77,10 @@
    "nicho": "Salud (Soy Integral)",
    "idioma": "es",
    "formato": "largo",
-   "generado": "2026-12-24T09:07:13Z",
-   "videos": 25,
-   "canales": 10
+   "generado": "2026-12-25T09:03:09Z",
+   "videos": 69,
+   "canales": 27
   }
  ],
- "cuota_usada_hoy": 6994
+ "cuota_usada_hoy": 6856
 }
