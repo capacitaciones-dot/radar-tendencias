@@ -479,7 +479,7 @@
    "estado": "error",
    "produccion_id": "",
    "resultado": "error: RuntimeError: ElevenLabs 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and a",
-   "producido_en": "2026-12-25T10:25:40"
+   "producido_en": "2026-12-26T10:13:20"
   },
   {
    "id": "soyintegral_es-20261207-C",
@@ -508,7 +508,7 @@
    "estado": "error",
    "produccion_id": "",
    "resultado": "error: RuntimeError: ElevenLabs 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and a",
-   "producido_en": "2026-12-25T10:26:07"
+   "producido_en": "2026-12-26T10:13:47"
   },
   {
    "id": "soyintegral_es-20261211-S",
@@ -526,7 +526,7 @@
    "estado": "error",
    "produccion_id": "",
    "resultado": "error: RuntimeError: ElevenLabs 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and a",
-   "producido_en": "2026-12-25T10:26:54"
+   "producido_en": "2026-12-26T10:14:30"
   },
   {
    "id": "soyintegral_es-20261211-R",

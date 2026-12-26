@@ -765,7 +765,7 @@
    "estado": "error",
    "produccion_id": "",
    "resultado": "error: RuntimeError: ElevenLabs 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and a",
-   "producido_en": "2026-12-25T10:25:53"
+   "producido_en": "2026-12-26T10:13:33"
   },
   {
    "id": "equilibrate_es-20261207-C",
@@ -794,7 +794,7 @@
    "estado": "error",
    "produccion_id": "",
    "resultado": "error: RuntimeError: ElevenLabs 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and a",
-   "producido_en": "2026-12-25T10:26:23"
+   "producido_en": "2026-12-26T10:13:59"
   },
   {
    "id": "equilibrate_es-20261208-V",
@@ -825,7 +825,7 @@
    "estado": "error",
    "produccion_id": "",
    "resultado": "error: RuntimeError: ElevenLabs 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and a",
-   "producido_en": "2026-12-25T10:27:24"
+   "producido_en": "2026-12-26T10:15:04"
   },
   {
    "id": "equilibrate_es-20261210-S",

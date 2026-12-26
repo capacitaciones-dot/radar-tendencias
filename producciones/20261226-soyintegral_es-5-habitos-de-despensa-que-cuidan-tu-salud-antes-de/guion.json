@@ -1,0 +1,108 @@
+{
+ "titulo": "5 hábitos de despensa que cuidan tu salud (antes de diciembre)",
+ "titulos_alternativos": [
+  "5 cosas que tu cuerpo agradece antes de que acabe el año",
+  "Antes de que llegue diciembre: 5 hábitos que sí te cuidan"
+ ],
+ "descripcion": "Octubre se acaba y diciembre llega con prisa, antojos y poco sueño. Cinco hábitos de despensa, agua, descanso y estrés para cuidar tu cuerpo y tu trabajo sin vivir con miedo. Si tienes síntomas, consulta a un profesional. Haz el reto de hoy y cuéntamelo en comentarios.",
+ "hashtags": [
+  "#SoyIntegral",
+  "#Salud",
+  "#HabitosSaludables",
+  "#Bienestar",
+  "#Sueño",
+  "#EstresLaboral",
+  "#CafeConPropósito",
+  "#Germancho"
+ ],
+ "miniatura": {
+  "texto": "SE ACABA OCTUBRE",
+  "emocion": "sorpresa",
+  "objeto": "taza de café con calendario",
+  "pose": "letrero"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Octubre se acaba, y tu cuerpo llega a diciembre con lo que le dejes ahora. Son cinco hábitos. Cuéntalos conmigo.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con octubre tachado",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign with a calendar page almost finished, warm colors",
+   "broll": "calendar pages falling",
+   "segundos": 8
+  },
+  {
+   "n": 2,
+   "texto": "No es para que vivas con miedo. Es para que te adelantes, como quien deja la taza lista antes de dormir.",
+   "emocion": "alegria",
+   "objeto": "taza lista sobre la mesa",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista smiling with arms open next to a ready coffee cup",
+   "broll": "morning coffee table",
+   "segundos": 7
+  },
+  {
+   "n": 3,
+   "texto": "Uno: despensa con base sencilla. Fruta, legumbres, avena, algo de proteína. Lo básico te evita decidir cansado.",
+   "emocion": "alegria",
+   "objeto": "bolsa de despensa con frijol y avena",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a grocery bag with beans and oats",
+   "broll": "pantry healthy staples",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Dos: agua a la vista. Una botella en tu escritorio le gana a cualquier buena intención.",
+   "emocion": "alegria",
+   "objeto": "botella de agua en el escritorio",
+   "pose": "agachado",
+   "prompt_visual": "cartoon barista crouching to place a water bottle on a desk",
+   "broll": "water bottle desk",
+   "segundos": 7
+  },
+  {
+   "n": 5,
+   "texto": "Tres: hora fija para dormir. Diciembre te va a robar horas; defiende al menos una. Cuatro: pausa de cinco minutos entre tareas.",
+   "emocion": "alegria",
+   "objeto": "reloj despertador",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with cups beside an alarm clock",
+   "broll": "person sleeping peacefully",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Cinco: una caminata corta al día. No es entrenar, es soltar la tensión que se acumula en el cuerpo.",
+   "emocion": "alegria",
+   "objeto": "zapatos de caminar",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a small staircase with walking shoes at the bottom",
+   "broll": "short walk park",
+   "segundos": 7
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: toma una hoja y escribe cuál de los cinco vas a empezar esta noche. Solo uno. Y si hay síntomas, consulta a un profesional. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista waving next to an open notebook and pencil",
+   "broll": "writing in notebook",
+   "segundos": 10
+  }
+ ],
+ "reto_de_hoy": "Escribe en una hoja cuál de los cinco hábitos empiezas esta noche y déjalo a la vista donde lo veas mañana.",
+ "ganchos_alternativos": [
+  "¿Cuántos días te quedan de octubre? Pocos. Y tu cuerpo ya está pidiendo ajustes. Son cinco hábitos. Cuéntalos conmigo.",
+  "Dato: diciembre llega, y el sueño, el estrés y la comida suelen desordenarse todos juntos. Por eso hoy van cinco hábitos para adelantarte.",
+  "El año pasado llegué a diciembre sin dormir y comiendo cualquier cosa. Me costó enero. Hoy te cuento cinco hábitos para que no te pase."
+ ],
+ "palabras": 147,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

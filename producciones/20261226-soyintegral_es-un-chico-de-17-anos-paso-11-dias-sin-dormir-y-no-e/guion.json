@@ -1,0 +1,109 @@
+{
+ "titulo": "Un chico de 17 años pasó 11 días sin dormir… y no enloqueció",
+ "titulos_alternativos": [
+  "Un chico de 17 años desafió al sueño 11 días… y los científicos miraban",
+  "Randy Gardner no durmió 264 horas… y el final no fue el que esperaban"
+ ],
+ "descripcion": "Entre diciembre de 1963 y enero de 1964, en San Diego, un chico de 17 años decidió no dormir por un proyecto de feria de ciencias. Cuentan que un investigador de Stanford fue a mirarlo de cerca, y que muchos esperaban un desenlace grave.\nFuente: William Dement, The Promise of Sleep (1999); Stanford Medicine.\n¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo.",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#salud",
+  "#sueño",
+  "#bienestar",
+  "#habitos"
+ ],
+ "miniatura": {
+  "texto": "11 DÍAS SIN DORMIR",
+  "emocion": "sorpresa",
+  "objeto": "taza de café y reloj despertador",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Un chico de 17 años pasó once días sin dormir. Y los científicos miraban.",
+   "emocion": "sorpresa",
+   "objeto": "reloj despertador",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise next to a giant alarm clock, warm cafe colors",
+   "broll": "alarm clock night",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que fue entre diciembre de 1963 y enero de 1964, en San Diego, California. Randy Gardner tenía 17 años y un proyecto para la feria de ciencias: quedarse despierto todo el tiempo que pudiera.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista waving, holding a notebook, 1960s San Diego teenage bedroom background",
+   "broll": "1960s San Diego",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Sus amigos Bruce McAllister y Joe Marciano lo ayudaron a mantenerse despierto. Y un investigador del sueño de Stanford, William Dement, se sumó para observarlo de cerca.",
+   "emocion": "expectativa",
+   "objeto": "taza de café",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at three friends and a scientist watching a teenager, vintage 1960s style",
+   "broll": "1960s sleep laboratory",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Pasaron las noches, una tras otra. Randy empezó a olvidar cosas, a perder la concentración y a ponerse de mal humor. Todo el mundo esperaba lo peor: un colapso mental grave.",
+   "emocion": "tensión",
+   "objeto": "taza vacía",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon barista looking exhausted beside an empty coffee cup, dim night light, clock hands spinning",
+   "broll": "sleepless night bed",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Aguantó 264 horas. Unos once días enteros. Cuentan que los científicos esperaban un desastre, y no lo hubo.",
+   "emocion": "asombro",
+   "objeto": "cronómetro",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with open arms in amazement, giant stopwatch reading 264 hours, bright warm light",
+   "broll": "stopwatch close up",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Cuando por fin se acostó, durmió unas 14 horas y 40 minutos. No tuvo que devolver cada hora perdida: se recuperó y volvió a un ritmo normal. Eso sí, Dement desaconsejó repetirlo.",
+   "emocion": "alivio",
+   "objeto": "almohada",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon barista sleeping peacefully on a pillow with a coffee cup nearby, soft morning light",
+   "broll": "person sleeping peacefully",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "El sueño no es una deuda que se paga hora por hora, pero tampoco es para ponerlo a prueba. Si duermes mal seguido, habla con un profesional. ¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "cercanía",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with two cups, one labeled need and one labeled habit, cozy cafe",
+   "broll": "coffee cup morning",
+   "segundos": 12
+  }
+ ],
+ "pregunta_final": "¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "reto_de_hoy": "¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "ganchos_alternativos": [
+  "Once días sin una sola siesta. Y el que lo intentó tenía 17 años.",
+  "Cuentan que un estudiante apagó el sueño por 264 horas, y que Stanford fue a mirar.",
+  "¿Qué pasa si no duermes once días seguidos? Un chico de 17 años lo averiguó."
+ ],
+ "palabras": 202,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-unestudiantepaso11diassi",
+ "visual": "broll"
+}

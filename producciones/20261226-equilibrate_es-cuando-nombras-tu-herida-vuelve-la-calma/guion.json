@@ -1,0 +1,117 @@
+{
+ "titulo": "Cuando nombras tu herida, vuelve la calma",
+ "titulos_alternativos": [
+  "Cuando dejas de negar lo que duele, respiras",
+  "Cuando te escuchas por dentro, regresa tu paz"
+ ],
+ "descripcion": "Si sientes cansancio emocional o repites los mismos vínculos, este corto es para ti. Germancho te muestra cómo nombrar tu herida emocional puede devolverte tranquilidad y paz interior, y cómo el amor propio empieza por no abandonarte. Si lo que sientes pesa mucho, busca también apoyo profesional. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#amorpropio",
+  "#sanacionemocional",
+  "#pazinterior",
+  "#bienestaremocional",
+  "#relaciones",
+  "#Germancho",
+  "#Equilibrate"
+ ],
+ "miniatura": {
+  "texto": "Nombra tu herida",
+  "emocion": "tristeza",
+  "objeto": "taza de café con un corazón de vapor",
+  "pose": "butaco_tazas"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "¿Y si ese cansancio que cargas no es de hoy, sino de una herida que nunca nombraste?",
+   "emocion": "tristeza",
+   "objeto": "taza de café humeante",
+   "pose": "butaco_tazas",
+   "prompt_visual": "tired cartoon barista sitting on a stool holding a steaming coffee cup, warm soft light",
+   "broll": "tired woman window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Eso de sentirte inquieto sin motivo, o de repetir el mismo tipo de relación una y otra vez, tiene origen. Y no, no es que seas raro.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno cerrado",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a closed notebook on a table, gentle warm tones",
+   "broll": "couple distance sadness",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Una herida emocional es una huella que dejó algo del pasado: una pérdida, una falta de cariño, un vínculo difícil. Y sin darte cuenta, hoy condiciona cómo amas.",
+   "emocion": "tristeza",
+   "objeto": "taza con una grieta",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching to look at a cracked coffee cup, soft golden light",
+   "broll": "cracked cup coffee",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Primer paso: deja de decir «no es para tanto». Ponle nombre a lo que sientes. Lo que se nombra, pierde parte de su poder.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno abierto y lápiz",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign with a blank line, open notebook and pencil beside",
+   "broll": "writing journal pen",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Segundo paso: entiende que ese patrón tuvo sentido alguna vez. No te juzgues, mírate con la paciencia que le darías a alguien que quieres.",
+   "emocion": "alegria",
+   "objeto": "mano sobre el corazón",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character with open arms and a gentle smile, hand over heart, warm glow",
+   "broll": "hand on heart calm",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Una pareja no es la solución a tu herida, es un espejo. El amor empieza por no abandonarte a ti.",
+   "emocion": "alegria",
+   "objeto": "espejo pequeño",
+   "pose": "cambio",
+   "prompt_visual": "cartoon character looking into a small hand mirror, soft smile, warm background",
+   "broll": "woman mirror smile",
+   "segundos": 7
+  },
+  {
+   "n": 7,
+   "texto": "Sanar es gradual, y está bien pedir ayuda. Si pesa mucho, un profesional puede acompañarte en este camino.",
+   "emocion": "alegria",
+   "objeto": "escalera de tres peldaños",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a short three-step staircase, hopeful warm light",
+   "broll": "steps sunrise walking",
+   "segundos": 7
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: escribe en tu cuaderno una frase que empiece con «Me duele que...» y léela en voz baja, sin juzgarte. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y taza de café",
+   "pose": "saludando",
+   "prompt_visual": "cartoon character waving beside an open notebook and a coffee cup, cheerful warm colors",
+   "broll": "writing notebook coffee",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno una frase que empiece con «Me duele que...» y léela en voz baja, sin juzgarte.",
+ "ganchos_alternativos": [
+  "¿Cuántas veces has terminado en la misma historia de amor, solo que con otra persona? Quizás no es mala suerte: puede ser una herida que sigue hablando por ti.",
+  "Te voy a contradecir: no estás cansado por lo que hiciste hoy. Estás cansado por lo que llevas años sin nombrar, y eso aparece en cómo amas.",
+  "Hace años yo decía «estoy bien» mientras por dentro me quedaba sin calma, y me costaba entender por qué mis vínculos se repetían. Ese día aprendí que lo que no nombras, se queda."
+ ],
+ "palabras": 185,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
