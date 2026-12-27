@@ -1,169 +1,101 @@
 {
  "perfil": "mitribu_es",
  "canal": "Mi Tribu · Dinero",
- "generado": "2026-12-20T08:58:44",
+ "generado": "2026-12-27T09:00:56",
  "canales": [
   {
-   "canal_id": "UC4LT5IP-BWKiDT_hj_cCtaQ",
-   "canal": "EconomiaGlobal",
-   "url": "https://www.youtube.com/channel/UC4LT5IP-BWKiDT_hj_cCtaQ",
-   "suscriptores": 2530,
-   "pais": "AR",
-   "n_virales_radar": 6,
+   "canal_id": "UCG4bHXdgBbAo0wsmWF2z8Tg",
+   "canal": "Úrsula Mendoza ",
+   "url": "https://www.youtube.com/channel/UCG4bHXdgBbAo0wsmWF2z8Tg",
+   "suscriptores": 5820,
+   "pais": "MX",
+   "n_virales_radar": 8,
    "videos_analizados": 30,
-   "videos_por_semana": 15.0,
-   "pct_shorts": 100,
-   "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 58,
-   "mediana_vistas": 21406.5,
-   "vistas_top": 277816,
-   "outlier_top": 13.0,
-   "engagement_medio": 0.0013,
+   "videos_por_semana": 0.9,
+   "pct_shorts": 47,
+   "duracion_media_largos_min": 7.8,
+   "duracion_media_shorts_s": 40,
+   "mediana_vistas": 17098.0,
+   "vistas_top": 359902,
+   "outlier_top": 21.0,
+   "engagement_medio": 0.0025,
    "horas_publicacion": [
-    "15:00",
-    "10:00",
-    "14:00"
+    "08:00",
+    "07:00",
+    "17:00"
    ],
    "dias_publicacion": [
     "mié",
-    "lun",
-    "jue"
-   ],
-   "pct_titulos_con_numero": 10,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "Cómo calcular cuánto dinero necesitas para vivir de inversiones seguras sin ser millonario",
-     "vistas": 277816,
-     "duracion_s": 54,
-     "url": "https://www.youtube.com/watch?v=_oGslBl7RrI",
-     "miniatura": "https://i.ytimg.com/vi/_oGslBl7RrI/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Acciones o ETF durante 30 años",
-     "vistas": 81422,
-     "duracion_s": 74,
-     "url": "https://www.youtube.com/watch?v=jdsTQTuEIKs",
-     "miniatura": "https://i.ytimg.com/vi/jdsTQTuEIKs/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Qué pasa si un país simplemente compra todo afuera cuando imprime más dinero",
-     "vistas": 78466,
-     "duracion_s": 49,
-     "url": "https://www.youtube.com/watch?v=_6VrrIGXl1Q",
-     "miniatura": "https://i.ytimg.com/vi/_6VrrIGXl1Q/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Formas legales en las que los ricos evitan pagar impuestos altos",
-     "vistas": 67746,
-     "duracion_s": 63,
-     "url": "https://www.youtube.com/watch?v=lLB1UIuGRjE",
-     "miniatura": "https://i.ytimg.com/vi/lLB1UIuGRjE/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Los BANCOS te MULTAN ¿Por Pagar?",
-     "vistas": 64216,
-     "duracion_s": 59,
-     "url": "https://www.youtube.com/watch?v=34DaX1_dQVQ",
-     "miniatura": "https://i.ytimg.com/vi/34DaX1_dQVQ/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCRu8en_SYnrk3YAaTEnlaTg",
-   "canal": "OtisMMA",
-   "url": "https://www.youtube.com/channel/UCRu8en_SYnrk3YAaTEnlaTg",
-   "suscriptores": 4900,
-   "pais": "EC",
-   "n_virales_radar": 5,
-   "videos_analizados": 30,
-   "videos_por_semana": 8.4,
-   "pct_shorts": 97,
-   "duracion_media_largos_min": 7.9,
-   "duracion_media_shorts_s": 39,
-   "mediana_vistas": 28145.0,
-   "vistas_top": 637869,
-   "outlier_top": 22.7,
-   "engagement_medio": 0.0362,
-   "horas_publicacion": [
-    "10:00",
-    "16:00",
-    "11:00"
-   ],
-   "dias_publicacion": [
-    "jue",
-    "mar",
-    "mié"
-   ],
-   "pct_titulos_con_numero": 13,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "😳 ¡El INFERNAL corte de peso de Charles Oliveira!  #ufc #mma #ufcshorts #charlesoliveira #diegolopes",
-     "vistas": 637869,
-     "duracion_s": 43,
-     "url": "https://www.youtube.com/watch?v=stAmPrIV5wk",
-     "miniatura": "https://i.ytimg.com/vi/stAmPrIV5wk/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¡Imanol Rodríguez encaró a Jon Jones por defender a su padre! 😳🔥#ufc  #mma #ufcshorts #jonjones",
-     "vistas": 293138,
-     "duracion_s": 46,
-     "url": "https://www.youtube.com/watch?v=OnDlFER9VbM",
-     "miniatura": "https://i.ytimg.com/vi/OnDlFER9VbM/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Paddy Pimblett SOMETIÓ a 10 MARINES consecutivamente 💀🥋 #ufc #mma #ufcshorts #paddypimblett",
-     "vistas": 221176,
-     "duracion_s": 35,
-     "url": "https://www.youtube.com/watch?v=a6u9k9IzB1M",
-     "miniatura": "https://i.ytimg.com/vi/a6u9k9IzB1M/maxresdefault.jpg"
-    },
-    {
-     "titulo": "😴 ¡Raúl Rosas Jr. se quedó dormido en plena pelea de UFC! 😂 #ufc #mma #ufcshorts #carlosprates",
-     "vistas": 101955,
-     "duracion_s": 28,
-     "url": "https://www.youtube.com/watch?v=ELTW6ucd8N0",
-     "miniatura": "https://i.ytimg.com/vi/ELTW6ucd8N0/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¡Este fan pagó hasta $800.000 por ponerle el cinturón BMF a Diego Lopes! 💰 #ufc #mma  #ufcshorts",
-     "vistas": 84286,
-     "duracion_s": 39,
-     "url": "https://www.youtube.com/watch?v=yyBzj_MHoJk",
-     "miniatura": "https://i.ytimg.com/vi/yyBzj_MHoJk/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCQJQGYlUZgxVsbXUOeVunNw",
-   "canal": "Rutina Stick",
-   "url": "https://www.youtube.com/channel/UCQJQGYlUZgxVsbXUOeVunNw",
-   "suscriptores": 8040,
-   "pais": "ES",
-   "n_virales_radar": 4,
-   "videos_analizados": 30,
-   "videos_por_semana": 8.4,
-   "pct_shorts": 90,
-   "duracion_media_largos_min": 11.9,
-   "duracion_media_shorts_s": 44,
-   "mediana_vistas": 12455.0,
-   "vistas_top": 554843,
-   "outlier_top": 44.5,
-   "engagement_medio": 0.0501,
-   "horas_publicacion": [
-    "11:00",
-    "10:00",
-    "12:00"
-   ],
-   "dias_publicacion": [
-    "mar",
     "sáb",
-    "lun"
+    "mar"
+   ],
+   "pct_titulos_con_numero": 23,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "¿Quién está manifestando el 2030? 🔥 #luxurylifestyle   #millionairemindset #millionaire #business",
+     "vistas": 359902,
+     "duracion_s": 12,
+     "url": "https://www.youtube.com/watch?v=wDPB4YY_v9s",
+     "miniatura": "https://i.ytimg.com/vi/wDPB4YY_v9s/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Vamos 2028  #money #abundancia #millionairevibes #manifestación #motivation #millionairesworldwide",
+     "vistas": 349873,
+     "duracion_s": 13,
+     "url": "https://www.youtube.com/watch?v=0ANdSOKoQ48",
+     "miniatura": "https://i.ytimg.com/vi/0ANdSOKoQ48/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Manifestando  #abundancia #money #millionairevibes #manifestación #millionairesworldwide #motivation",
+     "vistas": 256475,
+     "duracion_s": 19,
+     "url": "https://www.youtube.com/watch?v=1fLkzTmjbFg",
+     "miniatura": "https://i.ytimg.com/vi/1fLkzTmjbFg/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Así vive alguien que ya no pide… solo recibe 💎⚡ #wealthmindset #nextlevel #luxury #abundance #dj",
+     "vistas": 169721,
+     "duracion_s": 13,
+     "url": "https://www.youtube.com/watch?v=b5ez9VSc4Sc",
+     "miniatura": "https://i.ytimg.com/vi/b5ez9VSc4Sc/maxresdefault.jpg"
+    },
+    {
+     "titulo": "RUMBO AL 1%·  #disciplina #motivacion #crecimientopersonal #exito #foco  #abundancia #motivation",
+     "vistas": 161902,
+     "duracion_s": 67,
+     "url": "https://www.youtube.com/watch?v=wQxjlXMVkp8",
+     "miniatura": "https://i.ytimg.com/vi/wQxjlXMVkp8/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCwQ5vLJBz7Nmv1bIE37CWBA",
+   "canal": "El Antiguo Herbolario",
+   "url": "https://www.youtube.com/channel/UCwQ5vLJBz7Nmv1bIE37CWBA",
+   "suscriptores": 7490,
+   "pais": "",
+   "n_virales_radar": 6,
+   "videos_analizados": 30,
+   "videos_por_semana": 8.1,
+   "pct_shorts": 100,
+   "duracion_media_largos_min": 0,
+   "duracion_media_shorts_s": 27,
+   "mediana_vistas": 56729.0,
+   "vistas_top": 543994,
+   "outlier_top": 9.6,
+   "engagement_medio": 0.0202,
+   "horas_publicacion": [
+    "14:00",
+    "15:00",
+    "13:00"
+   ],
+   "dias_publicacion": [
+    "lun",
+    "vie",
+    "dom"
    ],
    "pct_titulos_con_numero": 17,
    "pct_videos_con_oferta": 0,
@@ -171,39 +103,175 @@
    "plataformas": [],
    "top5": [
     {
-     "titulo": "Negocios Aburridos que Dejan Mucho dinero. #stickman #negocios #dibujo #animación #finanzas #rico",
-     "vistas": 554843,
-     "duracion_s": 50,
-     "url": "https://www.youtube.com/watch?v=70_HuFrWRHM",
-     "miniatura": "https://i.ytimg.com/vi/70_HuFrWRHM/maxresdefault.jpg"
+     "titulo": "Ritual de abundancia de Año Nuevo.",
+     "vistas": 543994,
+     "duracion_s": 26,
+     "url": "https://www.youtube.com/watch?v=adwsKqMTfKM",
+     "miniatura": "https://i.ytimg.com/vi/adwsKqMTfKM/maxresdefault.jpg"
     },
     {
-     "titulo": "Negocios Aburridos que Dejan Mucho dinero #stickman #negocios #dinero #animación #dibujo #finanzas",
-     "vistas": 351878,
-     "duracion_s": 54,
-     "url": "https://www.youtube.com/watch?v=FVpIjwJfHCU",
-     "miniatura": "https://i.ytimg.com/vi/FVpIjwJfHCU/maxresdefault.jpg"
+     "titulo": "Ritual para atraer riqueza",
+     "vistas": 489128,
+     "duracion_s": 26,
+     "url": "https://www.youtube.com/watch?v=Br46oeyZQ00",
+     "miniatura": "https://i.ytimg.com/vi/Br46oeyZQ00/maxresdefault.jpg"
     },
     {
-     "titulo": "Negocios Aburridos que Dejan Mucho dinero #stickman #negocios #dibujo #animación #finanzas #dinero",
-     "vistas": 185677,
-     "duracion_s": 40,
-     "url": "https://www.youtube.com/watch?v=C7v2jqoSqPA",
-     "miniatura": "https://i.ytimg.com/vi/C7v2jqoSqPA/maxresdefault.jpg"
+     "titulo": "Limpia tu hogar antes de Navidad.",
+     "vistas": 465544,
+     "duracion_s": 35,
+     "url": "https://www.youtube.com/watch?v=Z87lNVdymow",
+     "miniatura": "https://i.ytimg.com/vi/Z87lNVdymow/maxresdefault.jpg"
     },
     {
-     "titulo": "Negocios Que Siempre Funcionarán. #stickman #negocios #dinero #finazas #dibujo #animación #rico",
-     "vistas": 103384,
-     "duracion_s": 34,
-     "url": "https://www.youtube.com/watch?v=FXB-u88Zn5M",
-     "miniatura": "https://i.ytimg.com/vi/FXB-u88Zn5M/maxresdefault.jpg"
+     "titulo": "5 rituales para alejar las malas energías.",
+     "vistas": 335998,
+     "duracion_s": 25,
+     "url": "https://www.youtube.com/watch?v=dQ0E_SMPIME",
+     "miniatura": "https://i.ytimg.com/vi/dQ0E_SMPIME/maxresdefault.jpg"
     },
     {
-     "titulo": "Negocios Aburridos que Dejan Mucho dinero. #stickman #negocios #dibujo #animación #dinero #finanzas",
-     "vistas": 67693,
+     "titulo": "Atrae la buena suerte en 2027.",
+     "vistas": 279704,
+     "duracion_s": 31,
+     "url": "https://www.youtube.com/watch?v=NOhxc18w3L4",
+     "miniatura": "https://i.ytimg.com/vi/NOhxc18w3L4/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCn0GzNb9-ixolhNBSn4CJ8g",
+   "canal": "CortosCortisimos",
+   "url": "https://www.youtube.com/channel/UCn0GzNb9-ixolhNBSn4CJ8g",
+   "suscriptores": 1490,
+   "pais": "ES",
+   "n_virales_radar": 4,
+   "videos_analizados": 30,
+   "videos_por_semana": 30.0,
+   "pct_shorts": 100,
+   "duracion_media_largos_min": 0,
+   "duracion_media_shorts_s": 43,
+   "mediana_vistas": 8959.5,
+   "vistas_top": 60555,
+   "outlier_top": 6.8,
+   "engagement_medio": 0.0095,
+   "horas_publicacion": [
+    "10:00",
+    "12:00",
+    "08:00"
+   ],
+   "dias_publicacion": [
+    "mié",
+    "jue",
+    "vie"
+   ],
+   "pct_titulos_con_numero": 23,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "Xokas va a SACAR a Zeling: \"Cura muy poquito\" 🩹",
+     "vistas": 60555,
+     "duracion_s": 43,
+     "url": "https://www.youtube.com/watch?v=DogEuSoQ-PI",
+     "miniatura": "https://i.ytimg.com/vi/DogEuSoQ-PI/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Xokas se salta su NORMA por un suscriptor 🎁",
+     "vistas": 41356,
+     "duracion_s": 49,
+     "url": "https://www.youtube.com/watch?v=19bYDSnx5Rg",
+     "miniatura": "https://i.ytimg.com/vi/19bYDSnx5Rg/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Xokas a Zeling: \"Tú NO eres nueva, dime las horas\" 🎮",
+     "vistas": 27124,
+     "duracion_s": 39,
+     "url": "https://www.youtube.com/watch?v=MEjFOXi7Qwo",
+     "miniatura": "https://i.ytimg.com/vi/MEjFOXi7Qwo/maxresdefault.jpg"
+    },
+    {
+     "titulo": "AuronPlay: su casa NO tiene cerraduras 🔑",
+     "vistas": 26529,
      "duracion_s": 45,
-     "url": "https://www.youtube.com/watch?v=9kT_9_5_sgw",
-     "miniatura": "https://i.ytimg.com/vi/9kT_9_5_sgw/maxresdefault.jpg"
+     "url": "https://www.youtube.com/watch?v=ZLY4TFfXjbM",
+     "miniatura": "https://i.ytimg.com/vi/ZLY4TFfXjbM/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Xokas: gana en Navidad y contesta en AGOSTO 😂",
+     "vistas": 24829,
+     "duracion_s": 34,
+     "url": "https://www.youtube.com/watch?v=g0miApPbk_Y",
+     "miniatura": "https://i.ytimg.com/vi/g0miApPbk_Y/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCrztSGauCs6CGsqrliQuPqQ",
+   "canal": "Visto Asi",
+   "url": "https://www.youtube.com/channel/UCrztSGauCs6CGsqrliQuPqQ",
+   "suscriptores": 7100,
+   "pais": "PA",
+   "n_virales_radar": 4,
+   "videos_analizados": 30,
+   "videos_por_semana": 7.8,
+   "pct_shorts": 100,
+   "duracion_media_largos_min": 0,
+   "duracion_media_shorts_s": 76,
+   "mediana_vistas": 1921.0,
+   "vistas_top": 513624,
+   "outlier_top": 267.4,
+   "engagement_medio": 0.0315,
+   "horas_publicacion": [
+    "21:00",
+    "13:00",
+    "17:00"
+   ],
+   "dias_publicacion": [
+    "dom",
+    "jue",
+    "mié"
+   ],
+   "pct_titulos_con_numero": 3,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "¿Si Dios existe, por qué hay tanto sufrimiento en el mundo? 🤔Visto así  #sinfiltro #reflexiones",
+     "vistas": 513624,
+     "duracion_s": 82,
+     "url": "https://www.youtube.com/watch?v=6yt5G1GMdWw",
+     "miniatura": "https://i.ytimg.com/vi/6yt5G1GMdWw/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿Y SI NO TIENES DINERO PARA DAR? ¿Dios te va a querer menos? 😳🙏 | visto así  #sinfiltro",
+     "vistas": 292121,
+     "duracion_s": 128,
+     "url": "https://www.youtube.com/watch?v=l36sC7tcJt4",
+     "miniatura": "https://i.ytimg.com/vi/l36sC7tcJt4/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿Por qué algunos hombres casados buscan amantes? Visto así  #sinfiltro",
+     "vistas": 116900,
+     "duracion_s": 114,
+     "url": "https://www.youtube.com/watch?v=ce6tgYGs2Lc",
+     "miniatura": "https://i.ytimg.com/vi/ce6tgYGs2Lc/maxresdefault.jpg"
+    },
+    {
+     "titulo": "❤️ Si no es para siempre, no me lo presentes | Un abuelo habla del amor Visto así #sinfiltro",
+     "vistas": 108406,
+     "duracion_s": 103,
+     "url": "https://www.youtube.com/watch?v=XZ307mU8Pq0",
+     "miniatura": "https://i.ytimg.com/vi/XZ307mU8Pq0/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿HERENCIA PARA TODOS O RECOMPENSA PARA QUIEN CUIDÓ? 💔😕| Visto Así sin filtro #entrevista",
+     "vistas": 53525,
+     "duracion_s": 59,
+     "url": "https://www.youtube.com/watch?v=xnK204C1yyw",
+     "miniatura": "https://i.ytimg.com/vi/xnK204C1yyw/maxresdefault.jpg"
     }
    ]
   },
@@ -211,18 +279,18 @@
    "canal_id": "UCUFm8b_9cjgOoSs1BjIRpaw",
    "canal": "Historias de Palito",
    "url": "https://www.youtube.com/channel/UCUFm8b_9cjgOoSs1BjIRpaw",
-   "suscriptores": 2230,
+   "suscriptores": 2330,
    "pais": "",
-   "n_virales_radar": 4,
+   "n_virales_radar": 3,
    "videos_analizados": 30,
    "videos_por_semana": 5.4,
    "pct_shorts": 97,
    "duracion_media_largos_min": 6.4,
    "duracion_media_shorts_s": 57,
-   "mediana_vistas": 22861.5,
-   "vistas_top": 667826,
-   "outlier_top": 29.2,
-   "engagement_medio": 0.025,
+   "mediana_vistas": 13919.5,
+   "vistas_top": 668843,
+   "outlier_top": 48.1,
+   "engagement_medio": 0.0235,
    "horas_publicacion": [
     "10:00",
     "14:00"
@@ -232,7 +300,7 @@
     "mar",
     "jue"
    ],
-   "pct_titulos_con_numero": 7,
+   "pct_titulos_con_numero": 13,
    "pct_videos_con_oferta": 3,
    "ofertas": [],
    "plataformas": [
@@ -241,106 +309,38 @@
    "top5": [
     {
      "titulo": "Por qué los pobres trabajan más y ganan menos (un balde lo explica) 🪣",
-     "vistas": 667826,
+     "vistas": 668843,
      "duracion_s": 60,
      "url": "https://www.youtube.com/watch?v=xUZcGOyeT4Y",
      "miniatura": "https://i.ytimg.com/vi/xUZcGOyeT4Y/maxresdefault.jpg"
     },
     {
-     "titulo": "La diferencia entre ricos y pobres",
-     "vistas": 96898,
-     "duracion_s": 68,
-     "url": "https://www.youtube.com/watch?v=F7h1ugOKnoM",
-     "miniatura": "https://i.ytimg.com/vi/F7h1ugOKnoM/maxresdefault.jpg"
-    },
-    {
      "titulo": "¿Por qué hay gente que gana mucho y sigue pobre? 🪣",
-     "vistas": 89323,
+     "vistas": 89400,
      "duracion_s": 59,
      "url": "https://www.youtube.com/watch?v=7JWOyxr8ZD0",
      "miniatura": "https://i.ytimg.com/vi/7JWOyxr8ZD0/maxresdefault.jpg"
     },
     {
      "titulo": "Lo construyó 15 cm más corto… y salvó el puente 🌉🔥 #shorts",
-     "vistas": 55162,
+     "vistas": 55170,
      "duracion_s": 69,
      "url": "https://www.youtube.com/watch?v=FSXAINWP1bw",
      "miniatura": "https://i.ytimg.com/vi/FSXAINWP1bw/maxresdefault.jpg"
     },
     {
      "titulo": "El millonario le explicó cómo hacerse rico… y el pescador lo dejó callado 🎣 #shorts",
-     "vistas": 34105,
+     "vistas": 34178,
      "duracion_s": 35,
      "url": "https://www.youtube.com/watch?v=jVQPEDAvp7g",
      "miniatura": "https://i.ytimg.com/vi/jVQPEDAvp7g/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UC0fbk1hLQmVJyL5oj5N8_fA",
-   "canal": "Repostera Luciana",
-   "url": "https://www.youtube.com/channel/UC0fbk1hLQmVJyL5oj5N8_fA",
-   "suscriptores": 3640,
-   "pais": "",
-   "n_virales_radar": 4,
-   "videos_analizados": 30,
-   "videos_por_semana": 4.2,
-   "pct_shorts": 100,
-   "duracion_media_largos_min": 0,
-   "duracion_media_shorts_s": 42,
-   "mediana_vistas": 7363.5,
-   "vistas_top": 139761,
-   "outlier_top": 19.0,
-   "engagement_medio": 0.0324,
-   "horas_publicacion": [
-    "09:00",
-    "10:00",
-    "08:00"
-   ],
-   "dias_publicacion": [
-    "mié",
-    "jue",
-    "mar"
-   ],
-   "pct_titulos_con_numero": 20,
-   "pct_videos_con_oferta": 0,
-   "ofertas": [],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "La realidad de vender bolis / marcianos #emprendimiento  #reposteria  #frozen  #postres  #mujeres",
-     "vistas": 139761,
-     "duracion_s": 41,
-     "url": "https://www.youtube.com/watch?v=iIX320gKUqs",
-     "miniatura": "https://i.ytimg.com/vi/iIX320gKUqs/maxresdefault.jpg"
     },
     {
-     "titulo": "50 cupcakes para vender con 1 kilo de harina",
-     "vistas": 107992,
-     "duracion_s": 30,
-     "url": "https://www.youtube.com/watch?v=WWHe_QFwvo8",
-     "miniatura": "https://i.ytimg.com/vi/WWHe_QFwvo8/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Bombones Ferrero Rocher receta fácil y económica #emprendimiento  #chocolate #mujeres #postres",
-     "vistas": 58786,
-     "duracion_s": 43,
-     "url": "https://www.youtube.com/watch?v=hWuJT_6Uk6A",
-     "miniatura": "https://i.ytimg.com/vi/hWuJT_6Uk6A/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Truco para evitar los cupcakes quemados #emprendimiento  #cupcakes  #reposteria  #hack  #postres",
-     "vistas": 58044,
-     "duracion_s": 24,
-     "url": "https://www.youtube.com/watch?v=msBJDxTtzKI",
-     "miniatura": "https://i.ytimg.com/vi/msBJDxTtzKI/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Revelada receta de cake pops para vender 🍭 #emprendimiento #postres #reposteria #chocolate #recetas",
-     "vistas": 32030,
-     "duracion_s": 39,
-     "url": "https://www.youtube.com/watch?v=L4xKogIj_xI",
-     "miniatura": "https://i.ytimg.com/vi/L4xKogIj_xI/maxresdefault.jpg"
+     "titulo": "Pidió un grano de arroz… y dejó en la ruina al rey 🍚♟️ #shortsDescripción:",
+     "vistas": 32663,
+     "duracion_s": 67,
+     "url": "https://www.youtube.com/watch?v=lG1aeUtLlOA",
+     "miniatura": "https://i.ytimg.com/vi/lG1aeUtLlOA/maxresdefault.jpg"
     }
    ]
   }
@@ -348,80 +348,80 @@
  "analisis": {
   "formulas_titulo": [
    {
-    "plantilla": "¿Por qué [el pobre / el que gana mucho] termina [consecuencia de dinero que no esperas]?",
+    "plantilla": "¿Por qué [grupo A] termina [resultado injusto] mientras [grupo B] [resultado opuesto]? + emoji",
     "ejemplos": [
-     "¿Por qué hay gente que gana mucho y sigue pobre?",
-     "¿Por qué el pobre termina pagando más por lo mismo?",
-     "¿Por qué los ricos tienen cada vez más y los pobres empiezan de cero?"
+     "¿Por qué el pobre termina pagando más por lo mismo? ☔💸",
+     "¿Por qué hay gente que gana mucho y sigue pobre? 🪣",
+     "¿Por qué los ricos tienen cada vez más… y los pobres empiezan de cero?"
     ]
    },
    {
-    "plantilla": "[Opción A] o [Opción B]: dilema corto de dinero en 3 a 6 palabras",
+    "plantilla": "Haz/Pon/Quema [objeto cotidiano] y [beneficio concreto en tu casa o dinero]",
     "ejemplos": [
-     "GASTAR o INVERTIR",
-     "AUTO NUEVO o AUTO USADO?",
-     "Acciones o ETF durante 30 años"
+     "Pon esto en tu cocina y no faltará dinero",
+     "No empieces el año sin quemar esto",
+     "Atrae la buena suerte en 2027."
     ]
    },
    {
-    "plantilla": "Mismo punto de partida, distinto final: caso de dos personas",
+    "plantilla": "¿[Dilema moral o de pareja con dinero]? + gancho de debate sin filtro",
     "ejemplos": [
-     "Mismo sueldo, distinto final",
-     "José y Miguel: ¿quién gana?",
-     "La mesada que se volvió un millón"
+     "¿Pagar las cuentas significa que mantienes a tu pareja? 💰",
+     "¿Qué es peor: envejecer sin dinero o tener dinero sin salud?",
+     "¿Y si no tienes dinero para dar? ¿Dios te va a querer menos?"
     ]
    },
    {
-    "plantilla": "[Frase de carácter sobre el dinero] + [giro o contraste]",
+    "plantilla": "[Historia en pasado con giro] … y [resultado inesperado] + emoji",
     "ejemplos": [
-     "El Dinero No Cambia a las Personas, Solo te Enseña Cómo Eran",
-     "Ser rico o parecerlo",
-     "Si un día te vuelves rico, recuerda estas 10 reglas"
+     "Compró 12,000 pudines… y voló gratis por el mundo ✈️",
+     "Encerró su herencia 5 años… y su hermano se burló 🔒💰",
+     "Se burlaron porque forró su barco de cobre… y terminó ganando 🚢"
     ]
    },
    {
-    "plantilla": "Historia con giro: hizo [algo pequeño] y terminó [resultado inesperado]",
+    "plantilla": "ESTO [verbo de poder] + frase en mayúsculas + misterio (se ve en el nicho de manifestación)",
     "ejemplos": [
-     "Pidió un grano de arroz y dejó en la ruina al rey",
-     "Lo construyó 15 cm más corto y salvó el puente",
-     "Compró 12,000 pudines y voló gratis por el mundo"
+     "EL DINERO RESPONDE A ESTO… PERO CASI NADIE LO USA 💎⚡",
+     "ESTO ABRE PUERTAS QUE NO SABÍAS QUE EXISTÍAN 👁️💎",
+     "El secreto de los ricos al comprar 🤑"
     ]
    }
   ],
-  "formato_y_cadencia": "El nicho es casi todo Shorts: entre 90 y 100% de los videos, con cadencia de 4 a 15 por semana. Publican entre las 8:00 y las 16:00, sobre todo martes a jueves. Los hilos que mejor funcionan son series repetidas, como el negocio aburrido en versión stickman, y el formato animado con historia o dilema. Los largos son pocos (6 a 12 min de media) y aparecen en Rutina Stick y Historias de Palito. Ojo con los números: la mediana de vistas va de 7 mil a 28 mil, pero el mejor video de cada canal rinde entre 13 y 44 veces la mediana, así que el resultado depende mucho de acertar con un tema. Y las vistas no equivalen a conversación: EconomiaGlobal llega a 21 mil de mediana con 0.13% de engagement, mientras que OtisMMA y Rutina Stick pasan del 3 al 5%. Los canales son pequeños (2 a 8 mil suscriptores), así que el espacio está abierto.",
-  "como_venden": "Casi nadie vende. 0% de ofertas en cuatro de los cinco canales, y solo 3% en Historias de Palito, que apunta a un WhatsApp. Cierran con curiosidad, un giro final o un dilema para que el espectador comente, sin llamado a comprar. Repostera Luciana monetiza de forma indirecta: sus títulos hablan de recetas para vender y de emprendimiento, pero sin enlace ni producto visible. La conclusión es que el nicho compite por atención, no por venta directa. Para Germancho eso es una ventaja: puede cerrar con un Reto de hoy y, de vez en cuando, una invitación suave al libro, sin empujar.",
-  "hueco": "Nadie habla del dinero como un hábito emocional y una conversación personal. Todos van por lo aspiracional (ricos vs pobres, Warren Buffett, negocios que pagan mientras duermes) o por la mecánica financiera (ETF, deudas, inflación). Falta una voz cercana que baje el dinero a lo cotidiano: lo que sientes cuando abres la app del banco, lo que te dices antes de comprar, la charla incómoda con tu pareja o tu familia sobre plata. Tampoco hay acción concreta de menos de 5 minutos al final de cada video: todos cierran con gancho o remate, ninguno con un paso que el espectador pueda hacer ya y comentar. Además, hay terreno sin tocar en el cruce dinero y bienestar, es decir, equilibrio entre salud, dinero y amor, sin promesas de enriquecerse rápido.",
+  "formato_y_cadencia": "El nicho es casi todo Short (4 de 5 canales al 97-100%). Los que más empujan tienen cadencia alta: Herbolario 8 por semana, Palito 5-8, Visto Así 8. Úrsula publica menos de 1 por semana y aun así tiene medianas de 17k por el efecto de la búsqueda de manifestación. Los Shorts de Palito rinden por pregunta con giro y animación (mediana 13.9k con solo 2.3k suscriptores). Visto Así tiene el mayor engagement (3.15%) con entrevistas sobre dilemas de dinero y pareja, y un outlier de 267x: lo que conecta es el dilema humano, no el consejo. Horarios repetidos: 10:00 a 14:00 entre semana, con picos a las 17:00 y 21:00 en domingo. Títulos con número son minoría (3-23%): no es una palanca que el nicho use.",
+  "como_venden": "Casi nadie vende de frente: 0% de ofertas en cuatro de los cinco canales y 3% en Palito, que solo apunta a WhatsApp. Es un nicho de alcance, no de conversión directa. El cierre dominante es la emoción o la curiosidad, no la llamada a la acción: el Herbolario cierra con ritual y creencia (escribe AMÉN), Úrsula con frecuencia y afirmación, Visto Así con la pregunta abierta para comentar. Nadie pide una acción pequeña y medible, ni conecta el contenido con un libro o una comunidad.",
+  "hueco": "Todos explotan el dinero como suerte, ritual o rivalidad entre ricos y pobres (manifestación, amuletos, injusticia), y nadie lo trata como hábito y conversación cotidiana. Falta una voz cercana que baje el dinero a gestos de menos de 5 minutos (mirar el saldo, nombrar un gasto, una charla con la pareja) sin prometer riqueza. Tampoco hay quien una dinero con emociones y relaciones desde el coaching, ni un cierre con reto accionable. Visto Así toca el dilema de pareja y dinero pero sin guía; Palito explica injusticias sin decir qué hacer hoy. Ahí entra Germancho: el cafecito de las cuentas, sin gurús ni atajos.",
   "plan_replica": [
-   "Días 1 a 3: graba 6 Shorts de 30 a 45 segundos con Germancho, uno por día excepto el día 3. Todos con el mismo cierre fijo, Reto de hoy en menos de 5 minutos, para que se vuelva sello del canal.",
-   "Días 4 a 6: lanza la serie dinero en la taza. Cada Short usa una imagen cotidiana (taza, cuaderno, escalera) para explicar un hábito de dinero. Publica de martes a jueves entre las 10:00 y las 14:00, que es cuando publican los competidores con mejor rendimiento.",
-   "Semana 2: prueba la plantilla de dilema corto (A o B) en 2 Shorts. Es la fórmula más barata de producir y la que los competidores más repiten. Pregunta de cierre para comentarios, sin hablar de inversiones.",
-   "Semana 2: publica un video largo de 6 a 8 minutos con una historia de dos personas con el mismo sueldo y distinto hábito. Reutiliza las ideas de 2 Shorts como capítulos. Es el formato largo que casi nadie del nicho está haciendo bien.",
-   "Al cierre de la semana 2: revisa cuál Short tuvo más comentarios, no solo más vistas. Duplica ese tema en el siguiente ciclo. Mide engagement, ya que es la brecha frente a EconomiaGlobal (0.13%) y OtisMMA/Rutina Stick (3 a 5%)."
+   "Días 1-3: grabar 6 Shorts de 30-45 s con la plantilla de pregunta-dilema («¿Por qué…?» y «¿Pagar las cuentas…?»), cada uno cerrado con un Reto de hoy de menos de 5 minutos.",
+   "Días 4-7: publicar 1 Short al día entre 10:00 y 14:00 (hora donde coinciden Palito y Herbolario) y responder en los primeros 60 minutos cada comentario para subir el engagement, que es donde ganan Visto Así y Palito.",
+   "Semana 2: lanzar una mini-serie de 5 Shorts con la taza y el cuaderno como imagen fija (por ejemplo Café con las cuentas) para generar reconocimiento de marca, algo que ningún competidor tiene.",
+   "Semana 2: subir 1 video largo de 6-8 min (la duración media de Palito y Úrsula) con una historia con giro contada por Germancho y tres retos de hábito de dinero, para captar búsqueda y tiempo de visualización.",
+   "Fin de semana 2: revisar las métricas de los 10 Shorts, quedarse con los 2 de mejor retención y comentarios, y repetir su gancho y duración en la siguiente tanda; fijar en cada descripción un enlace suave a la comunidad o al libro, sin empujar."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "¿Por qué cuando cobras el dinero se te va antes de que lo notes?",
+    "titulo": "¿Por qué ganas más que hace 3 años y sigues sin llegar a fin de mes? ☕",
     "formato": "short"
    },
    {
-    "titulo": "Mismo sueldo, distinto cuaderno: ¿quién llega a fin de mes?",
+    "titulo": "¿Hablar de dinero con tu pareja es de mal gusto o de buen hábito? 💬",
     "formato": "short"
    },
    {
-    "titulo": "Ahorrar o disfrutar: ¿cuál te hace más falta hoy?",
+    "titulo": "Abre tu cuaderno, anota esto y mira tu dinero distinto en 5 minutos 📓",
     "formato": "short"
    },
    {
-    "titulo": "Dos amigos, un café al día: ¿qué pasó con su dinero al año?",
+    "titulo": "Se rió de su cuaderno de gastos… y fue lo primero que le pagó la deuda 📒",
+    "formato": "short"
+   },
+   {
+    "titulo": "El hábito de 2 minutos que cambia tu relación con el dinero (Reto de hoy)",
     "formato": "largo"
    },
    {
-    "titulo": "Lo que sientes antes de comprar dice más que tu saldo",
-    "formato": "short"
-   },
-   {
-    "titulo": "Pedir un favor de plata sin sentir culpa: 3 frases para empezar",
-    "formato": "short"
+    "titulo": "Tu taza de café vale más que tu excusa: la conversación de dinero que evitas ☕💸",
+    "formato": "largo"
    }
   ]
  }

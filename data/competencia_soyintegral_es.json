@@ -1,352 +1,345 @@
 {
  "perfil": "soyintegral_es",
  "canal": "Soy Integral · Salud",
- "generado": "2026-12-20T08:59:01",
+ "generado": "2026-12-27T09:01:19",
  "canales": [
   {
-   "canal_id": "UCMeJvzaz039cSKLMir8mrxQ",
-   "canal": "@MundosPosibles",
-   "url": "https://www.youtube.com/channel/UCMeJvzaz039cSKLMir8mrxQ",
-   "suscriptores": 8900,
-   "pais": "US",
-   "n_virales_radar": 7,
-   "videos_analizados": 24,
-   "videos_por_semana": 3.7,
+   "canal_id": "UCnmRGl3vdx7d01VYX9kmcvQ",
+   "canal": "Aurayt",
+   "url": "https://www.youtube.com/channel/UCnmRGl3vdx7d01VYX9kmcvQ",
+   "suscriptores": 2340,
+   "pais": "",
+   "n_virales_radar": 10,
+   "videos_analizados": 25,
+   "videos_por_semana": 4.9,
    "pct_shorts": 0,
-   "duracion_media_largos_min": 14.0,
+   "duracion_media_largos_min": 18.2,
    "duracion_media_shorts_s": 0,
-   "mediana_vistas": 9868.0,
-   "vistas_top": 1926222,
-   "outlier_top": 195.2,
-   "engagement_medio": 0.0069,
-   "horas_publicacion": [
-    "16:00",
-    "12:00",
-    "14:00"
-   ],
-   "dias_publicacion": [
-    "dom",
-    "lun",
-    "jue"
-   ],
-   "pct_titulos_con_numero": 8,
-   "pct_videos_con_oferta": 17,
-   "ofertas": [
-    "comunidad",
-    "curso"
-   ],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "¿Y si cambiaras de cuerpo con un papá violento?",
-     "vistas": 1926222,
-     "duracion_s": 1172,
-     "url": "https://www.youtube.com/watch?v=i2xsQGBs4h0",
-     "miniatura": "https://i.ytimg.com/vi/i2xsQGBs4h0/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Y si pudieras entender todos los idiomas?",
-     "vistas": 1316948,
-     "duracion_s": 1093,
-     "url": "https://www.youtube.com/watch?v=6bnuU5lcF4I",
-     "miniatura": "https://i.ytimg.com/vi/6bnuU5lcF4I/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Y si pudieras transformarte en cualquier cosa?",
-     "vistas": 168078,
-     "duracion_s": 1381,
-     "url": "https://www.youtube.com/watch?v=9qwdqsNaOm4",
-     "miniatura": "https://i.ytimg.com/vi/9qwdqsNaOm4/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Y si reencarnaras como el hijo de tu profesora?",
-     "vistas": 142492,
-     "duracion_s": 963,
-     "url": "https://www.youtube.com/watch?v=y2QAOCLSlbY",
-     "miniatura": "https://i.ytimg.com/vi/y2QAOCLSlbY/maxresdefault.jpg"
-    },
-    {
-     "titulo": "¿Y si renacieras con dinero ilimitado?",
-     "vistas": 111321,
-     "duracion_s": 1077,
-     "url": "https://www.youtube.com/watch?v=Vw3GU5ee9kg",
-     "miniatura": "https://i.ytimg.com/vi/Vw3GU5ee9kg/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCY2ZvudTKE0rovOHBZflbHQ",
-   "canal": "Supongamos",
-   "url": "https://www.youtube.com/channel/UCY2ZvudTKE0rovOHBZflbHQ",
-   "suscriptores": 7180,
-   "pais": "CO",
-   "n_virales_radar": 7,
-   "videos_analizados": 30,
-   "videos_por_semana": 6.0,
-   "pct_shorts": 3,
-   "duracion_media_largos_min": 13.0,
-   "duracion_media_shorts_s": 70,
-   "mediana_vistas": 9089.5,
-   "vistas_top": 979913,
-   "outlier_top": 107.8,
-   "engagement_medio": 0.0088,
+   "mediana_vistas": 10274,
+   "vistas_top": 505325,
+   "outlier_top": 49.2,
+   "engagement_medio": 0.0123,
    "horas_publicacion": [
     "17:00",
-    "14:00",
+    "07:00",
     "16:00"
    ],
    "dias_publicacion": [
     "jue",
-    "mié",
+    "sáb",
     "lun"
    ],
-   "pct_titulos_con_numero": 13,
-   "pct_videos_con_oferta": 7,
-   "ofertas": [
-    "curso"
-   ],
+   "pct_titulos_con_numero": 96,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "¿Qué Pasaría si Volvieras al Kínder con la Mente de un Navy SEAL?",
-     "vistas": 979913,
-     "duracion_s": 624,
-     "url": "https://www.youtube.com/watch?v=y7qNlAk6HwM",
-     "miniatura": "https://i.ytimg.com/vi/y7qNlAk6HwM/maxresdefault.jpg"
+     "titulo": "6 Aguas Embotelladas Que SOLO la GENTE TONTA Compra en Peru (La número 5 la tienes en casa)",
+     "vistas": 505325,
+     "duracion_s": 851,
+     "url": "https://www.youtube.com/watch?v=asrOrzLtKvA",
+     "miniatura": "https://i.ytimg.com/vi/asrOrzLtKvA/maxresdefault.jpg"
     },
     {
-     "titulo": "¿Qué Pasaría si Ganaras 1 Dólar Cada Quectosegundo?",
-     "vistas": 562521,
-     "duracion_s": 764,
-     "url": "https://www.youtube.com/watch?v=R3Rtkte5ess",
-     "miniatura": "https://i.ytimg.com/vi/R3Rtkte5ess/maxresdefault.jpg"
+     "titulo": "7 Marcas de Café Que SOLO la GENTE TONTA Compra en Peru (La número 5 la tienes en casa)",
+     "vistas": 347842,
+     "duracion_s": 883,
+     "url": "https://www.youtube.com/watch?v=tHKDUXzIQHo",
+     "miniatura": "https://i.ytimg.com/vi/tHKDUXzIQHo/maxresdefault.jpg"
     },
     {
-     "titulo": "Despiertas en el Cuerpo de un Padre Alcohólico y Tienes 1 Año para Salvar a Tu Familia",
-     "vistas": 411448,
-     "duracion_s": 870,
-     "url": "https://www.youtube.com/watch?v=nBgCBE_Fbd8",
-     "miniatura": "https://i.ytimg.com/vi/nBgCBE_Fbd8/maxresdefault.jpg"
+     "titulo": "20 alimentos que NUNCA deberías comprar en Plaza Vea en Perú.",
+     "vistas": 271173,
+     "duracion_s": 1245,
+     "url": "https://www.youtube.com/watch?v=XGYAN4XFBio",
+     "miniatura": "https://i.ytimg.com/vi/XGYAN4XFBio/maxresdefault.jpg"
     },
     {
-     "titulo": "¿Qué Pasaría si Volvieras al KÍNDER con la Mente de un Peleador de UFC?",
-     "vistas": 158999,
-     "duracion_s": 971,
-     "url": "https://www.youtube.com/watch?v=AU1V0pHMJKM",
-     "miniatura": "https://i.ytimg.com/vi/AU1V0pHMJKM/maxresdefault.jpg"
+     "titulo": "NO utilices estas 10 marcas de sal en PERU (y 3 que son REALMENTE puras)",
+     "vistas": 118504,
+     "duracion_s": 1092,
+     "url": "https://www.youtube.com/watch?v=5G9NI4keZfg",
+     "miniatura": "https://i.ytimg.com/vi/5G9NI4keZfg/maxresdefault.jpg"
     },
     {
-     "titulo": "¿Qué Pasaría si Nacieras con Disciplina Infinita?",
-     "vistas": 122445,
-     "duracion_s": 774,
-     "url": "https://www.youtube.com/watch?v=EU77RFZ5vmo",
-     "miniatura": "https://i.ytimg.com/vi/EU77RFZ5vmo/maxresdefault.jpg"
+     "titulo": "8 Marcas De Cerveza En Peru Que Debes EVITAR — Solo 4 Son, En Realidad, Cerveza De Verdad",
+     "vistas": 117216,
+     "duracion_s": 970,
+     "url": "https://www.youtube.com/watch?v=8OFemuYTPN8",
+     "miniatura": "https://i.ytimg.com/vi/8OFemuYTPN8/maxresdefault.jpg"
     }
    ]
   },
   {
-   "canal_id": "UC9uSStv6GGCBkusjY5BRc2A",
-   "canal": "El Quokka Curioso",
-   "url": "https://www.youtube.com/channel/UC9uSStv6GGCBkusjY5BRc2A",
-   "suscriptores": 6000,
-   "pais": "ES",
-   "n_virales_radar": 7,
-   "videos_analizados": 27,
-   "videos_por_semana": 2.7,
-   "pct_shorts": 33,
-   "duracion_media_largos_min": 14.2,
-   "duracion_media_shorts_s": 37,
-   "mediana_vistas": 6776,
-   "vistas_top": 983932,
-   "outlier_top": 145.2,
-   "engagement_medio": 0.0155,
+   "canal_id": "UCYcekky9JoYmKDHdPeTP9xw",
+   "canal": "DALE COLOR! El Podcast de Euge Lemos",
+   "url": "https://www.youtube.com/channel/UCYcekky9JoYmKDHdPeTP9xw",
+   "suscriptores": 8490,
+   "pais": "CL",
+   "n_virales_radar": 8,
+   "videos_analizados": 30,
+   "videos_por_semana": 4.9,
+   "pct_shorts": 70,
+   "duracion_media_largos_min": 41.9,
+   "duracion_media_shorts_s": 40,
+   "mediana_vistas": 1512.0,
+   "vistas_top": 91670,
+   "outlier_top": 60.6,
+   "engagement_medio": 0.0074,
    "horas_publicacion": [
-    "14:00",
-    "15:00",
-    "13:00"
-   ],
-   "dias_publicacion": [
-    "lun",
-    "jue",
-    "sáb"
-   ],
-   "pct_titulos_con_numero": 4,
-   "pct_videos_con_oferta": 4,
-   "ofertas": [
-    "comunidad"
-   ],
-   "plataformas": [],
-   "top5": [
-    {
-     "titulo": "Qué Le Hace Cada Bebida a Tu Cuerpo (de la Más Sana a la Más Peligrosa)",
-     "vistas": 983932,
-     "duracion_s": 866,
-     "url": "https://www.youtube.com/watch?v=AWKfW9IroZs",
-     "miniatura": "https://i.ytimg.com/vi/AWKfW9IroZs/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Qué Le Hace Cada Hábito a Tu Cuerpo (del Más Sano al Más Dañino)",
-     "vistas": 686694,
-     "duracion_s": 977,
-     "url": "https://www.youtube.com/watch?v=jYb2lObHSzQ",
-     "miniatura": "https://i.ytimg.com/vi/jYb2lObHSzQ/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Qué le Hace Cada Droga a Tu Cerebro (de Menos a Más Peligrosa)",
-     "vistas": 178160,
-     "duracion_s": 858,
-     "url": "https://www.youtube.com/watch?v=PNM_hfsyn3g",
-     "miniatura": "https://i.ytimg.com/vi/PNM_hfsyn3g/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Qué Le Hace Cada Comida a Tu Cuerpo (de la Más Sana a la Más Peligrosa)",
-     "vistas": 147374,
-     "duracion_s": 1032,
-     "url": "https://www.youtube.com/watch?v=2Yv3KVhR5k8",
-     "miniatura": "https://i.ytimg.com/vi/2Yv3KVhR5k8/maxresdefault.jpg"
-    },
-    {
-     "titulo": "Qué le Hace Cada Parásito a Tu Cuerpo (de Menos a Más Peligroso)",
-     "vistas": 129268,
-     "duracion_s": 888,
-     "url": "https://www.youtube.com/watch?v=8IdvOue559A",
-     "miniatura": "https://i.ytimg.com/vi/8IdvOue559A/maxresdefault.jpg"
-    }
-   ]
-  },
-  {
-   "canal_id": "UCX3SJoM07hZ84zV9xh0bZ-A",
-   "canal": "Axolote Explica",
-   "url": "https://www.youtube.com/channel/UCX3SJoM07hZ84zV9xh0bZ-A",
-   "suscriptores": 9490,
-   "pais": "PE",
-   "n_virales_radar": 6,
-   "videos_analizados": 21,
-   "videos_por_semana": 1.4,
-   "pct_shorts": 0,
-   "duracion_media_largos_min": 13.7,
-   "duracion_media_shorts_s": 0,
-   "mediana_vistas": 14420,
-   "vistas_top": 920634,
-   "outlier_top": 63.8,
-   "engagement_medio": 0.016,
-   "horas_publicacion": [
-    "12:00",
-    "10:00",
-    "19:00"
+    "09:00",
+    "17:00",
+    "10:00"
    ],
    "dias_publicacion": [
     "sáb",
-    "mié",
+    "dom",
     "mar"
    ],
-   "pct_titulos_con_numero": 10,
+   "pct_titulos_con_numero": 3,
    "pct_videos_con_oferta": 0,
    "ofertas": [],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "Cada Droga de la Calle y Sus Efectos, Explicada",
-     "vistas": 920634,
-     "duracion_s": 907,
-     "url": "https://www.youtube.com/watch?v=ZxScpWviwvo",
-     "miniatura": "https://i.ytimg.com/vi/ZxScpWviwvo/maxresdefault.jpg"
+     "titulo": "LOS DESAFÍOS DE CONVERTIRSE EN UNA MISS | T07 EP8",
+     "vistas": 91670,
+     "duracion_s": 2911,
+     "url": "https://www.youtube.com/watch?v=Ff_0Jcwii_8",
+     "miniatura": "https://i.ytimg.com/vi/Ff_0Jcwii_8/maxresdefault.jpg"
     },
     {
-     "titulo": "Pastillas Psiquiátricas y lo que le Hacen a tu Cerebro",
-     "vistas": 553169,
-     "duracion_s": 766,
-     "url": "https://www.youtube.com/watch?v=j8wjAcWaotI",
-     "miniatura": "https://i.ytimg.com/vi/j8wjAcWaotI/maxresdefault.jpg"
+     "titulo": "MICHELLE CARVALHO: LAS CRÍTICAS A SU CUERPO Y EL CAMINO A LA SEGURIDAD | T07 EP6",
+     "vistas": 82920,
+     "duracion_s": 2912,
+     "url": "https://www.youtube.com/watch?v=nKG_wjqYVPo",
+     "miniatura": "https://i.ytimg.com/vi/nKG_wjqYVPo/maxresdefault.jpg"
     },
     {
-     "titulo": "Cosas Cotidianas que Antes Eran Mortales",
-     "vistas": 181940,
-     "duracion_s": 836,
-     "url": "https://www.youtube.com/watch?v=auUb4lsPJgk",
-     "miniatura": "https://i.ytimg.com/vi/auUb4lsPJgk/maxresdefault.jpg"
+     "titulo": "FER FIGUEROA: LA PASIÓN POR LA MODA SE HEREDA | T07 EP7",
+     "vistas": 75569,
+     "duracion_s": 2900,
+     "url": "https://www.youtube.com/watch?v=ZEt1bz3soqo",
+     "miniatura": "https://i.ytimg.com/vi/ZEt1bz3soqo/maxresdefault.jpg"
     },
     {
-     "titulo": "Cada Tipo de Manía Explicada (¿Cuál Tienes Tú?)",
-     "vistas": 124280,
-     "duracion_s": 840,
-     "url": "https://www.youtube.com/watch?v=8JLkCxz3tVg",
-     "miniatura": "https://i.ytimg.com/vi/8JLkCxz3tVg/maxresdefault.jpg"
+     "titulo": "VLOG - ¡A LLENAR DE COLOR NEW YORK FASHION WEEK!",
+     "vistas": 65751,
+     "duracion_s": 939,
+     "url": "https://www.youtube.com/watch?v=8XvRHsuaftc",
+     "miniatura": "https://i.ytimg.com/vi/8XvRHsuaftc/maxresdefault.jpg"
     },
     {
-     "titulo": "Cada Trastorno Mental que Nadie te Explica",
-     "vistas": 74978,
-     "duracion_s": 810,
-     "url": "https://www.youtube.com/watch?v=efqwW07wU8Q",
-     "miniatura": "https://i.ytimg.com/vi/efqwW07wU8Q/maxresdefault.jpg"
+     "titulo": "UNA INFANCIA MARCADA POR LO ESTÉTICO | T07 EP5",
+     "vistas": 64893,
+     "duracion_s": 2918,
+     "url": "https://www.youtube.com/watch?v=v9YLi2_x9uM",
+     "miniatura": "https://i.ytimg.com/vi/v9YLi2_x9uM/maxresdefault.jpg"
     }
    ]
   },
   {
-   "canal_id": "UCHXeMWSlUunVB5iQ-WXFNqA",
-   "canal": "Fidencio Zarazúa – Servicios Funerarios",
-   "url": "https://www.youtube.com/channel/UCHXeMWSlUunVB5iQ-WXFNqA",
-   "suscriptores": 1660,
-   "pais": "",
-   "n_virales_radar": 6,
-   "videos_analizados": 26,
-   "videos_por_semana": 3.1,
+   "canal_id": "UCVhaxSdIDuiDmGSkg2DHGeQ",
+   "canal": "Alerta Venezuela",
+   "url": "https://www.youtube.com/channel/UCVhaxSdIDuiDmGSkg2DHGeQ",
+   "suscriptores": 8820,
+   "pais": "BR",
+   "n_virales_radar": 7,
+   "videos_analizados": 19,
+   "videos_por_semana": 6.3,
    "pct_shorts": 0,
-   "duracion_media_largos_min": 20.0,
+   "duracion_media_largos_min": 22.3,
    "duracion_media_shorts_s": 0,
-   "mediana_vistas": 923.0,
-   "vistas_top": 216406,
-   "outlier_top": 234.5,
-   "engagement_medio": 0.0182,
+   "mediana_vistas": 46837,
+   "vistas_top": 345627,
+   "outlier_top": 7.4,
+   "engagement_medio": 0.0178,
    "horas_publicacion": [
-    "12:00",
-    "05:00",
-    "09:00"
+    "17:00",
+    "06:00",
+    "15:00"
    ],
    "dias_publicacion": [
-    "lun",
-    "mié",
-    "sáb"
+    "vie",
+    "sáb",
+    "jue"
    ],
-   "pct_titulos_con_numero": 73,
+   "pct_titulos_con_numero": 100,
    "pct_videos_con_oferta": 0,
    "ofertas": [],
    "plataformas": [],
    "top5": [
     {
-     "titulo": "9 cosas que le hacen al cuerpo de tu ser querido en el hospital y las enfermeras NUNCA cuentan",
-     "vistas": 216406,
-     "duracion_s": 1070,
-     "url": "https://www.youtube.com/watch?v=aDS1T_feJ6I",
-     "miniatura": "https://i.ytimg.com/vi/aDS1T_feJ6I/maxresdefault.jpg"
+     "titulo": "20 ALIMENTOS que NUNCA deberías comprar en los supermercados de Venezuela",
+     "vistas": 345627,
+     "duracion_s": 1510,
+     "url": "https://www.youtube.com/watch?v=FfTWtQVOTJQ",
+     "miniatura": "https://i.ytimg.com/vi/FfTWtQVOTJQ/maxresdefault.jpg"
     },
     {
-     "titulo": "9 cosas que le pasan a tu cuerpo ANTES de entrar a la cámara de cremación y que NUNCA te muestran",
-     "vistas": 179653,
-     "duracion_s": 1170,
-     "url": "https://www.youtube.com/watch?v=T37ApU_TgDY",
-     "miniatura": "https://i.ytimg.com/vi/T37ApU_TgDY/maxresdefault.jpg"
+     "titulo": "6 marcas de PASTA que debes EVITAR en Venezuela (y 3 que SÍ son pasta de verdad)",
+     "vistas": 291881,
+     "duracion_s": 1402,
+     "url": "https://www.youtube.com/watch?v=5CTzRbcM4LY",
+     "miniatura": "https://i.ytimg.com/vi/5CTzRbcM4LY/maxresdefault.jpg"
     },
     {
-     "titulo": "Lo que las familias NUNCA ven después de que se cierra el ataúd — 35 años cerrando tapas",
-     "vistas": 122827,
-     "duracion_s": 1236,
-     "url": "https://www.youtube.com/watch?v=CyFYtR7CKbs",
-     "miniatura": "https://i.ytimg.com/vi/CyFYtR7CKbs/maxresdefault.jpg"
+     "titulo": "7 marcas de MANTEQUILLA que debes EVITAR en Venezuela (y 3 que sí vale la pena comprar)",
+     "vistas": 278274,
+     "duracion_s": 1216,
+     "url": "https://www.youtube.com/watch?v=o4MUrEUqIl4",
+     "miniatura": "https://i.ytimg.com/vi/o4MUrEUqIl4/maxresdefault.jpg"
     },
     {
-     "titulo": "Un director de funeraria explica las 12 cosas que le hicieron al cuerpo de la princesa Diana",
-     "vistas": 60159,
-     "duracion_s": 1160,
-     "url": "https://www.youtube.com/watch?v=D2TO2uiVjsU",
-     "miniatura": "https://i.ytimg.com/vi/D2TO2uiVjsU/maxresdefault.jpg"
+     "titulo": "7 Aguas Embotelladas Que SOLO la GENTE TONTA Compra en VENEZUELA (La número 5 la tienes en casa)",
+     "vistas": 232423,
+     "duracion_s": 1427,
+     "url": "https://www.youtube.com/watch?v=HcFHvW5oSZw",
+     "miniatura": "https://i.ytimg.com/vi/HcFHvW5oSZw/maxresdefault.jpg"
     },
     {
-     "titulo": "Después de 10 años en un ataúd, esto es lo que queda de tu cuerpo — Un director funerario lo explica",
-     "vistas": 19336,
-     "duracion_s": 1209,
-     "url": "https://www.youtube.com/watch?v=HVn76zo2_zM",
-     "miniatura": "https://i.ytimg.com/vi/HVn76zo2_zM/maxresdefault.jpg"
+     "titulo": "NO Compres Estas 7 Marcas de Queso en VENEZUELA (Solo 3 Son Queso de Verdad)",
+     "vistas": 183574,
+     "duracion_s": 1422,
+     "url": "https://www.youtube.com/watch?v=aEWAUK6DrrQ",
+     "miniatura": "https://i.ytimg.com/vi/aEWAUK6DrrQ/maxresdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UC54MmhHoZxDnB0JnK5bC6ag",
+   "canal": "Conocimiento Puro",
+   "url": "https://www.youtube.com/channel/UC54MmhHoZxDnB0JnK5bC6ag",
+   "suscriptores": 3900,
+   "pais": "",
+   "n_virales_radar": 6,
+   "videos_analizados": 16,
+   "videos_por_semana": 5.1,
+   "pct_shorts": 0,
+   "duracion_media_largos_min": 31.9,
+   "duracion_media_shorts_s": 0,
+   "mediana_vistas": 5936.5,
+   "vistas_top": 695211,
+   "outlier_top": 117.1,
+   "engagement_medio": 0.0158,
+   "horas_publicacion": [
+    "08:00",
+    "13:00",
+    "09:00"
+   ],
+   "dias_publicacion": [
+    "mar",
+    "jue",
+    "mié"
+   ],
+   "pct_titulos_con_numero": 44,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "Walmart: 20 alimentos que conviene revisar antes de comprar",
+     "vistas": 695211,
+     "duracion_s": 2218,
+     "url": "https://www.youtube.com/watch?v=d-UeXQis538",
+     "miniatura": "https://i.ytimg.com/vi/d-UeXQis538/maxresdefault.jpg"
+    },
+    {
+     "titulo": "7 marcas de café en EE. UU. que conviene revisar antes de comprar (la #4 es la más famosa)",
+     "vistas": 515528,
+     "duracion_s": 1627,
+     "url": "https://www.youtube.com/watch?v=ihG381hO2Yw",
+     "miniatura": "https://i.ytimg.com/vi/ihG381hO2Yw/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Cuidado con lo que compras en Costco: alimentos a revisar",
+     "vistas": 302952,
+     "duracion_s": 2160,
+     "url": "https://www.youtube.com/watch?v=6DkH5g_rBA8",
+     "miniatura": "https://i.ytimg.com/vi/6DkH5g_rBA8/maxresdefault.jpg"
+    },
+    {
+     "titulo": "¿Leche o bebida vegetal? Lo que hay en 13 cartones",
+     "vistas": 166253,
+     "duracion_s": 2156,
+     "url": "https://www.youtube.com/watch?v=VY-9bRcwDo8",
+     "miniatura": "https://i.ytimg.com/vi/VY-9bRcwDo8/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Lo que la lata de cerveza no te cuenta",
+     "vistas": 49583,
+     "duracion_s": 2068,
+     "url": "https://www.youtube.com/watch?v=NddVZMy85NU",
+     "miniatura": "https://i.ytimg.com/vi/NddVZMy85NU/hqdefault.jpg"
+    }
+   ]
+  },
+  {
+   "canal_id": "UCW_oORyDcntyaiM0qKgDIAg",
+   "canal": "Anselmo Ferrer",
+   "url": "https://www.youtube.com/channel/UCW_oORyDcntyaiM0qKgDIAg",
+   "suscriptores": 2710,
+   "pais": "",
+   "n_virales_radar": 6,
+   "videos_analizados": 20,
+   "videos_por_semana": 3.9,
+   "pct_shorts": 0,
+   "duracion_media_largos_min": 23.8,
+   "duracion_media_shorts_s": 0,
+   "mediana_vistas": 1809.0,
+   "vistas_top": 192983,
+   "outlier_top": 106.7,
+   "engagement_medio": 0.028,
+   "horas_publicacion": [
+    "17:00",
+    "15:00",
+    "16:00"
+   ],
+   "dias_publicacion": [
+    "sáb",
+    "jue",
+    "dom"
+   ],
+   "pct_titulos_con_numero": 70,
+   "pct_videos_con_oferta": 0,
+   "ofertas": [],
+   "plataformas": [],
+   "top5": [
+    {
+     "titulo": "Lo Que REALMENTE Pasa en el Cementerio Cuando Todos se van Del Entierro (las familias NUNCA lo Ven)",
+     "vistas": 192983,
+     "duracion_s": 909,
+     "url": "https://www.youtube.com/watch?v=KAGldItYIAc",
+     "miniatura": "https://i.ytimg.com/vi/KAGldItYIAc/maxresdefault.jpg"
+    },
+    {
+     "titulo": "7 Cosas que REALMENTE le Pasan a tu Cuerpo Dentro del Horno Crematorio",
+     "vistas": 121860,
+     "duracion_s": 1961,
+     "url": "https://www.youtube.com/watch?v=WV2NMWTiRCs",
+     "miniatura": "https://i.ytimg.com/vi/WV2NMWTiRCs/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Accidente de Avión en Florida (Learjet 60): ¿Qué Pasó con los Cuerpos?",
+     "vistas": 110627,
+     "duracion_s": 1762,
+     "url": "https://www.youtube.com/watch?v=UJfVvs5HmNw",
+     "miniatura": "https://i.ytimg.com/vi/UJfVvs5HmNw/maxresdefault.jpg"
+    },
+    {
+     "titulo": "Qué le Pasa a tu Cuerpo la Primera Semana Dentro del Ataúd — Un Director de Tanatorio lo Explica",
+     "vistas": 36323,
+     "duracion_s": 1267,
+     "url": "https://www.youtube.com/watch?v=EvBp7ZwXcUg",
+     "miniatura": "https://i.ytimg.com/vi/EvBp7ZwXcUg/maxresdefault.jpg"
+    },
+    {
+     "titulo": "9 Cosas que le Pasan a tu Cuerpo ANTES de Entrar en el Horno Crematorio y que NUNCA te Enseñan",
+     "vistas": 16930,
+     "duracion_s": 2045,
+     "url": "https://www.youtube.com/watch?v=KKrzLx_TzXo",
+     "miniatura": "https://i.ytimg.com/vi/KKrzLx_TzXo/maxresdefault.jpg"
     }
    ]
   }
@@ -354,79 +347,79 @@
  "analisis": {
   "formulas_titulo": [
    {
-    "plantilla": "Qué le hace cada [cosa] a tu [cuerpo/cerebro] (de menos a más)",
+    "plantilla": "NO compres estas N marcas de X (solo M son X de verdad)",
     "ejemplos": [
-     "Qué Le Hace Cada Hábito a Tu Cuerpo (del Más Sano al Más Dañino)",
-     "Qué Le Hace Cada Comida a Tu Cuerpo (de la Más Sana a la Más Peligrosa)",
-     "Qué Le Hace Cada Bebida a Tu Cuerpo (de la Más Sana a la Más Peligrosa)"
+     "NO Compres Estas 7 Marcas de Atún en Lata en Peru — Solo 2 Son Pescado de Verdad",
+     "NO Compres Estas 7 Marcas de Queso en VENEZUELA (Solo 3 Son Queso de Verdad)",
+     "8 Marcas de Queso en PERU que Debés EVITAR — Solo 4 Son Queso de Verdad."
     ]
    },
    {
-    "plantilla": "Cada [categoría] explicado (¿cuál tienes tú?)",
+    "plantilla": "20 alimentos que NUNCA deberías comprar en [lugar/país]",
     "ejemplos": [
-     "Cada Mala Costumbre al Dormir (¿Cuál Tienes Tú?)",
-     "Cada Tipo de Manía Explicada (¿Cuál Tienes Tú?)",
-     "Cada Fobia Explicada (y Cuál Podrías Tener Sin Saberlo)"
+     "20 ALIMENTOS que NUNCA deberías comprar en los supermercados de Peru",
+     "20 alimentos que NUNCA deberías comprar en Tottus en Perú.",
+     "20 alimentos que NUNCA deberías comprar en Plaza Vea en Perú."
     ]
    },
    {
-    "plantilla": "¿Y si [premisa imposible] en [escenario]?",
+    "plantilla": "N marcas de X que SOLO la gente tonta compra (la #5 la tienes en casa)",
     "ejemplos": [
-     "¿Y si tuvieras IQ infinito en el billar?",
-     "¿Qué Pasaría si Nacieras con Disciplina Infinita?",
-     "¿Y si nunca más tuvieras que pagar por nada?"
+     "7 Marcas de papel higiénico Que SOLO la GENTE TONTA Compra en Peru (La número 5 la tienes en casa)",
+     "7 Marcas de Café Que SOLO la GENTE TONTA Compra en VENEZUELA (La número 5 la tienes en casa)",
+     "7 Aguas Embotelladas Que SOLO la GENTE TONTA Compra en VENEZUELA (La número 5 la tienes en casa)"
     ]
    },
    {
-    "plantilla": "Experto revela N cosas que nadie cuenta",
+    "plantilla": "Director/experto explica N cosas que le pasan al cuerpo (autoridad + morbo)",
     "ejemplos": [
-     "9 cosas que NUNCA permitiré en mi propio funeral — lo dice un funerario",
-     "Un funerario revela 9 cosas que le hicieron al cuerpo de Paul Walker tras el choque del Porsche",
-     "12 Cosas de Todos los Días que Nadie te Explicó"
+     "Director Funerario Revela 12 Cosas que le Hicieron al Cuerpo de Lady Di Antes de su Adiós",
+     "Qué le Pasa a tu Cuerpo la Primera Semana Dentro del Ataúd — Un Director de Tanatorio lo Explica",
+     "7 Cosas que REALMENTE le Pasan a tu Cuerpo Dentro del Horno Crematorio"
     ]
    },
    {
-    "plantilla": "Esto le pasa a tu cuerpo si [acción] (hora por hora)",
+    "plantilla": "Versión suave: N marcas de X que conviene revisar antes de comprar",
     "ejemplos": [
-     "Esto le Pasa a Tu Cuerpo si Dejas de Dormir (Hora por Hora)",
-     "Qué Le Pasa a Tu Cuerpo Cuando Duermes (de lo Más Inofensivo a lo Más Peligroso)",
-     "Qué le pasa a tu cuerpo la primera semana en el ataúd: un funerario lo explica"
+     "7 marcas de café en EE. UU. que conviene revisar antes de comprar (la #4 es la más famosa)",
+     "Walmart: 20 alimentos que conviene revisar antes de comprar",
+     "Papel higiénico en EEUU: 10 marcas comparadas (y alternativas)"
     ]
    }
   ],
-  "formato_y_cadencia": "Dominan los videos largos de 13 a 15 minutos, casi sin Shorts. Solo El Quokka Curioso mezcla un 33% de Shorts, y lo hace con piezas de 1 dato. Cadencia de 1.4 a 6 videos por semana; los de salud (Axolote, Quokka) publican 1.4 a 2.7. Franja repetida: 12:00 a 17:00, con lunes, jueves y sábado como días fuertes. Los videos de nicho con listas ordenadas (de menos a más) tienen mejor engagement (1.5% a 1.8%) que los de ficción (0.7% a 0.9%), y el canal de salud con más vistas (mediana 14.420) usa series de «Cada X explicado». Un solo video puede romper la media: los outliers llegan a 60x o 230x la mediana.",
-  "como_venden": "Casi nadie vende. Los de salud (Axolote, Quokka) tienen 0% a 4% de videos con oferta; solo Quokka llama a una comunidad. Los de ficción cierran con curso o comunidad en 7% a 17% de sus videos. Ninguno vende libros ni coaching. El cierre dominante es pedir suscripción, comentar o unirse a una comunidad. Oportunidad: un cierre con un reto pequeño y una mención suave del libro encajaría sin empujar.",
-  "hueco": "Todos explican qué le pasa al cuerpo o a la mente (síntomas, trastornos, peligros), con tono de alarma o curiosidad morbosa. Nadie ofrece el siguiente paso: qué hacer hoy con eso. Tampoco hay voz cálida ni rutina cotidiana; el nicho está lleno de catálogos de riesgos y vacío de acciones pequeñas. Nadie conecta cuerpo, mente y trabajo como un solo sistema, ni cierra cada video con una acción de menos de 5 minutos. Ese es el espacio de Germancho: información clara sin miedo, más un reto de hoy.",
+  "formato_y_cadencia": "Casi todos publican entre 4 y 6 videos por semana, en formato largo (18 a 42 min de media) y sin Shorts; la excepción es el podcast de moda, que mezcla 70% Shorts con episodios de 42 min. Los que funcionan repiten una plantilla de título con número (44% a 100% de sus títulos lo llevan) y la aplican por categoría de producto y por país; eso les da cadencia casi industrial. Ventanas de publicación: tarde (15:00 a 17:00) jueves a sábado, y mañana (07:00 a 09:00) entre semana. Dato clave: Aurayt (2.340 suscriptores) tiene una mediana de 10.274 vistas y un outlier de 49x, y Conocimiento Puro (3.900) tiene un outlier de 117x. Con canales chicos se puede pegar fuerte con la plantilla correcta. Los títulos de Alerta Venezuela y Aurayt son casi idénticos y están clonados por país, así que el formato está saturado y el diferencial será la voz propia.",
+  "como_venden": "Ninguno monetiza con oferta propia: 0% de videos con oferta y ninguna plataforma de venta detectada. Todos viven de la audiencia y los anuncios. No hay cierre comercial ni llamada a la acción hacia un producto, libro o comunidad. Para nosotros eso es una ventaja: cada video puede cerrar con el Reto de hoy y una invitación suave a los libros de Germán (Café con Propósito, Vuelve M&3#d@ este libro), sin empujar y sin prometer resultados.",
+  "hueco": "Todos explotan el miedo al producto engañoso (qué NO comprar) o el morbo (cuerpo y funerarias). Nadie conecta salud con el lado emocional y el hábito diario: cómo comer, dormir y moverte mejor desde el propósito, no desde el miedo. Tampoco hay una voz con personaje y acción concreta: sus videos son listas de marcas sin un paso para el espectador. Hueco para Soy Integral: la versión cálida y accionable (qué SÍ hacer hoy en 5 minutos) de los formatos con número, más cuerpo-mente-trabajo como un solo sistema, algo que ningún competidor trata. Además, nadie usa Shorts salvo el podcast de moda, así que hay espacio para microvideos de reto diario.",
   "plan_replica": [
-   "Días 1 a 3: grabar un largo de 12 a 14 min con la plantilla «Cada [hábito] y lo que le hace a tu cuerpo (de menos a más)», adaptado a hábitos diarios (sueño, café, pantallas, sentarse), cerrando con un Reto de hoy.",
-   "Días 4 a 6: cortar 3 Shorts del largo, cada uno con 1 hábito y 1 reto de menos de 5 minutos, y probar la franja de 14:00 a 16:00.",
-   "Días 7 a 9: publicar un segundo largo con la plantilla «Cada [X] explicado (¿cuál tienes tú?)» sobre mañanas, estrés o energía laboral, con un guion que no diagnostica y sugiere consultar a un profesional.",
-   "Días 10 a 12: publicar un largo corto tipo «N cosas de todos los días que nadie te explicó» con un número impar (7 o 9), porque el número en el título rinde en el canal funerario.",
-   "Días 13 a 14: revisar vistas y comentarios de los 2 largos y los Shorts, repetir la plantilla ganadora y fijar un comentario con el Reto de hoy para activar respuestas."
+   "Semana 1: publicar 2 videos largos (10 a 15 min) con plantilla de número y hábito: N cosas que hago cada mañana o N errores comunes de salud cotidiana, con Germancho y un Reto de hoy al final.",
+   "Semana 1: lanzar 3 Shorts de 40 a 60 segundos con la plantilla «No hagas esto con tu [cuerpo/sueño/energía]» y cierre con un reto de menos de 5 minutos; es el formato que ningún competidor serio usa.",
+   "Publicar en ventanas probadas: jueves a sábado entre 15:00 y 17:00 para largos, y 07:00 a 09:00 entre semana para Shorts; mantener 3 a 4 publicaciones por semana sin sacrificar calidad.",
+   "Semana 2: replicar una plantilla ganadora en versión suave (conviene revisar) con tu propio ángulo: N hábitos de salud que conviene revisar antes de pagar por suplementos, con una línea que invite a consultar a un profesional.",
+   "Semana 2: poner en el cierre y la descripción una invitación suave a los libros de Germán y pedir en comentarios que cuenten su Reto de hoy; medir cuál título y cuál Short tiene mejor engagement (los competidores van de 0,7% a 2,8%) y duplicar el formato ganador."
   ],
   "titulos_propuestos": [
    {
-    "titulo": "Qué le hace cada hábito de la mañana a tu cuerpo (de menos a más)",
+    "titulo": "7 hábitos de salud que conviene revisar antes de gastar en suplementos (el #3 es gratis)",
     "formato": "largo"
    },
    {
-    "titulo": "Cada mala costumbre de trabajo que le roba energía a tu cuerpo (¿cuál tienes tú?)",
+    "titulo": "No hagas esto con tu sueño: 5 errores que te dejan cansado aunque duermas 8 horas",
     "formato": "largo"
    },
    {
-    "titulo": "Esto le pasa a tu cuerpo si trabajas sentado 8 horas (hora por hora)",
+    "titulo": "Tu cuerpo te habla: 6 señales que tu taza de café de la mañana no te cuenta",
     "formato": "largo"
    },
    {
-    "titulo": "7 cosas de todos los días que tu cuerpo te pide y no escuchas",
+    "titulo": "20 hábitos que conviene dejar para cuidar tu salud (empieza por uno hoy)",
     "formato": "largo"
    },
    {
-    "titulo": "Tu cuerpo después de una taza de café: qué pasa y qué reto hacer hoy",
+    "titulo": "Reto de hoy: 3 minutos que cambian tu energía de la tarde",
     "formato": "short"
    },
    {
-    "titulo": "Dormir mal tres noches: qué le pasa a tu cuerpo y tu reto de 5 minutos",
+    "titulo": "Si te sientes agotado, prueba esto antes de culpar a tu café (sin prometer milagros)",
     "formato": "short"
    }
   ]
