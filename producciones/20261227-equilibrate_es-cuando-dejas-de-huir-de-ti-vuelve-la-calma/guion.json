@@ -1,0 +1,118 @@
+{
+ "titulo": "Cuando dejas de huir de ti, vuelve la calma",
+ "titulos_alternativos": [
+  "Cuando te abrazas primero, el amor se acomoda",
+  "Si tu paz se fue, quizás se quedó en una herida"
+ ],
+ "descripcion": "Esa falta de paz en tus vínculos puede venir de una herida vieja que nadie atendió. En este short, Germancho te muestra cómo empezar por el amor propio, sin recetas ni promesas mágicas. Hoy hay un reto de menos de 5 minutos para ti. Haz el reto y cuéntame en comentarios cómo te fue. Si el dolor pesa mucho, acompañarte de un profesional también es una forma de cuidarte.",
+ "hashtags": [
+  "#amorpropio",
+  "#sanar",
+  "#heridasemocionales",
+  "#pareja",
+  "#bienestaremocional",
+  "#germancho",
+  "#equilibrate",
+  "#cafeconproposito"
+ ],
+ "miniatura": {
+  "texto": "Recupera tu calma",
+  "emocion": "tristeza",
+  "objeto": "taza",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Quieres que alguien te dé paz, pero la paz que buscas nunca estuvo en el otro.",
+   "emocion": "tristeza",
+   "objeto": "taza",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad man lying beside a half-empty coffee cup, soft light",
+   "broll": "lonely person window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Hay discusiones que parecen de hoy, pero son de ayer. Una herida vieja que nadie curó sigue opinando en tu relación.",
+   "emocion": "tristeza",
+   "objeto": "venda",
+   "pose": "senalando",
+   "prompt_visual": "character pointing at an old bandage on a heart drawing",
+   "broll": "couple arguing silhouette",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Tal vez te pasa esto: te enojas por algo pequeño, te cierras, te pegas a alguien o te alejas. No es casualidad, es un patrón.",
+   "emocion": "sorpresa",
+   "objeto": "espejo",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "character surprised looking at a small mirror reflection",
+   "broll": "woman looking mirror",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Primero, nómbralo. No lo juzgues, solo dile al dolor: te veo. Eso ya es sentarte a tu propia mesa.",
+   "emocion": "alegria",
+   "objeto": "cuaderno",
+   "pose": "agachado",
+   "prompt_visual": "character kneeling writing in a notebook next to a cup",
+   "broll": "writing notebook coffee",
+   "segundos": 8
+  },
+  {
+   "n": 5,
+   "texto": "Segundo, pregúntate de dónde viene. Casi siempre es una vieja escena de la infancia, de un vínculo o de una pérdida, que hoy se disfraza de reacción.",
+   "emocion": "tristeza",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "character climbing a small staircase going down to memories",
+   "broll": "childhood memories photo",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Tu pareja no es la solución, es un espejo. Y el amor empieza por no abandonarte cuando algo duele.",
+   "emocion": "alegria",
+   "objeto": "corazón",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "character with open arms holding a big heart in front of mirror",
+   "broll": "hug yourself sunset",
+   "segundos": 8
+  },
+  {
+   "n": 7,
+   "texto": "Sanar no es un día, es un proceso. Y si pesa mucho, pedir ayuda profesional también es amarte.",
+   "emocion": "alegria",
+   "objeto": "taza",
+   "pose": "butaco_tazas",
+   "prompt_visual": "character on a stool surrounded by steaming cups, warm tones",
+   "broll": "warm cup morning light",
+   "segundos": 7
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: toma tu cuaderno, escribe una herida que hoy te duele y debajo una frase amable para ti. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno",
+   "pose": "letrero",
+   "prompt_visual": "character holding a sign reading Reto de hoy with a notebook",
+   "broll": "hands writing journal",
+   "segundos": 8
+  }
+ ],
+ "reto_de_hoy": "Toma tu cuaderno, escribe una herida que hoy te duele y debajo una frase amable para ti, como se la dirías a un amigo.",
+ "ganchos_alternativos": [
+  "¿Y si lo que te desespera de tu pareja es una herida tuya que lleva años esperando atención? Quieres paz, pero la buscas en el lugar equivocado.",
+  "Dicen que el amor lo cura todo, pero no: una herida sin atender seguirá doliendo aunque tengas a tu lado a la mejor persona.",
+  "Hace tiempo discutí por algo tonto, un plato sin lavar, y terminé llorando. No era el plato: era una herida vieja que seguía abierta."
+ ],
+ "palabras": 170,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

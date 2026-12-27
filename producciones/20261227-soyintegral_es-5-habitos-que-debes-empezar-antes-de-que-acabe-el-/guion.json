@@ -1,0 +1,117 @@
+{
+ "titulo": "5 hábitos que DEBES empezar antes de que acabe el mes",
+ "titulos_alternativos": [
+  "5 hábitos de salud para arrancar HOY (y dejar de postergar)",
+  "Antes de que termine el mes: 5 hábitos para tu cuerpo"
+ ],
+ "descripcion": "Cinco hábitos simples de sueño, estrés, movimiento y trabajo para cuidar tu cuerpo antes de que cierre el mes. Sin fórmulas mágicas: pequeñas acciones, una taza y un cuaderno. Cuerpo, mente y trabajo son un solo sistema. Si tienes síntomas, consulta a un profesional. Haz el reto de hoy y cuéntame en comentarios cuál elegiste.",
+ "hashtags": [
+  "#SoyIntegral",
+  "#Germancho",
+  "#HabitosSaludables",
+  "#BienestarLaboral",
+  "#SaludMental",
+  "#Sueño",
+  "#CafeConProposito"
+ ],
+ "miniatura": {
+  "texto": "ANTES DE FIN DE MES",
+  "emocion": "sorpresa",
+  "objeto": "calendario con taza de café encima",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Este mes se acaba y tu cuerpo no tiene prórroga. Son 5 hábitos que debes empezar antes de que cierre, y el primero te va a sorprender.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con los últimos días tachados",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "calendar with last days of the month crossed out, steaming coffee cup beside it",
+   "broll": "calendar pages flipping",
+   "segundos": 8
+  },
+  {
+   "n": 2,
+   "texto": "No es para que te asustes. Es para que te adelantes. Un hábito pequeño hoy pesa más que un plan enorme que nunca arranca.",
+   "emocion": "alegria",
+   "objeto": "taza de café humeante",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "warm coffee cup on a desk next to an open notebook",
+   "broll": "coffee cup morning desk",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Uno: una hora fija para dormir. No es dormir más, es dormir parejo. Tu cuerpo ama la rutina, aunque tú la odies.",
+   "emocion": "alegria",
+   "objeto": "reloj despertador en la mesa de noche",
+   "pose": "senalando",
+   "prompt_visual": "alarm clock on bedside table at night, soft lamp light",
+   "broll": "alarm clock bedroom night",
+   "segundos": 10
+  },
+  {
+   "n": 4,
+   "texto": "Dos: pantallas fuera media hora antes de dormir. Tu cerebro no sabe que ya es de noche si le sigues hablando al celular.",
+   "emocion": "aburrido",
+   "objeto": "celular boca abajo sobre una almohada",
+   "pose": "aburrido",
+   "prompt_visual": "smartphone face down on a pillow in a dim bedroom",
+   "broll": "phone face down bed",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Tres: cada hora de trabajo, párate dos minutos. Estira, camina, mira lejos. Tu espalda no es de acero, aunque tu agenda lo parezca.",
+   "emocion": "alegria",
+   "objeto": "silla de oficina con una escalera dibujada al lado",
+   "pose": "escalera",
+   "prompt_visual": "office chair empty beside a desk, person stretching in background",
+   "broll": "office stretching break",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Cuatro: un vaso de agua antes del primer café. Cinco: tres respiraciones lentas cuando el estrés te apriete. Gratis y siempre disponibles.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua junto a una taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "glass of water next to a coffee cup on a kitchen counter, morning light",
+   "broll": "glass water morning",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "Si hay dolor que no se va, insomnio constante o ansiedad que te desborda, consulta a un profesional. Esto acompaña, no reemplaza al médico.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno abierto con una cruz de salud dibujada",
+   "pose": "agachado",
+   "prompt_visual": "open notebook with a small health cross drawn, stethoscope nearby",
+   "broll": "doctor consultation patient",
+   "segundos": 8
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: escribe en tu cuaderno cuál de los cinco empiezas esta noche y ponlo en tu celular como alarma. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno con una alarma dibujada",
+   "pose": "letrero",
+   "prompt_visual": "hand writing in a notebook, phone alarm screen on the table",
+   "broll": "writing notebook alarm",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno cuál de los 5 hábitos empiezas esta noche y programa una alarma en tu celular para recordarlo.",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que le preguntaste a tu cuerpo cómo está? Este mes se acaba y aún estás a tiempo de empezar 5 hábitos que él sí va a notar.",
+  "Dato incómodo: no necesitas un plan perfecto de salud, necesitas uno pequeño que de verdad empieces. Te dejo 5 hábitos para arrancar antes de que termine el mes.",
+  "El mes pasado me dije que empezaba a cuidarme el lunes. Pasaron cuatro lunes. Hoy te cuento los 5 hábitos que por fin no pospuse, antes de que este mes cierre."
+ ],
+ "palabras": 191,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
