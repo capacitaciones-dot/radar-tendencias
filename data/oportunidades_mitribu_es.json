@@ -1,172 +1,175 @@
 {
  "perfil": "mitribu_es",
  "canal": "Mi Tribu · Dinero",
- "generado": "2026-12-24T09:10:21",
+ "generado": "2026-12-28T09:24:48",
  "videos_leidos": 15,
- "comentarios_leidos": 684,
+ "comentarios_leidos": 625,
  "temas": [
   {
-   "tema": "Escepticismo: ¿de dónde saco el capital inicial?",
-   "menciones": 14,
-   "cita": "¿De dónde saco una furgoneta, un almacén y los insumos?",
-   "origen": "viral",
-   "titulo": "¿Sin dinero para empezar? Empieza por aquí",
-   "gancho": "Todos dicen «emprende», nadie dice con qué. Hoy empezamos con lo que ya tienes en la mano.",
-   "reto": "Anota en tu cuaderno 3 cosas que ya tienes y que otros pagarían por usar: tiempo, habilidad o espacio.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Leyes, permisos e impuestos que frenan a quien emprende",
-   "menciones": 10,
-   "cita": "Autónomo, IVA, IRPF... ese en España estaría en el paro",
-   "origen": "viral",
-   "titulo": "Permisos, IVA, autónomo: el miedo que frena",
-   "gancho": "Antes de soñar con tu negocio, el papeleo ya te ganó. Vamos a desarmarlo en pasos pequeños.",
-   "reto": "Busca hoy en la web oficial de tu país qué trámite pide una actividad pequeña. Solo lee, no firmes nada.",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Sospecha de que los videos de negocios son humo o IA",
+   "tema": "¿De dónde sale el dinero para invertir si apenas alcanza?",
    "menciones": 6,
-   "cita": "Eso es mentira, solo genera un video con IA para facturar con tu view",
+   "cita": "Para eso tendría que tener dinero para invertir",
    "origen": "viral",
-   "titulo": "Si un negocio suena fácil, desconfía (yo también)",
-   "gancho": "Si alguien te promete plata sin esfuerzo, sírvete otro café y hazle 3 preguntas.",
-   "reto": "Antes de creer un video de negocios, escribe: ¿cuánto cuesta empezar, cuánto tiempo toma y qué puede salir mal?",
+   "titulo": "¿Cómo empezar si no te sobra nada? Un paso de 5 minutos",
+   "gancho": "Empezar no es tener mucho: es separar una moneda antes de que el mes se la coma.",
+   "reto": "Anota hoy una cifra pequeña que puedas apartar esta semana y ponle nombre en tu cuaderno.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "¿Es más fácil ganar dinero con un oficio sencillo que con un gran plan?",
+   "tema": "Comprar a cuotas y crédito: ¿sí o no?",
+   "menciones": 9,
+   "cita": "Si necesito un televisor y me lo fían es una bendición",
+   "origen": "viral",
+   "titulo": "Cuotas: cuándo ayudan y cuándo te atrapan",
+   "gancho": "Fiar no es malo ni bueno: depende de si sabes cuánto te cuesta de verdad.",
+   "reto": "Suma todas tus cuotas del mes y escribe qué porcentaje de tus ingresos se llevan.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Inflación y sueldos que no alcanzan: ahorrar parece inútil",
+   "menciones": 4,
+   "cita": "Lo que juntaste no vale ni el 5% de lo que ganas",
+   "origen": "viral",
+   "titulo": "Ahorrar cuando todo sube: ¿tiene sentido?",
+   "gancho": "Si el dinero pierde valor, la pregunta cambia: ¿en qué lo guardas y para qué?",
+   "reto": "Escribe una meta de ahorro a 3 meses con un propósito concreto, no un monto vago.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Gastos hormiga y fugas del balde",
    "menciones": 5,
-   "cita": "Empecé lavando carros casa por casa... No les urge trabajar, les urge el dinero",
+   "cita": "Se dan lujos que luego no pueden pagar",
    "origen": "viral",
-   "titulo": "Empezar pequeño también es empezar",
-   "gancho": "Nadie nace con empresa: se nace con un balde y una decisión.",
-   "reto": "Elige un servicio que podrías ofrecer esta semana a un vecino, aunque sea gratis la primera vez.",
+   "titulo": "Tu balde tiene un hoyo (y no es tu sueldo)",
+   "gancho": "No es cuánto ganas: es cuánto se escapa sin que lo veas.",
+   "reto": "Revisa tus últimos 7 gastos y marca cuál no repetirías.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Rico en diciembre, quebrado en enero: ¿cómo disfrutar sin romper el mes?",
+   "menciones": 6,
+   "cita": "Gracias por este mensaje para pasar las fiestas sin llorar en enero",
+   "origen": "viral",
+   "titulo": "Fiestas sin resaca financiera: un tope antes de gastar",
+   "gancho": "Disfrutar y planear no pelean: pelean cuando no pones un tope antes.",
+   "reto": "Fija hoy un tope de gasto para tu próximo plan y escríbelo donde lo veas.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "¿Qué hago con ese ritual de abundancia? (dudas prácticas)",
+   "menciones": 5,
+   "cita": "¿Dejarlo todo el año en la cocina o hay que tirarlo?",
+   "origen": "viral",
+   "titulo": "Antes del ritual: la conversación que sí mueve tu dinero",
+   "gancho": "Un ritual acompaña, pero lo que cambia tu mes son tus hábitos con la plata.",
+   "reto": "Escribe un gesto simbólico y una acción real de dinero para esta semana.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Pobreza como herencia y falta de visión: ¿se puede salir?",
-   "menciones": 6,
-   "cita": "La pobreza es cultural, y casi siempre hereditaria",
+   "tema": "Pobreza como cultura o herencia: ¿se rompe el ciclo?",
+   "menciones": 3,
+   "cita": "La pobreza es cultural, y casi siempre es hereditaria",
    "origen": "viral",
-   "titulo": "Lo que heredaste del dinero y puedes cambiar",
-   "gancho": "Tu familia te enseñó a hablar de plata sin darse cuenta. Hoy revisamos esa conversación.",
-   "reto": "Escribe una frase sobre dinero que oías en casa y reescríbela como la quieres vivir hoy.",
+   "titulo": "¿Heredaste una forma de ver el dinero? Mírala hoy",
+   "gancho": "No heredas solo bienes: heredas frases sobre la plata. Algunas se pueden reescribir.",
+   "reto": "Anota la frase sobre el dinero que más oías de niño y decide si te sirve.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Desconfianza: «esto es un video hecho para vender» o «no es tan simple»",
+   "menciones": 4,
+   "cita": "No es tan simple como lo narra, es para facturar con tu view",
+   "origen": "viral",
+   "titulo": "Lo que ningún video de dinero te dice: no es tan simple",
+   "gancho": "Si alguien te promete atajos, desconfía. Aquí hay hábitos pequeños y honestos.",
+   "reto": "Elige una promesa financiera que viste hoy y pregúntate qué no te contaron.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Si todos construyen su tubo, ¿quién trabaja? Sistemas injustos y poder",
+   "menciones": 7,
+   "cita": "Y luego el alcalde toma posesión del tubo y te deja en la calle",
+   "origen": "viral",
+   "titulo": "Tu tubo no es perfecto: construir activos con ojos abiertos",
+   "gancho": "El sistema no es parejo, pero esperar a que lo sea también cuesta.",
+   "reto": "Escribe una habilidad tuya que podría generar ingreso extra y un primer paso pequeño.",
    "formato": "largo",
    "urgencia": "alta"
   },
   {
-   "tema": "La parábola del tubo: ¿construir sistemas o seguir cargando baldes?",
-   "menciones": 12,
-   "cita": "El grupo que construye el tubo tiene sus necesidades cubiertas",
+   "tema": "Falta de ingreso estable: ¿cómo organizo lo poco que entra?",
+   "menciones": 4,
+   "cita": "No tengo una entrada de dinero estable",
    "origen": "viral",
-   "titulo": "El balde y el tubo: ¿y si no puedes construirlo?",
-   "gancho": "Muchos cargamos baldes porque la vida no nos dio tiempo de pensar en tubos. Eso tiene salida.",
-   "reto": "Aparta 10 minutos hoy y pregúntate: ¿qué hago repetidamente que podría dejar de hacer a mano?",
+   "titulo": "Ingresos irregulares: cómo ordenar un mes impredecible",
+   "gancho": "Si tu ingreso sube y baja, necesitas un sistema, no más fuerza de voluntad.",
+   "reto": "Calcula tu mes más flojo del año y arma tu presupuesto sobre esa cifra.",
    "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Ganar mucho y seguir pobre: gastar sin conciencia",
-   "menciones": 4,
-   "cita": "Mucha gente se da lujos que luego no puede pagar",
-   "origen": "viral",
-   "titulo": "Ganas bien y no te queda nada: ¿qué pasa?",
-   "gancho": "No es cuánto entra, es cuánto se escapa por el agujero de la taza.",
-   "reto": "Revisa tus últimos 5 gastos y marca cuáles hiciste por necesidad y cuáles por antojo.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Ritual de abundancia vs. hábitos reales de dinero",
-   "menciones": 18,
-   "cita": "Amén, lo decreto, hecho está. ¿Qué hago con lo que hay dentro?",
-   "origen": "viral",
-   "titulo": "Ritual de abundancia o hábito: ¿qué mueve el dinero?",
-   "gancho": "Un ritual calma, pero el hábito paga la cuenta. Hoy te enseño a juntar los dos sin magia.",
-   "reto": "Escribe una intención financiera y una acción concreta de 5 minutos que la acompañe hoy.",
-   "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Dudas prácticas: ¿cómo se hace y qué pasa con el ritual después?",
+   "tema": "Subastas y «chollos»: ¿es real comprar barato?",
    "menciones": 6,
-   "cita": "¿Hay que dejarlo todo el año en la cocina o tirarlo?",
+   "cita": "No te dejan ni ver el vehículo ni probarlo",
    "origen": "viral",
-   "titulo": "Tu ritual de Año Nuevo: ¿y después qué?",
-   "gancho": "Prender velas es fácil. Lo difícil es el 2 de enero. Te cuento qué hago yo ese día.",
-   "reto": "Define una sola meta de dinero para el primer mes del año y anótala en tu cuaderno.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Gratitud y fe como base para prosperar",
-   "menciones": 25,
-   "cita": "Principalmente ser agradecidos en todo momento, bueno o malo",
-   "origen": "viral",
-   "titulo": "Agradecer también es una cuenta de ahorro",
-   "gancho": "Agradecer no paga el recibo, pero te cambia cómo miras lo que sí tienes.",
-   "reto": "Anota 3 cosas por las que agradeces hoy y una pequeña decisión de dinero que tomarás mañana.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Desconfianza hacia las subastas y «gangas» de coches",
-   "menciones": 4,
-   "cita": "Es arduo, no te dejan ni ver el vehículo ni probarlo",
-   "origen": "viral",
-   "titulo": "La ganga que no lo es: cómo detectarla",
-   "gancho": "Cuando el precio suena a regalo, el costo suele estar escondido. Mira dónde.",
-   "reto": "Elige una oferta que te tentó y lista 3 costos ocultos que no aparecen en el anuncio.",
+   "titulo": "Lo barato sale caro cuando no conoces las reglas",
+   "gancho": "Una ganga sin información no es ahorro: es una apuesta con buena publicidad.",
+   "reto": "Antes de tu próxima compra grande, anota 3 preguntas que aún no puedes responder.",
    "formato": "short",
    "urgencia": "baja"
   },
   {
-   "tema": "Pedir asesoría o curso personalizado para empezar",
-   "menciones": 3,
-   "cita": "¿Das asesoría personalizada para saber qué negocio empezar?",
+   "tema": "Gastar por lujo vs. por necesidad: ¿cómo distinguirlo?",
+   "menciones": 4,
+   "cita": "Casi todo lo que compré nunca lo necesité",
    "origen": "viral",
-   "titulo": "¿Qué negocio empiezo? Hazte estas 3 preguntas",
-   "gancho": "No existe el negocio perfecto, existe el que encaja con tu tiempo, tu bolsillo y tu carácter.",
-   "reto": "Escribe tus horas libres a la semana, tu presupuesto máximo y una habilidad que ya tengas.",
-   "formato": "largo",
-   "urgencia": "media"
+   "titulo": "¿Lo necesitas o lo quieres? Una pregunta de 10 segundos",
+   "gancho": "Una pregunta antes de pagar te ahorra más que cualquier descuento.",
+   "reto": "Hoy, antes de comprar algo, espera 24 horas y anota si sigues queriéndolo.",
+   "formato": "short",
+   "urgencia": "alta"
   }
  ],
  "objeciones_a_la_oferta": [
-  "No tengo capital, vehículo ni local para empezar",
-  "Los permisos, impuestos y licencias hacen que no sea rentable",
-  "Los gurús dicen que todo es fácil y nunca mencionan los costos reales",
-  "Si todos emprendemos, quién va a trabajar: el sistema parece trampa",
-  "Los resultados dependen del país: lo que funciona allá aquí no aplica",
-  "Ya hay empresas o competidores que dominan ese negocio",
-  "Necesito ingresos ya, no puedo esperar años a que algo funcione",
-  "Los videos de negocios parecen hechos con IA solo para ganar vistas"
+  "No me sobra nada para ahorrar o invertir",
+  "Los ingresos no son estables y todo sube",
+  "El sistema está arreglado a favor de los que ya tienen",
+  "Los videos de dinero prometen atajos que luego no funcionan",
+  "Comprar a cuotas es la única forma de tener lo básico"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "No tengo dinero para empezar eso",
-   "respuesta": "Te entiendo. Antes del negocio está el hábito: mira qué tienes (tiempo, habilidad, espacio) y empieza ahí. Pequeño también cuenta."
+   "a": "No tengo dinero para invertir",
+   "respuesta": "Te entiendo. Empezar no es invertir: es separar una monedita antes de gastar. Elige una cifra que no duela y ponle nombre."
   },
   {
-   "a": "Eso en mi país no funciona por los impuestos",
-   "respuesta": "Tienes razón, cada país es distinto. Por eso aquí no vendo fórmulas: te invito a revisar tu realidad y dar un paso chiquito."
+   "a": "Comprar a crédito es la única forma que tengo",
+   "respuesta": "A veces sí, y no es pecado. Lo clave es saber cuánto pagas de más y que las cuotas no pasen de tu tope mensual."
   },
   {
-   "a": "Amén, hecho está, gracias",
-   "respuesta": "Qué bonito tu agradecimiento. Hoy suma una acción pequeña: anota una decisión de dinero que tomarás mañana. Fe con cuaderno."
+   "a": "El sistema está hecho para que no salga adelante",
+   "respuesta": "Hay desventajas reales y no las niego. Aun así, un hábito pequeño es lo único que sí controlas hoy. Empieza por ahí."
   },
   {
-   "a": "Esto es puro cuento para sacar vistas",
-   "respuesta": "Haces bien en dudar. Yo no prometo resultados: te propongo un reto de 5 minutos para que lo compruebes por ti mismo."
+   "a": "Amén, gracias, hecho está",
+   "respuesta": "Gracias por la fe y el cariño. Que tu ritual vaya de la mano de una acción concreta: ordenar tus gastos esta semana."
   }
  ],
  "fuentes": [
+  {
+   "origen": "viral",
+   "video_id": "9G167vCR8zk",
+   "titulo": "República AFAP presentó “2x3 Ahorro”, una gira nacional que combinó educación financiera con humor",
+   "n": 0
+  },
   {
    "origen": "viral",
    "video_id": "xUZcGOyeT4Y",
@@ -175,75 +178,69 @@
   },
   {
    "origen": "viral",
-   "video_id": "70_HuFrWRHM",
-   "titulo": "Negocios Aburridos que Dejan Mucho dinero. #stickman #negocios #dibujo #animación #finanzas #rico",
-   "n": 67
-  },
-  {
-   "origen": "viral",
    "video_id": "adwsKqMTfKM",
    "titulo": "Ritual de abundancia de Año Nuevo.",
-   "n": 91
+   "n": 93
   },
   {
    "origen": "viral",
    "video_id": "Br46oeyZQ00",
    "titulo": "Ritual para atraer riqueza",
-   "n": 83
+   "n": 91
   },
   {
    "origen": "viral",
-   "video_id": "FVpIjwJfHCU",
-   "titulo": "Negocios Aburridos que Dejan Mucho dinero #stickman #negocios #dinero #animación #dibujo #finanzas",
-   "n": 53
+   "video_id": "Gl2FikwOYBY",
+   "titulo": "Rico en diciembre y quebrado en enero: la verdad financiera en Venezuela",
+   "n": 93
   },
   {
    "origen": "viral",
    "video_id": "7JWOyxr8ZD0",
    "titulo": "¿Por qué hay gente que gana mucho y sigue pobre? 🪣",
-   "n": 11
+   "n": 12
   },
   {
    "origen": "viral",
-   "video_id": "aluZhbJM5o8",
-   "titulo": "Ritual para atraer la buena fortuna.",
-   "n": 43
-  },
-  {
-   "origen": "viral",
-   "video_id": "C7v2jqoSqPA",
-   "titulo": "Negocios Aburridos que Dejan Mucho dinero #stickman #negocios #dibujo #animación #finanzas #dinero",
-   "n": 14
+   "video_id": "S95sYynPc0I",
+   "titulo": "Cómo vender online sin comprar stock ni preparar pedidos | Almacén CursosEcom",
+   "n": 0
   },
   {
    "origen": "viral",
    "video_id": "f2Simv4O9Ng",
    "titulo": "¿Puedes invertir el giro solo con tu mente? #shorts",
-   "n": 96
+   "n": 97
   },
   {
    "origen": "viral",
-   "video_id": "PJZzmc0Tbh8",
-   "titulo": "China 🇨🇳 siendo China #china #viaje #ciudad #emprendedora",
-   "n": 2
+   "video_id": "r2pxIp4qZ4U",
+   "titulo": "7 Hábitos Para Nunca Vivir en la Pobreza 💰🔥#MentalidadDeÉxito #EducaciónFinanciera #ConsejosDeVida",
+   "n": 1
+  },
+  {
+   "origen": "viral",
+   "video_id": "QxUumh8S2C8",
+   "titulo": "Por qué endeudarte en cuotas te destruye el bolsillo en Venezuela 🇻🇪",
+   "n": 24
   },
   {
    "origen": "viral",
    "video_id": "eVR_o-ZYnGg",
    "titulo": "¿Puedes invertir la rotación con tu mente? 🤔 #ilusionoptica  #shorts",
-   "n": 95
-  },
-  {
-   "origen": "viral",
-   "video_id": "FXB-u88Zn5M",
-   "titulo": "Negocios Que Siempre Funcionarán. #stickman #negocios #dinero #finazas #dibujo #animación #rico",
-   "n": 9
+   "n": 91
   },
   {
    "origen": "viral",
    "video_id": "TFm5CBZ90BU",
    "titulo": "Coches de lujo que NADIE quiere (y puedes comprar baratos) 🚗💸",
    "n": 21
+  },
+  {
+   "origen": "viral",
+   "video_id": "w41U2gPsLgA",
+   "titulo": "Emprendimiento digital y ventas en Mercado Libre. Respondo 5 dudas  #MercadoLibre #VentasEnLínea",
+   "n": 3
   },
   {
    "origen": "viral",

@@ -1,274 +1,294 @@
 {
  "perfil": "soyintegral_es",
  "canal": "Soy Integral · Salud",
- "generado": "2026-12-24T09:10:45",
+ "generado": "2026-12-28T09:25:17",
  "videos_leidos": 21,
- "comentarios_leidos": 1017,
+ "comentarios_leidos": 1560,
  "temas": [
   {
-   "tema": "Qué tomar cada día para la memoria (cacao, café, té)",
-   "menciones": 45,
-   "cita": "Tengo 90 años y tomo café y como chocolate amargo, duermo muy bien, tengo buena memoria",
+   "tema": "Despensa y comida de emergencia: qué guardar y cómo (sin nevera ni luz)",
+   "menciones": 38,
+   "cita": "Madre mía, qué mal me siento por no tener nada organizado en casa",
    "origen": "viral",
-   "titulo": "Tu taza de la mañana y tu memoria",
-   "gancho": "Todos juran que su taza favorita les cuida la cabeza. Mira qué sí y qué no.",
-   "reto": "Mañana prepara tu taza y anota en el cuaderno cómo te sientes después.",
+   "titulo": "Tu despensa también es salud (y paz mental)",
+   "gancho": "No es miedo: es dejar de comprar a la carrera. Una taza de café y cinco minutos bastan para empezar.",
+   "reto": "Anota 3 alimentos básicos que ya tienes y 1 que compraras de más esta semana.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Ayuno, comer temprano y grasa abdominal",
-   "menciones": 22,
-   "cita": "El tema es, que haces cuando tus horarios laborales no te dan para esos ajustes",
+   "tema": "Sueño: cómo dormir mejor y cuánto cuesta una mala noche",
+   "menciones": 14,
+   "cita": "¿Recomiendas té de manzanilla 1-3 horas antes de dormir?",
    "origen": "viral",
-   "titulo": "Cenar temprano: ¿y si trabajas de noche?",
-   "gancho": "Cenar a las 6 suena lindo, pero tu turno no lo permite. Hay plan B.",
-   "reto": "Hoy camina 10 minutos después de tu comida principal, a la hora que sea.",
+   "titulo": "Una mala noche no es el problema; la racha sí",
+   "gancho": "Dormir mal un día no te arruina. Dormir mal por meses, sin darte cuenta, sí. Mira tu último mes.",
+   "reto": "Esta noche apaga la pantalla 30 minutos antes y escribe en tu cuaderno una cosa que dejas para mañana.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Desconfianza ante «revelaciones» de Premios Nobel y clickbait",
-   "menciones": 10,
-   "cita": "Existe una evidente contradicción entre el título del video y su descripción",
+   "tema": "Hábitos de pantalla y postura: comer scrolleando, sentarse horas, ver videos mientras haces otra cosa",
+   "menciones": 6,
+   "cita": "Pensé que el último hábito era scrollear el celular mientras comes",
    "origen": "viral",
-   "titulo": "Nobel dijo X: lo que sí dijo (sin humo)",
-   "gancho": "Te prometen un secreto Nobel. Yo te cuento lo que de verdad se sabe, al grano.",
-   "reto": "Antes de compartir un consejo de salud, busca quién lo dijo y dónde.",
+   "titulo": "El hábito que no ves: comer con el celular",
+   "gancho": "Tu taza de café no sabe a nada si no la estás tomando tú. Hoy cambia un solo hábito invisible.",
+   "reto": "En tu próxima comida deja el celular boca abajo y cuenta cuántos bocados saboreas de verdad.",
    "formato": "short",
-   "urgencia": "alta"
+   "urgencia": "media"
   },
   {
-   "tema": "Dieta y evidencia en conflicto (carbohidratos, grasas, insulina)",
+   "tema": "Bebidas: agua vs café vs alcohol, y cuánta agua tomar",
    "menciones": 8,
-   "cita": "Paradójico que proponga reducir las grasas animales y dieta basada en carbohidratos",
+   "cita": "El agua se toma cuando tienes sed... mi padre va para los 90 años",
    "origen": "viral",
-   "titulo": "Cada experto dice algo distinto, ¿a quién creo?",
-   "gancho": "Uno dice grasa, otro carbos. Cómo elegir sin volverte loco.",
-   "reto": "Elige UN hábito de comida y sosténlo 7 días antes de cambiarlo.",
+   "titulo": "¿Tu taza de hoy suma o resta? Sé honesto",
+   "gancho": "Tu cuerpo no es el de tu abuelo ni el de tu vecino. Pregúntale qué le toca hoy a tu taza.",
+   "reto": "Cuenta cuántas bebidas tomaste hoy y cuántas fueron agua. Anótalo sin juzgarte.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Flexiones y ejercicio: cuántas hacer, cada cuánto y si hay que descansar",
+   "menciones": 9,
+   "cita": "El descanso es importante, este tipo de retos son mierda",
+   "origen": "viral",
+   "titulo": "20 flexiones al día: ¿constancia o castigo?",
+   "gancho": "Más no siempre es mejor. Tu cuerpo también necesita días de apagado.",
+   "reto": "Haz las flexiones que puedas hoy con buena técnica, no las que quieras presumir.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Qué comer para el azúcar en sangre (diabetes, resistencia a la insulina)",
+   "menciones": 6,
+   "cita": "Soy diabética del tipo dos e hipertensa. Lo necesito",
+   "origen": "viral",
+   "titulo": "Caminar 10 minutos después de comer cambia más de lo que crees",
+   "gancho": "No necesitas una dieta nueva para empezar. Empieza por lo que haces justo después de comer.",
+   "reto": "Después de tu próxima comida camina 10 minutos. Si tienes diabetes, consúltalo con tu médico.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Alimentos y supermercados: qué comprar, qué evitar, leer etiquetas y calidad real",
+   "menciones": 14,
+   "cita": "Hay que revisar todas las etiquetas de los productos en cualquier supermercado",
+   "origen": "viral",
+   "titulo": "3 segundos para saber si lo que compras te sirve",
+   "gancho": "La etiqueta habla más que el empaque. Solo hay que aprender a leerla.",
+   "reto": "Toma un producto de tu cocina, mira los 3 primeros ingredientes y anótalos.",
    "formato": "largo",
    "urgencia": "media"
   },
   {
-   "tema": "Recuperar fuerza y músculo después de los 50-60",
+   "tema": "Duelo y muerte: qué pasa con el cuerpo, cremación y miedo a morir",
    "menciones": 10,
-   "cita": "No hay otra que entrenar ejercicio de fuerza y sufrir.",
+   "cita": "Me angustia y me causa muchísima pena, no acepto aún el tema de dejar de vivir",
    "origen": "viral",
-   "titulo": "Fuerza a los 60: empieza con 3 minutos",
-   "gancho": "No necesitas gimnasio para empezar a cuidar tus piernas hoy.",
-   "reto": "Haz 5 sentadillas lentas apoyado en una silla y cuéntame cómo te fue.",
-   "formato": "short",
+   "titulo": "Hablar de la muerte también es cuidar tu vida",
+   "gancho": "Evitar el tema no lo hace desaparecer. Hablarlo en voz alta, a veces, es el primer alivio.",
+   "reto": "Dile hoy a alguien cercano algo que no quieres dejar sin decir. Si el duelo pesa, busca acompañamiento profesional.",
+   "formato": "largo",
    "urgencia": "media"
   },
   {
-   "tema": "Dormir mal y rutinas de sueño",
-   "menciones": 10,
-   "cita": "Gracias por la info científica. Tengo 75 años. Saludos desde Buenos Aires",
-   "origen": "viral",
-   "titulo": "Duermes mal: tu taza de la tarde importa",
-   "gancho": "El sueño no se arregla por la noche, se prepara desde la tarde.",
-   "reto": "Hoy apaga las pantallas 30 minutos antes de dormir.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Poder de la mente: placebo, imaginar, meditar",
-   "menciones": 14,
-   "cita": "Meditar y la hipnosis esta infravaloradisimo",
-   "origen": "viral",
-   "titulo": "La mente sí influye (y esto es lo que se sabe)",
-   "gancho": "Placebo, respiración y atención: lo que tu cabeza puede y no puede hacer.",
-   "reto": "Siéntate 2 minutos, respira lento y anota qué pasó por tu mente.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Ansiedad, sobrepensar y calmar la cabeza",
-   "menciones": 4,
-   "cita": "sufria de ansiedad, miedo, sobrepensamiento... me acoste y deje que mi mente se enfocara en la respiracion",
-   "origen": "viral",
-   "titulo": "Sobrepensar: la salida de 2 minutos",
-   "gancho": "Tu mente corre a mil. Aquí un freno pequeño y real.",
-   "reto": "Cuenta 10 respiraciones lentas ahora mismo, sin hacer nada más.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Ejercicio y salud con poco tiempo y cansancio (60+)",
+   "tema": "Relaciones, infancia y heridas familiares (papá violento, papá que se fue, pareja)",
    "menciones": 8,
-   "cita": "llego a limpiar y cocinar... ya estoy muy cansada tengo 60 años",
+   "cita": "Mis papás pelean pero el violento es mi mamá",
    "origen": "viral",
-   "titulo": "Cansado todo el día: movimiento de 5 minutos",
-   "gancho": "Si ya trabajas parado todo el día, no necesitas más: necesitas mejor.",
-   "reto": "Camina 5 minutos después de cenar, sin celular.",
-   "formato": "short",
+   "titulo": "Lo que viviste en casa no se queda en casa",
+   "gancho": "No elegiste el papá que tuviste, pero sí lo que haces ahora con eso. Pequeño paso, hoy.",
+   "reto": "Escribe en tu cuaderno una frase que te hubiera gustado escuchar de niño y léela en voz alta.",
+   "formato": "largo",
    "urgencia": "alta"
   },
   {
-   "tema": "Qué comer y tomar para el cerebro (arándanos, frutos secos, romero)",
-   "menciones": 14,
-   "cita": "El te de romero es bueno para la memoria, la sopa de cabeza de pescado tambien.",
+   "tema": "Pedir contenido en continuo: ¿habrá segunda parte, versión de una semana, prueba más larga?",
+   "menciones": 4,
+   "cita": "Haz la prueba pero en una semana de malos hábitos y una buena",
    "origen": "viral",
-   "titulo": "Tu cerebro y 3 alimentos del súper",
-   "gancho": "No es magia: es lo que ya puedes poner en tu mesa esta semana.",
-   "reto": "Suma un puñado de nueces o frutos rojos a tu desayuno de mañana.",
+   "titulo": "7 días de hábitos buenos vs 7 de malos: ¿qué cambia?",
+   "gancho": "Una noche no define nada. Una semana sí empieza a contarte la verdad.",
+   "reto": "Elige un solo hábito para sostener 7 días y anótalo hoy en tu cuaderno.",
+   "formato": "largo",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Ansiedad y cuerpo: nervios, temblor, hambre constante, preocupación sin parar",
+   "menciones": 3,
+   "cita": "Siempre estoy temblando, preocupado, nervioso y siempre tengo hambre",
+   "origen": "viral",
+   "titulo": "Cuando tu cuerpo vive en alerta (y no sabes por qué)",
+   "gancho": "Tu taza vacía no es debilidad: tu cuerpo te está hablando. Escúchalo antes de pelearte con él.",
+   "reto": "Pon la mano en el pecho, respira lento 5 veces y escribe qué sentiste. Si persiste, consulta a un profesional.",
    "formato": "short",
    "urgencia": "media"
   },
   {
-   "tema": "Videos que dan vueltas, manipulan y no van al punto",
-   "menciones": 5,
-   "cita": "me jode lo de «y te lo digo al final» esa manipulación no la soporto",
+   "tema": "Guardar para tiempos difíciles sin dinero: ¿cómo prepararte si no te alcanza?",
+   "menciones": 9,
+   "cita": "También hay familias que no tienen recursos para comprar una despensa a la semana",
    "origen": "viral",
-   "titulo": "Salud sin rodeos: lo útil en 30 segundos",
-   "gancho": "Aquí no te hago esperar: la respuesta va primero.",
-   "reto": "Elige un consejo de salud que viste hoy y ponlo en práctica en 5 minutos.",
+   "titulo": "¿Sin dinero para despensa? Empieza con una lata",
+   "gancho": "No hace falta llenar la alacena. Un producto extra cada semana ya es un plan.",
+   "reto": "Cuando compres, suma 1 producto no perecedero. Solo uno. Anótalo en tu cuaderno.",
    "formato": "short",
-   "urgencia": "baja"
+   "urgencia": "alta"
   }
  ],
  "objeciones_a_la_oferta": [
-  "No tengo tiempo: mis horarios de trabajo no me dejan cenar temprano ni hacer ejercicio",
-  "No sé a quién creerle: cada experto dice algo distinto",
-  "Desconfío de los títulos exagerados y de que dejen la respuesta para el final",
-  "Estoy muy cansado/a al terminar el día para hacer algo más",
-  "Mi cuerpo o condición (vesícula, tiroides, diabetes) es distinta: ¿me sirve esto?",
-  "Quiero algo puntual y organizado, no tantos rodeos"
+  "No tengo dinero para guardar comida o hacer cambios de hábito",
+  "No tengo tiempo ni energía para otro reto más",
+  "Ya probé cosas y no funcionaron, ¿para qué intentarlo otra vez?",
+  "Me da miedo enfrentar el tema (muerte, familia, salud)",
+  "Mi caso es distinto: mi padre/abuelo vivió años sin hacer nada de esto",
+  "No sé si lo que me dicen es verdad: desconfío de la información",
+  "Estoy muy mal para un cambio pequeño: necesito algo más fuerte o un profesional"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Y si mis horarios no me dejan cenar temprano o hacer ejercicio",
-   "respuesta": "Tu turno no se cambia, pero tu pequeño paso sí cabe. Elige 5 minutos de caminata después de comer, a la hora que sea. Esa es tu escalera."
+   "a": "No me alcanza el dinero para comprar más",
+   "respuesta": "No hace falta comprar más: empieza por lo que ya tienes. Un producto extra por semana es más que suficiente. Pequeño, pero real."
   },
   {
-   "a": "Cada experto dice algo distinto, ¿a quién le creo?",
-   "respuesta": "Quédate con lo simple que se repite: moverte, dormir, comer natural. Prueba un hábito 7 días y mira tu taza. Si tienes una condición, pregúntale a tu médico."
+   "a": "Mi abuelo/papá vivió 90 años haciendo lo contrario",
+   "respuesta": "Puede ser. Pero tu cuerpo, tu historia y tu ritmo son los tuyos. Este reto no te promete nada: solo te invita a probar un cambio pequeño."
   },
   {
-   "a": "Tomo cacao/café y me cae mal o tengo una condición de salud",
-   "respuesta": "Cada cuerpo es distinto. Si algo te cae mal o tienes una condición como piedras en la vesícula, consulta a tu médico antes. Tu salud no se negocia."
+   "a": "Me angustia hablar de muerte, duelo o enfermedad",
+   "respuesta": "Es normal que pese. No hace falta resolverlo hoy: pon la taza sobre la mesa, respira y habla con alguien de confianza o un profesional."
+  },
+  {
+   "a": "Esto es información poco confiable o engañosa",
+   "respuesta": "Haces bien en dudar. Tómalo como una idea para probar con calma; si hay síntomas o una condición, consulta a tu médico antes de cambiar nada."
+  },
+  {
+   "a": "Esto de los retos no me funciona, ya probé",
+   "respuesta": "Quizá el reto era muy grande. Hoy baja la vara: algo de menos de 5 minutos. Si lo haces una vez, ya ganaste el día."
   }
  ],
  "fuentes": [
   {
    "origen": "viral",
-   "video_id": "Dpk0kXhJ17Q",
-   "titulo": "Lo que sucede en tu CUERPO cuando empiezas el día con AGUA | Nazareth Castellanos",
-   "n": 15
+   "video_id": "2-s1b5pBA6g",
+   "titulo": "12 Alimentos que Debes Comprar Antes del 31 de Diciembre para Aguantar la Cuesta de Enero",
+   "n": 96
   },
   {
    "origen": "viral",
-   "video_id": "KAGldItYIAc",
-   "titulo": "Lo Que REALMENTE Pasa en el Cementerio Cuando Todos se van Del Entierro (las familias NUNCA lo Ven)",
-   "n": 25
+   "video_id": "T9DMhzsaZIM",
+   "titulo": "¿Qué le pasa a tu cuerpo si te comes la vena negra del camarón?",
+   "n": 87
   },
   {
    "origen": "viral",
-   "video_id": "klgIeOK_idw",
-   "titulo": "Eric Kandel REVELÓ que Comer Cada Día Rejuvenece Tu Cerebro",
-   "n": 83
-  },
-  {
-   "origen": "viral",
-   "video_id": "PGFEcrcN3Ac",
-   "titulo": "Premio Nobel Japonés REVELÓ: La Forma Más Rápida de Eliminar Grasa Visceral (Es Simple)",
-   "n": 88
-  },
-  {
-   "origen": "viral",
-   "video_id": "KgAhUGJkQOY",
-   "titulo": "7 cosas que haces DESPUÉS de entrenar que frenan tu progreso",
-   "n": 15
-  },
-  {
-   "origen": "viral",
-   "video_id": "WV2NMWTiRCs",
+   "video_id": "sJnsv4SiFUM",
    "titulo": "7 Cosas que REALMENTE le Pasan a tu Cuerpo Dentro del Horno Crematorio",
    "n": 99
   },
   {
    "origen": "viral",
-   "video_id": "AQlTSLGzptU",
-   "titulo": "Ganador del Premio Nobel REVELÓ: Bebe Esto Cada Día Para Rejuvenecer Tu Cerebro",
-   "n": 98
+   "video_id": "oAIp3sS2ztQ",
+   "titulo": "¿Qué pasaría si tu CRUSH pudiera sentir todo lo que sientes?",
+   "n": 53
   },
   {
    "origen": "viral",
-   "video_id": "1dEACTwGKXc",
-   "titulo": "¿Qué pasaría si volvieras al KÍNDER con la mente de un MILITAR?",
-   "n": 94
+   "video_id": "XAhecR2EoIk",
+   "titulo": "Los 6 Alimentos que BAJAN el AZÚCAR en SANGRE Más Rápido (Clasificados por un Fisiólogo)",
+   "n": 93
   },
   {
    "origen": "viral",
-   "video_id": "UJfVvs5HmNw",
-   "titulo": "Accidente de Avión en Florida (Learjet 60): ¿Qué Pasó con los Cuerpos?",
-   "n": 66
+   "video_id": "AHE7I0hNt-4",
+   "titulo": "12 Alimentos que DEBES Comprar Antes de que Acabe Octubre (y se Vacíe el Súper)",
+   "n": 100
   },
   {
    "origen": "viral",
-   "video_id": "i38iiiil8qA",
-   "titulo": "Cómo Recuperar Músculo de la Forma Más Rápida Según un Premio Nobel (Es Muy Simple)",
-   "n": 63
+   "video_id": "i2xsQGBs4h0",
+   "titulo": "¿Y si cambiaras de cuerpo con un papá violento?",
+   "n": 99
   },
   {
    "origen": "viral",
-   "video_id": "YImN92pCk7w",
-   "titulo": "¿El azúcar te envejece? cuidado con los picos de glucosa",
-   "n": 0
+   "video_id": "5vc8Tz1fnnc",
+   "titulo": "¿Qué Le Sucede a Tu Cuerpo Cuando Comes un Ostión VIVO?",
+   "n": 40
   },
   {
    "origen": "viral",
-   "video_id": "rbgDhhWviz0",
-   "titulo": "Los Misterios del Poder de la Mente Humana",
-   "n": 65
+   "video_id": "vzk-JdL-Sdk",
+   "titulo": "¿Qué pasa si te tragas un chicle? 😱",
+   "n": 18
   },
   {
    "origen": "viral",
-   "video_id": "wylraq2QB9w",
-   "titulo": "Hígado graso y resistencia a la insulina: aprende a elegir tus alimentos.",
-   "n": 0
+   "video_id": "vUwh_D6FSCA",
+   "titulo": "20 alimentos que DEJARÁS DE COMER si sabes cómo se hacen",
+   "n": 42
   },
   {
    "origen": "viral",
-   "video_id": "8BkDWtI16ws",
-   "titulo": "Tu intestino y la grasa visceral: LO QUE DEBES SABER.",
-   "n": 0
+   "video_id": "o2cksRHcZtc",
+   "titulo": "¡PREMIO NOBEL REVELA! Esto Le Sucede a Tu CUERPO al Comer 2 HUEVOS Todos los Días",
+   "n": 72
   },
   {
    "origen": "viral",
-   "video_id": "eEcuiUNPGLQ",
-   "titulo": "¡Dejó a su amiga dormir en la cama nupcial! Su prometida canceló la boda y vació la casa",
-   "n": 68
+   "video_id": "vLE9EYWT6AY",
+   "titulo": "25 alimentos que yo guardo AÑOS sin nevera ni enchufe",
+   "n": 100
   },
   {
    "origen": "viral",
-   "video_id": "EvBp7ZwXcUg",
-   "titulo": "Qué le Pasa a tu Cuerpo la Primera Semana Dentro del Ataúd — Un Director de Tanatorio lo Explica",
-   "n": 10
+   "video_id": "AWKfW9IroZs",
+   "titulo": "Qué Le Hace Cada Bebida a Tu Cuerpo (de la Más Sana a la Más Peligrosa)",
+   "n": 97
   },
   {
    "origen": "viral",
-   "video_id": "XPYCq7vXls0",
-   "titulo": "Ayuno:¿Qué sucede en tu cuerpo cuando dejas de comer?",
-   "n": 0
+   "video_id": "KpO4hWd5zUk",
+   "titulo": "Lo que 20 FLEXIONES al DÍA le hacen a tu CUERPO",
+   "n": 100
   },
   {
    "origen": "viral",
-   "video_id": "SoeGDyU6NVg",
-   "titulo": "¿Duermes mal? Eduard Estivill explica qué hacer para dormir mejor",
-   "n": 32
+   "video_id": "n8gHl8UyLvU",
+   "titulo": "¿Qué pasaría si tu CRUSH pudiera SENTIR TODO lo que TÚ SIENTES?",
+   "n": 100
   },
   {
    "origen": "viral",
-   "video_id": "yxEgqvnb7Pk",
-   "titulo": "¿Qué pasaría si volvieras al KÍNDER con la mente de un NEUROCIRUJANO?",
-   "n": 98
+   "video_id": "CMIThVVfBJY",
+   "titulo": "¡NO compres estas 13 MARCAS DE LECHE en GUATEMALA (Solo 6 son REALMENTE LECHE DE VERDAD)",
+   "n": 100
   },
   {
    "origen": "viral",
-   "video_id": "GsrTOrYXRfU",
-   "titulo": "¿Qué pasaría si volvieras al KÍNDER con la mente de un VETERINARIO?",
-   "n": 98
+   "video_id": "jYb2lObHSzQ",
+   "titulo": "Qué Le Hace Cada Hábito a Tu Cuerpo (del Más Sano al Más Dañino)",
+   "n": 41
+  },
+  {
+   "origen": "viral",
+   "video_id": "XGYAN4XFBio",
+   "titulo": "20 alimentos que NUNCA deberías comprar en Plaza Vea en Perú.",
+   "n": 97
+  },
+  {
+   "origen": "viral",
+   "video_id": "nHb6QVa7hqM",
+   "titulo": "Peor noche vs noche científicamente perfecta",
+   "n": 100
+  },
+  {
+   "origen": "viral",
+   "video_id": "xUGcE-lSBQA",
+   "titulo": "8 COCODRILOS, del inofensivo al más PELIGROSO (no es el que imaginas)",
+   "n": 26
   },
   {
    "origen": "propio",
