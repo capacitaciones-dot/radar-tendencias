@@ -1,0 +1,117 @@
+{
+ "titulo": "5 hábitos que DEBES empezar antes de que cierre el año",
+ "titulos_alternativos": [
+  "5 cosas que tu cuerpo te pide antes de diciembre",
+  "Antes de que acabe el año, haz esto por tu salud"
+ ],
+ "descripcion": "El año se acaba y tu cuerpo lleva meses pidiendo cosas pequeñas: dormir mejor, moverte, tomar agua y respirar. En este video, Germancho te muestra 5 hábitos de bienestar y salud para empezar hoy, sin miedo y sin complicarte. Esto no reemplaza al médico: si tienes síntomas, consulta a un profesional. Haz el reto de hoy y cuéntamelo en comentarios.",
+ "hashtags": [
+  "#salud",
+  "#habitos",
+  "#bienestar",
+  "#sueño",
+  "#estres",
+  "#cafeconproposito",
+  "#soyintegral"
+ ],
+ "miniatura": {
+  "texto": "ANTES DE DICIEMBRE",
+  "emocion": "sorpresa",
+  "objeto": "calendario con las últimas hojas y una taza de café",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Quedan pocas semanas de año y tu cuerpo lleva meses pidiéndote cinco cosas. No es para que vivas con miedo. Es para que te adelantes.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con pocas hojas",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a calendar with few pages left, warm cafe light",
+   "broll": "calendar pages flipping",
+   "segundos": 8
+  },
+  {
+   "n": 2,
+   "texto": "Primero, duerme a la misma hora. No ocho horas perfectas. La misma hora. Tu cuerpo ama la rutina más que el domingo de pereza.",
+   "emocion": "alegria",
+   "objeto": "cama con reloj despertador",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character beside a bed and alarm clock, calm night colors",
+   "broll": "bedroom alarm clock night",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Segundo, baja la pantalla antes de dormir. Media hora sin celular. Tu mente también necesita apagarse, como la cafetera.",
+   "emocion": "tristeza",
+   "objeto": "celular apagado junto a una taza",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character on a stool with a phone turned off and a cup",
+   "broll": "phone turned off bedside",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Tercero, muévete cinco minutos cada par de horas en el trabajo. Una escalera, un estiramiento, una vuelta. Tu espalda te lo va a agradecer.",
+   "emocion": "alegria",
+   "objeto": "escalera de oficina",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a short staircase in an office, energetic mood",
+   "broll": "office stretching desk",
+   "segundos": 8
+  },
+  {
+   "n": 5,
+   "texto": "Cuarto, toma agua antes del café. Un vaso. Solo uno. Empieza ahí y el resto de tu día te sigue.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua junto a una taza de café",
+   "pose": "saludando",
+   "prompt_visual": "cartoon character waving beside a glass of water and a coffee cup",
+   "broll": "pouring glass of water",
+   "segundos": 7
+  },
+  {
+   "n": 6,
+   "texto": "Quinto, respira cuando el estrés te apriete. Cuatro segundos adentro, seis afuera. Tres veces. Gratis y sin cita.",
+   "emocion": "alegria",
+   "objeto": "pecho con flechas de respiración",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character eyes closed, arms open, breathing calmly, soft arrows",
+   "broll": "person breathing calmly outdoors",
+   "segundos": 7
+  },
+  {
+   "n": 7,
+   "texto": "Si tienes síntomas, ve con un profesional. Esto acompaña, no reemplaza al médico.",
+   "emocion": "tristeza",
+   "objeto": "estetoscopio sobre un cuaderno",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign with a stethoscope drawn, serious but kind",
+   "broll": "doctor consultation",
+   "segundos": 5
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: elige UNO de los cinco y hazlo ahora mismo. Escríbelo en un cuaderno y cuéntamelo en comentarios. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno con un check dibujado",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character jumping happily next to a notebook with a checkmark",
+   "broll": "writing in notebook",
+   "segundos": 7
+  }
+ ],
+ "reto_de_hoy": "Elige uno de los cinco hábitos, hazlo ahora mismo (por ejemplo, tomar un vaso de agua o respirar 4-6 tres veces), anótalo en tu cuaderno y cuéntalo en comentarios.",
+ "ganchos_alternativos": [
+  "¿Cuántas semanas le quedan a tu año y cuántas veces le has dicho a tu cuerpo «luego»? Hay cinco hábitos que puedes empezar hoy. Sin miedo, con ventaja.",
+  "Todos hablan de las metas de enero, pero tu cuerpo se cansa en noviembre. Contradicción rara, ¿no? Estos cinco hábitos te ahorran ese golpe antes de que llegue diciembre.",
+  "El año pasado llegué a diciembre sin energía, dormido en el sofá y con la espalda hecha nudo. Este año lo hice distinto, con cinco hábitos simples. Te los cuento."
+ ],
+ "palabras": 168,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

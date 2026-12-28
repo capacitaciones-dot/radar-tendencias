@@ -1,0 +1,107 @@
+{
+ "titulo": "Esa inquietud no es tuya: es una herida sin atender",
+ "titulos_alternativos": [
+  "Cuando dejas de huir de tu herida, vuelve tu calma",
+  "Tu paz no se perdió: está esperando que la mires"
+ ],
+ "descripcion": "Esa inquietud que sientes sin razón puede tener un origen: heridas emocionales que nunca miraste. Hablamos de amor propio, relaciones y paz interior, sin recetas mágicas. Y si lo necesitas, acompañarte de un profesional también es un acto de amor. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#amorpropio",
+  "#sanacionemocional",
+  "#pazinterior",
+  "#bienestaremocional",
+  "#relaciones",
+  "#cafeconproposito",
+  "#germancho"
+ ],
+ "miniatura": {
+  "texto": "Mira tu herida",
+  "emocion": "tristeza",
+  "objeto": "taza de café con grieta",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Tienes todo en orden y aun así no estás en paz. Eso tiene una explicación, y no es que seas ingrato.",
+   "emocion": "tristeza",
+   "objeto": "taza de café con una grieta",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon character lying down next to a cracked coffee cup, soft warm light",
+   "broll": "pensive woman window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "A veces la inquietud viene de una herida vieja que nunca miraste. Se queda ahí, callada, y desde ahí manda sin avisar.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno cerrado",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching beside a closed notebook, dim warm background",
+   "broll": "closed notebook table",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "¿Cómo la reconoces? Reaccionas más fuerte de lo que pasó, repites el mismo tipo de pareja, o te cuesta quedarte contigo en silencio.",
+   "emocion": "sorpresa",
+   "objeto": "letrero con tres señales",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign with three simple icons, warm tones",
+   "broll": "couple argument silhouette",
+   "segundos": 10
+  },
+  {
+   "n": 4,
+   "texto": "Casi siempre nace de algo pequeño y antiguo: una falta de cariño, una pérdida, un «no eres suficiente» que nadie dijo, pero tú entendiste.",
+   "emocion": "tristeza",
+   "objeto": "escalera hacia atrás",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character sitting on a staircase looking down at old steps, amber light",
+   "broll": "child alone playground",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Y esa herida se mete en tus vínculos. Esperas que tu pareja la tape, pero una persona no es una curita. Tu pareja es un espejo, no una solución.",
+   "emocion": "sorpresa",
+   "objeto": "espejo con dos tazas",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a mirror reflecting two coffee cups, warm palette",
+   "broll": "couple holding hands",
+   "segundos": 11
+  },
+  {
+   "n": 6,
+   "texto": "El camino empieza por no abandonarte: respira, nombra lo que sientes, escríbelo. Y si pesa demasiado, busca a un profesional. Pedir ayuda también es quererte.",
+   "emocion": "alegria",
+   "objeto": "cuaderno abierto y pluma",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character on a stool with cups, writing in an open notebook, cozy light",
+   "broll": "writing journal coffee",
+   "segundos": 12
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: cuatro minutos. Escribe «hoy me duele…» y termina la frase sin juzgarte. Luego cuéntame en comentarios. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno con una frase escrita",
+   "pose": "saludando",
+   "prompt_visual": "cartoon character waving beside a notebook with a handwritten line, hopeful warm light",
+   "broll": "hands writing notebook",
+   "segundos": 11
+  }
+ ],
+ "reto_de_hoy": "Durante 4 minutos, escribe en un cuaderno «hoy me duele…» y termina la frase sin juzgarte ni corregirte.",
+ "ganchos_alternativos": [
+  "¿Y si tu inquietud de siempre no fuera un defecto tuyo, sino una herida vieja pidiéndote que la mires?",
+  "Mientras más corres para no sentir, más fuerte te alcanza. Esa paz que perdiste no se fue: la dejaste esperando.",
+  "Yo también viví años con la sensación de que algo me faltaba, hasta que entendí que lo que me faltaba era mirarme a mí."
+ ],
+ "palabras": 168,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

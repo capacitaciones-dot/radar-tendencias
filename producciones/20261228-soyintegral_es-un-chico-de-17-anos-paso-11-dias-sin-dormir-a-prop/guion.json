@@ -1,0 +1,99 @@
+{
+ "titulo": "Un chico de 17 años pasó 11 días sin dormir a propósito",
+ "titulos_alternativos": [
+  "Un estudiante dejó de dormir 11 días y los científicos miraban",
+  "Un adolescente desafió al sueño 264 horas por la ciencia"
+ ],
+ "descripcion": "En diciembre de 1963, Randy Gardner, de 17 años, decidió pasar una feria de ciencias sin dormir. Un investigador de Stanford se sumó a mirar y muchos esperaban lo peor. Lo que pasó después sorprendió a casi todos.\nFuente: William Dement, The Promise of Sleep (1999); Stanford Medicine.\n¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo.",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#salud",
+  "#sueño",
+  "#bienestar",
+  "#habitos"
+ ],
+ "miniatura": {
+  "texto": "11 DÍAS SIN DORMIR",
+  "emocion": "sorpresa",
+  "objeto": "reloj despertador y taza de café",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Un chico de 17 años pasó once días sin dormir. Y los científicos miraban.",
+   "emocion": "sorpresa",
+   "objeto": "reloj despertador",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise next to a huge alarm clock, warm coffee shop colors",
+   "broll": "alarm clock night",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que entre diciembre de 1963 y enero de 1964, en San Diego, California, un estudiante llamado Randy Gardner tuvo una idea para su feria de ciencias: quedarse despierto. No una noche. Todas las que aguantara.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a notebook with a calendar, 1960s teenager silhouette in background",
+   "broll": "1960s San Diego teenager",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Sus amigos Bruce McAllister y Joe Marciano se turnaron para mantenerlo despierto. Y pronto se sumó alguien más: William Dement, un investigador del sueño de Stanford, que quiso verlo de cerca.",
+   "emocion": "expectativa",
+   "objeto": "taza de café",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with open arms between two friends and a scientist with a clipboard, vintage lab feel",
+   "broll": "1960s sleep laboratory",
+   "segundos": 15
+  },
+  {
+   "n": 4,
+   "texto": "Pasaron los días y la cosa se puso difícil. A Randy le fallaba la memoria, no se concentraba, el humor se le torcía. Mucha gente esperaba un colapso mental serio. Y él seguía despierto, día tras día.",
+   "emocion": "tension",
+   "objeto": "reloj despertador",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon barista looking worried at a tired teenager with heavy eyes, dim room, clock ticking",
+   "broll": "sleepless night bed",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Llegó a 264 horas. Unos once días. Y cuando por fin se acostó, no hubo drama de película: durmió unas 14 horas con 40 minutos y volvió a un ritmo normal. No tuvo que devolver cada hora perdida.",
+   "emocion": "sorpresa",
+   "objeto": "cama",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon barista lying peacefully in bed with a cozy blanket, soft morning light, relieved mood",
+   "broll": "person sleeping peacefully",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Eso sí: Dement no recomendó repetirlo. Tu sueño no es una deuda que se paga hora por hora, pero tampoco es un reto para ponerte a prueba. Si duermes mal seguido, habla con un profesional. ¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign with a question mark, warm cup of coffee beside, cozy evening mood",
+   "broll": "cup of coffee evening",
+   "segundos": 14
+  }
+ ],
+ "pregunta_final": "¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "reto_de_hoy": "¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "ganchos_alternativos": [
+  "En 1963, un estudiante de 17 años decidió no dormir. Once días después, nadie estaba preparado para lo que pasó.",
+  "Pasó 264 horas despierto por una feria de ciencias. Y los expertos esperaban que perdiera la cabeza.",
+  "Todos esperaban que se volviera loco después de once días sin dormir. Esto fue lo que pasó."
+ ],
+ "palabras": 209,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-unestudiantepaso11diassi",
+ "visual": "broll"
+}
