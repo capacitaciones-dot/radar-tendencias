@@ -1,0 +1,118 @@
+{
+ "titulo": "Cuando sanas por dentro, la paz vuelve a ti",
+ "titulos_alternativos": [
+  "Si te sientes sin paz, mira hacia adentro",
+  "Cuando dejas de huir de ti, el amor se calma"
+ ],
+ "descripcion": "Si estás inquieta o cansada en tus vínculos sin saber por qué, quizá hay una herida emocional pidiendo atención. Germancho te cuenta cómo empezar a sanar por dentro, recuperar la paz interior y volver a ti, con amor propio y sin recetas mágicas. Hoy tienes un reto de menos de 5 minutos. Haz el reto y cuéntalo en comentarios. Si una herida pesa mucho, acompañarte de un profesional también es un acto de amor.",
+ "hashtags": [
+  "#amorpropio",
+  "#pazinterior",
+  "#sanacionemocional",
+  "#heridasemocionales",
+  "#bienestaremocional",
+  "#relaciones",
+  "#germancho",
+  "#retodehoy"
+ ],
+ "miniatura": {
+  "texto": "RECUPERA TU PAZ",
+  "emocion": "tristeza",
+  "objeto": "taza de café con un corazón de vapor",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "¿Sabes por qué no tienes paz aunque todo parezca estar bien? Porque lo que te inquieta no está afuera, está en una herida que nunca terminó de cerrar.",
+   "emocion": "tristeza",
+   "objeto": "taza humeante",
+   "pose": "triste_acostado",
+   "prompt_visual": "tired cartoon barista lying down next to a steaming cup, soft warm light",
+   "broll": "woman sitting alone window",
+   "segundos": 8
+  },
+  {
+   "n": 2,
+   "texto": "Esa inquietud suave, ese cansancio sin motivo, no es debilidad. Es tu cuerpo avisándote que algo del pasado sigue pidiendo atención.",
+   "emocion": "tristeza",
+   "objeto": "corazón con una grieta",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a cracked heart, warm beige background",
+   "broll": "woman hand on chest",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Lo notas cuando reaccionas con mucha fuerza a algo pequeño. O cuando repites el mismo tipo de historia en pareja. O cuando sientes miedo de que te dejen.",
+   "emocion": "miedo",
+   "objeto": "cuaderno abierto",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching over an open notebook with repeating spiral patterns",
+   "broll": "couple arguing silhouette",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Y escucha esto: no es tu culpa. Esas heridas se formaron en vínculos que te enseñaron cómo querer. Pero hoy, sanar sí es tu decisión.",
+   "emocion": "alegria",
+   "objeto": "taza compartida",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with open arms offering a warm cup, gentle glow",
+   "broll": "mother hugging child",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Si no la atiendes, la herida habla por ti: te hace dudar de ti, apretar a quien amas o alejarte de quien te quiere bien.",
+   "emocion": "miedo",
+   "objeto": "escalera que baja",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character stepping down a dim staircase toward shadow, muted tones",
+   "broll": "empty chair table two",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Pero hay buenas noticias. Respirar despacio, escribir lo que sientes sin juzgarte y poner un límite amable ya son formas de curar por dentro. No hace falta hacerlo todo hoy.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "cambio",
+   "prompt_visual": "cartoon character transforming from tense to relaxed holding a pencil and notebook",
+   "broll": "person breathing deeply sunrise",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "Y cuando empiezas, la paz no llega como un trueno. Llega como un café tibio por la mañana: te sientas contigo, y por fin no te abandonas.",
+   "emocion": "alegria",
+   "objeto": "taza sobre la mesa al amanecer",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista seated calmly at a stool with cups, sunrise light through window",
+   "broll": "morning coffee window light",
+   "segundos": 9
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: pon la mano en tu pecho, respira tres veces y escribe en una línea qué herida quieres empezar a cuidar. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "mano sobre el corazón",
+   "pose": "saludando",
+   "prompt_visual": "cartoon barista waving with one hand on heart, warm pink and gold tones",
+   "broll": "hand on heart journaling",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Pon la mano en tu pecho, respira tres veces despacio y escribe en una sola línea qué herida quieres empezar a cuidar; luego cuéntala en comentarios.",
+ "ganchos_alternativos": [
+  "¿Y si lo que llamas cansancio en tu relación no es falta de amor, sino una herida vieja pidiendo que la mires? Esa inquietud sin motivo tiene origen, y se puede soltar.",
+  "Dices que quieres paz, pero sigues buscándola en otra persona. La contradicción es esta: la calma que persigues afuera solo se reconquista sanando por dentro.",
+  "Hace un tiempo me di cuenta de que reaccionaba enorme ante cosas pequeñas con mi pareja. No era la pareja: era una herida vieja. Y esto fue lo que empecé a hacer."
+ ],
+ "palabras": 212,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

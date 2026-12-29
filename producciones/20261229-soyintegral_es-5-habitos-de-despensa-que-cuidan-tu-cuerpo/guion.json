@@ -1,0 +1,118 @@
+{
+ "titulo": "5 hábitos de despensa que cuidan tu cuerpo",
+ "titulos_alternativos": [
+  "Tu cuerpo come lo que compras hoy",
+  "5 cosas en tu cocina que tu cuerpo agradece"
+ ],
+ "descripcion": "Antes de llenar el carrito, revisa qué tiene tu despensa. 5 ideas simples sobre alimentación, hábitos y bienestar para cuidar tu cuerpo, tu sueño y tu energía en el trabajo. Esto no reemplaza al médico. Haz el reto de hoy y cuéntame en comentarios.",
+ "hashtags": [
+  "#salud",
+  "#habitos",
+  "#despensa",
+  "#bienestar",
+  "#alimentacion",
+  "#sueño",
+  "#energia",
+  "#SoyIntegral"
+ ],
+ "miniatura": {
+  "texto": "TU DESPENSA HABLA",
+  "emocion": "sorpresa",
+  "objeto": "alacena abierta con latas, frutas y una taza de café",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Tu despensa ya decidió cómo te vas a sentir esta semana. Y ni te avisó.",
+   "emocion": "sorpresa",
+   "objeto": "alacena abierta",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character jumping in surprise next to an open kitchen pantry",
+   "broll": "open kitchen pantry",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Lo que compras hoy es lo que comerás cuando llegues cansado. Por eso conviene prepararse, no con miedo, sino con calma.",
+   "emocion": "alegria",
+   "objeto": "carrito de súper",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character with open arms beside a shopping cart",
+   "broll": "supermarket shopping cart",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Uno: ten una base de granos y legumbres, como frijol, lentejas o avena. Rinden, llenan y te sacan de apuros.",
+   "emocion": "alegria",
+   "objeto": "frasco de frijoles",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at jars of beans and oats on a shelf",
+   "broll": "beans oats jars",
+   "segundos": 10
+  },
+  {
+   "n": 4,
+   "texto": "Dos: guarda fruta y verdura que aguante, como manzana, zanahoria o plátano. Lo rápido y fresco gana cuando hay prisa.",
+   "emocion": "alegria",
+   "objeto": "frutero",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character sitting by a bowl of fruit and carrots",
+   "broll": "fresh fruit vegetables",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Tres: ten a la mano un agua que sí tomes. Muchas veces el cansancio de la tarde es solo sed disfrazada.",
+   "emocion": "sorpresa",
+   "objeto": "jarra de agua",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign next to a water jug and glass",
+   "broll": "pouring glass water",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Cuatro: sé amable con tu sueño. Menos cafeína tarde y una cena ligera te ayudan a dormir mejor. Si el insomnio persiste, consulta a un profesional.",
+   "emocion": "tristeza",
+   "objeto": "taza de té y cama",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon character lying tired on a bed beside a cup of tea",
+   "broll": "person sleeping bed",
+   "segundos": 11
+  },
+  {
+   "n": 7,
+   "texto": "Tu cuerpo, tu mente y tu trabajo son un solo equipo. Si uno falla, los otros lo sienten.",
+   "emocion": "alegria",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a small stair with a coffee cup",
+   "broll": "office worker stretching",
+   "segundos": 6
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: abre tu alacena y saca un producto que no te hace bien. Cambia uno por uno que sí. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y taza",
+   "pose": "saludando",
+   "prompt_visual": "cartoon character waving with a notebook and a coffee cup",
+   "broll": "hand writing notebook",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Abre tu alacena, saca un producto que no te hace bien y cámbialo por uno que sí (menos de 5 minutos).",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que miraste tu despensa de verdad? Ahí está escrito cómo te vas a sentir esta semana.",
+  "Dicen que somos lo que comemos, pero casi nadie revisa lo que guarda. Tu despensa está contando tu semana antes de que empiece.",
+  "Un día abrí mi alacena buscando café y encontré mi semana entera: puro apuro, nada que me cuidara. Eso cambió cómo compro."
+ ],
+ "palabras": 167,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
