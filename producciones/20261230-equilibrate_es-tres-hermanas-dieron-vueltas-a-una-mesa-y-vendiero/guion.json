@@ -1,0 +1,110 @@
+{
+ "titulo": "Tres hermanas dieron vueltas a una mesa y vendieron dos copias",
+ "titulos_alternativos": [
+  "Tres hermanas caminaban sin parar y su libro vendió dos copias",
+  "Escribían girando en torno a una mesa… y nadie las leyó"
+ ],
+ "descripcion": "Cuentan que tres hermanas daban vueltas a una mesa cada noche, hablando de sus historias. Pagaron su primer libro de su bolsillo y vendió dos ejemplares. Fuente: Elizabeth Gaskell, The Life of Charlotte Brontë (1857) y Charlotte Brontë, Biographical Notice (1850). ¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#amor",
+  "#hermanas",
+  "#vinculos",
+  "#brontë",
+  "#equilibrate"
+ ],
+ "miniatura": {
+  "texto": "DOS COPIAS",
+  "emocion": "sorpresa",
+  "objeto": "mesa de comedor antigua con tres velas",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Cuentan que tres hermanas daban vueltas a una mesa cada noche, hablando de sus historias.",
+   "emocion": "intriga",
+   "objeto": "mesa de comedor",
+   "pose": "saludando",
+   "prompt_visual": "Germancho smiling beside an old wooden dining table at night, warm candlelight, cozy illustrated style",
+   "broll": "old wooden dining table",
+   "segundos": 4
+  },
+  {
+   "n": 2,
+   "texto": "Eran Charlotte, Emily y Anne Brontë. Vivían en la casa parroquial de Haworth, en Yorkshire. Y cuando caía la noche, caminaban alrededor de esa mesa mientras conversaban. Así lo cuenta Elizabeth Gaskell en su biografía de Charlotte.",
+   "emocion": "calidez",
+   "objeto": "casa parroquial entre los páramos",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "Germancho with open arms in front of a stone parsonage on windswept Yorkshire moors, soft dusk light",
+   "broll": "Yorkshire moors",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Pasaban las noches así: una frase, una vuelta, otra idea. No había público, ni aplausos. Solo tres hermanas y un círculo de pasos sobre el piso de madera.",
+   "emocion": "ternura",
+   "objeto": "escritorio con vela",
+   "pose": "butaco_tazas",
+   "prompt_visual": "Germancho sitting on a stool with coffee cups, three silhouettes pacing around a table in candlelight",
+   "broll": "candlelit writing desk",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "En 1846 juntaron su dinero y pagaron de su bolsillo un libro de poemas. Lo firmaron como Currer, Ellis y Acton Bell, nombres que sonaban a hombre. Y esperaron.",
+   "emocion": "expectativa",
+   "objeto": "libro de poemas",
+   "pose": "letrero",
+   "prompt_visual": "Germancho holding a sign with the names Currer, Ellis and Acton Bell, vintage book on the table",
+   "broll": "vintage book printing",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Esperaron. Y esperaron un poco más. Años después, Charlotte recordó el resultado: el libro vendió solo dos ejemplares. Dos. Uno podría pensar que ahí se acababa la historia.",
+   "emocion": "tristeza",
+   "objeto": "libro cerrado sobre la mesa",
+   "pose": "triste_acostado",
+   "prompt_visual": "Germancho lying down sadly next to a closed book on a wooden table, muted blue tones",
+   "broll": "closed antique book",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Pero al año siguiente, en 1847, salieron Jane Eyre, Cumbres borrascosas y Agnes Grey. Casi dos siglos después, todavía se leen. Aquel libro de dos copias fue el paso previo.",
+   "emocion": "sorpresa",
+   "objeto": "tres novelas apiladas",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "Germancho jumping in surprise beside three stacked classic novels, warm golden light",
+   "broll": "stack of classic novels",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "A veces lo que sostiene no es el aplauso, sino quien camina contigo alrededor de la mesa. Los vínculos que te acompañan cuando nadie mira valen más de lo que parece. Entonces dime: ¿seguirías creando con dos lectores o esperarías a tener aplausos? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café humeante",
+   "pose": "senalando",
+   "prompt_visual": "Germancho pointing at the viewer holding a steaming coffee cup, warm kitchen background",
+   "broll": "steaming coffee cup",
+   "segundos": 13
+  }
+ ],
+ "pregunta_final": "¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "reto_de_hoy": "¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "ganchos_alternativos": [
+  "Cuentan que su primer libro vendió dos copias, y aun así siguieron escribiendo.",
+  "Tres hermanas caminaban en círculos cada noche, y de ahí salieron tres novelas.",
+  "Pagaron de su bolsillo un libro que casi nadie compró, y fue lo mejor que les pasó."
+ ],
+ "palabras": 217,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "amor-escribianalrededordeunam",
+ "visual": "broll"
+}

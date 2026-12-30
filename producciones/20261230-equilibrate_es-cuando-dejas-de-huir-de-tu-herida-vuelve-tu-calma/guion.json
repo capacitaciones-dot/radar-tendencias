@@ -1,0 +1,108 @@
+{
+ "titulo": "Cuando dejas de huir de tu herida, vuelve tu calma",
+ "titulos_alternativos": [
+  "Sanar no es olvidar: es volver a ti",
+  "La herida que callas también habla en tu pareja"
+ ],
+ "descripcion": "Las heridas emocionales del pasado se cuelan en tus vínculos de pareja, en tu familia y en cómo te tratas a ti. Germancho te cuenta cómo reconocerlas, entenderlas sin culparte y empezar a volver a ti con un paso pequeño. No sustituye la ayuda de un profesional. Hoy te dejo un reto de menos de cinco minutos: haz el reto y cuéntame en comentarios.",
+ "hashtags": [
+  "#sanacionemocional",
+  "#amorpropio",
+  "#heridasemocionales",
+  "#pareja",
+  "#pazinterior",
+  "#bienestaremocional",
+  "#cafeconproposito",
+  "#equilibrate"
+ ],
+ "miniatura": {
+  "texto": "Tu herida habla",
+  "emocion": "tristeza",
+  "objeto": "taza con una grieta",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Dices que ya lo superaste, pero tu cuerpo se tensa cada vez que alguien tarda en responderte. Eso no es drama: es una herida hablando.",
+   "emocion": "tristeza",
+   "objeto": "taza con una grieta",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon barista lying down beside a cracked coffee cup, soft warm light",
+   "broll": "person staring phone",
+   "segundos": 8
+  },
+  {
+   "n": 2,
+   "texto": "Una herida emocional es algo que dolió y nunca terminó de cerrar. Y mientras está abierta, tu pareja, tu familia y hasta tú pagan los platos rotos.",
+   "emocion": "tristeza",
+   "objeto": "venda sobre un corazón",
+   "pose": "senalando",
+   "prompt_visual": "cartoon heart with a bandage, barista pointing at it, warm beige background",
+   "broll": "couple silent dinner",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Primero, reconócela. ¿Te enojas desproporcionado? ¿Repites el mismo tipo de pareja? ¿Te da miedo que se vayan? Esas son señales, no defectos.",
+   "emocion": "sorpresa",
+   "objeto": "lista con tres casillas",
+   "pose": "letrero",
+   "prompt_visual": "barista holding a sign with three checkboxes, simple clean background",
+   "broll": "woman thinking window",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Segundo, entiéndela. Aquello que viviste explica tu reacción de hoy, pero no te define. Comprender no es excusarte: es dejar de castigarte.",
+   "emocion": "alegria",
+   "objeto": "cuaderno abierto",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "barista with open arms next to an open notebook, gentle warm glow",
+   "broll": "writing in journal",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Y aquí viene lo bonito: la pareja no es la curita de tu herida, es un espejo. Cuando empiezas por no abandonarte, el vínculo cambia solo.",
+   "emocion": "alegria",
+   "objeto": "espejo con dos tazas",
+   "pose": "cambio",
+   "prompt_visual": "cartoon mirror reflecting two coffee cups, barista smiling beside it",
+   "broll": "couple holding hands",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Sanar se parece a subir una escalera: un escalón pequeño por día. Respirar antes de reaccionar. Hablarte con más amabilidad. Pedir ayuda profesional si pesa mucho.",
+   "emocion": "alegria",
+   "objeto": "escalera pequeña",
+   "pose": "escalera",
+   "prompt_visual": "barista climbing a short staircase toward a glowing cup, hopeful mood",
+   "broll": "person deep breath sunrise",
+   "segundos": 10
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: toma tu cuaderno y escribe esta frase completa: «Esto me dolió y todavía lo cargo». Solo una línea, tres minutos, sin juzgarte. Cuéntame en comentarios cómo te fue. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y taza",
+   "pose": "saludando",
+   "prompt_visual": "barista waving with a notebook and a steaming cup, warm friendly scene",
+   "broll": "hands writing notebook coffee",
+   "segundos": 12
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno, en una sola línea, la frase «Esto me dolió y todavía lo cargo», sin juzgarte, durante tres minutos.",
+ "ganchos_alternativos": [
+  "¿Y si no peleas con tu pareja por lo que dijo, sino por algo que te dolió hace años? Esa herida lleva tiempo hablando por ti.",
+  "Dato que incomoda: casi nunca discutimos por lo de hoy. Reaccionamos a una herida de ayer, y por eso la calma se siente tan lejos.",
+  "Hace un tiempo yo también decía que ya lo había superado, hasta que una simple demora en un mensaje me quitó la paz. Ahí entendí que estaba herido."
+ ],
+ "palabras": 184,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

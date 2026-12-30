@@ -1,0 +1,34 @@
+{
+ "fuente": {
+  "tema": "6 remedios, 12 marineros… y la Armada tardó casi 50 años",
+  "historia_id": "salud-6remedios12marinerosylaa",
+  "fuente_historia": "James Lind, A Treatise of the Scurvy (1753); Wikipedia: «James Lind»; Royal College of Physicians of Edinburgh"
+ },
+ "historia": {
+  "titulo": "6 remedios, 12 marineros… y la Armada tardó casi 50 años",
+  "hecho": "En 1747, a bordo del barco británico HMS Salisbury, el cirujano escocés James Lind tenía a bordo marineros con escorbuto, una enfermedad que mataba a miles en alta mar. En vez de adivinar, eligió a doce hombres con síntomas parecidos y los repartió en seis parejas. Cada pareja recibió algo distinto: sidra, vinagre, agua de mar, un elixir ácido, una pasta de especias y, la última, dos naranjas y un limón al día. En pocos días, los dos marineros que comieron cítricos mejoraron de forma notable, y uno de ellos pudo volver al servicio. Lind publicó el resultado en 1753, pero la Armada británica no incluyó el jugo de limón en las raciones hasta 1795.",
+  "giro": "La respuesta estaba clara en un solo experimento de doce hombres, y aun así tardaron casi medio siglo en aplicarla.",
+  "fuente": "James Lind, A Treatise of the Scurvy (1753); Wikipedia: «James Lind»; Royal College of Physicians of Edinburgh",
+  "certeza": "alta",
+  "conexion_eje": "A veces lo que tu cuerpo necesita está en la mesa de siempre, y lo difícil es creerle a lo sencillo.",
+  "gancho": "Doce marineros enfermos, una mesa de barco y seis remedios distintos.",
+  "pregunta_binaria": "¿Tú habrías probado la naranja o te habrías quedado con la sidra?",
+  "broll": [
+   "old sailing ship deck",
+   "oranges and lemons",
+   "ship galley kitchen"
+  ],
+  "id": "salud-6remedios12marinerosylaa",
+  "eje": "salud",
+  "usada": false,
+  "creada": "2026-11-12"
+ },
+ "adn": {
+  "tema_central": "En 1747, a bordo del barco británico HMS Salisbury, el cirujano escocés James Lind tenía a bordo marineros con escorbuto, una enfermedad que mataba a miles en alta mar. En vez de adivinar, eligió a doce hombres con síntomas parecidos y los repartió en seis parejas. Cada pareja recibió algo distinto: sidra, vinagre, agua de mar, un elixir ácido, una pasta de especias y, la última, dos naranjas y un limón al día. En pocos días, los dos marineros que comieron cítricos mejoraron de forma notable, y uno de ellos pudo volver al servicio. Lind publicó el resultado en 1753, pero la Armada británica no incluyó el jugo de limón en las raciones hasta 1795.",
+  "tipo_de_gancho": "historia",
+  "gancho_primeros_segundos": "Doce marineros enfermos, una mesa de barco y seis remedios distintos.",
+  "emocion_dominante": "sorpresa",
+  "formula_del_titulo": "[figura] + [acción extrema] + a + [persona] + [acción cotidiana]… + giro",
+  "por_que_funciona": "historia real con giro y pregunta binaria"
+ }
+}

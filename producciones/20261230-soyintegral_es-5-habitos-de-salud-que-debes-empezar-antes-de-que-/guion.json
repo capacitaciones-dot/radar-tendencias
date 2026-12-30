@@ -1,0 +1,108 @@
+{
+ "titulo": "5 hábitos de salud que DEBES empezar antes de que termine el año",
+ "titulos_alternativos": [
+  "5 hábitos para tu cuerpo antes de diciembre (y no arrastrar el cansancio)",
+  "Antes de que acabe el año: 5 hábitos que tu cuerpo te pide"
+ ],
+ "descripcion": "Se acaba el año y tu cuerpo lo sabe. Germancho te comparte 5 hábitos simples de sueño, estrés y bienestar laboral para llegar a diciembre con energía. Cuerpo, mente y trabajo son un solo sistema. Si tienes síntomas, consulta a un profesional. Haz el reto de hoy y cuéntame cómo te fue.",
+ "hashtags": [
+  "#salud",
+  "#habitos",
+  "#bienestar",
+  "#sueño",
+  "#estres",
+  "#bienestarlaboral",
+  "#SoyIntegral",
+  "#CafeConProposito"
+ ],
+ "miniatura": {
+  "texto": "ANTES DE DICIEMBRE",
+  "emocion": "sorpresa",
+  "objeto": "taza de café con calendario",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "El año se acaba y tu cuerpo ya está pidiendo tregua. No es para que te asustes, es para que te adelantes. Te doy 5 hábitos, rápidos.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con las últimas hojas",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a calendar with few pages left, warm coffee tones",
+   "broll": "calendar pages end of year",
+   "segundos": 9
+  },
+  {
+   "n": 2,
+   "texto": "Uno: una hora fija para dormir. Tu cuerpo ama la rutina más que la promesa de «mañana me acuesto temprano».",
+   "emocion": "alegria",
+   "objeto": "reloj despertador",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character beside a bedside alarm clock at night, calm mood",
+   "broll": "bedroom night alarm clock",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Dos: un vaso de agua antes del primer café. Sí, el barista te lo dice: primero hidrata, luego disfruta.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua junto a una taza",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character holding a glass of water next to a coffee cup, kitchen morning",
+   "broll": "glass of water morning",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Tres: levántate cada hora de trabajo. Dos minutos de pie, estira la espalda. Tu silla no es tu casa.",
+   "emocion": "aburrido",
+   "objeto": "silla de oficina",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon character slumped on an office chair then stretching up, desk scene",
+   "broll": "office worker stretching desk",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Cuatro: tres respiraciones lentas antes de contestar ese mensaje que te sube la presión. Cinco: apaga pantallas una hora antes de dormir.",
+   "emocion": "miedo",
+   "objeto": "teléfono con pantalla apagada",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character taking a deep breath holding a phone turned off, soft light",
+   "broll": "deep breathing calm phone",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Nada de esto es mágico ni reemplaza al médico. Si algo te duele o no se te quita, consulta a un profesional. Esto solo te prepara el terreno.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno con una lista",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign next to a notebook with checklist, gentle tone",
+   "broll": "doctor consultation notebook",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: elige UNO de los cinco y hazlo ya. Pon la alarma de tu hora de dormir o sírvete un vaso de agua. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y taza de café",
+   "pose": "saludando",
+   "prompt_visual": "cartoon character waving beside notebook and coffee cup, cheerful finish",
+   "broll": "writing notebook coffee",
+   "segundos": 10
+  }
+ ],
+ "reto_de_hoy": "Elige uno de los 5 hábitos y hazlo ahora mismo: programa la alarma de tu hora de dormir o sírvete un vaso de agua. Luego cuéntame en comentarios cuál elegiste.",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que le preguntaste a tu cuerpo cómo viene llegando a diciembre? Hoy te doy 5 hábitos para que le respondas rápido.",
+  "Tu cuerpo no necesita un cambio de vida en enero, necesita cinco pequeños hábitos hoy. Ese es el truco que casi nadie hace: empezar antes de que termine el año.",
+  "El año pasado llegué a diciembre sin energía y dije «en enero me cuido». Pasó el año y seguía igual. Este año empiezo hoy, y te doy 5 hábitos para hacerlo conmigo."
+ ],
+ "palabras": 165,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
