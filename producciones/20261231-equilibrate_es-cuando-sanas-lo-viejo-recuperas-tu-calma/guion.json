@@ -1,0 +1,108 @@
+{
+ "titulo": "Cuando sanas lo viejo, recuperas tu calma",
+ "titulos_alternativos": [
+  "Tu paz no se fue: la dejaste en una herida",
+  "Sanar no es olvidar: es volver a ti"
+ ],
+ "descripcion": "Esa intranquilidad que no sabes explicar puede venir de una herida vieja. En este short, Germancho te muestra cómo empezar a sanar, tratarte con cariño y volver a ti antes de buscar en otros lo que solo tú puedes darte. Amor propio, paz interior y relaciones más sanas empiezan con un paso pequeño. Si lo sientes muy pesado, buscar apoyo profesional también es amor propio. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#amorpropio",
+  "#sanacionemocional",
+  "#pazinterior",
+  "#bienestaremocional",
+  "#heridasemocionales",
+  "#cafeconproposito",
+  "#germancho",
+  "#equilibrate"
+ ],
+ "miniatura": {
+  "texto": "Recupera tu paz",
+  "emocion": "tristeza",
+  "objeto": "taza de café con una grieta",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Hay una intranquilidad en ti que no es de hoy. Es vieja, y te la sigues sirviendo todos los días.",
+   "emocion": "tristeza",
+   "objeto": "taza agrietada",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon man lying sad next to a cracked coffee cup, soft light",
+   "broll": "person sitting alone window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Tranquilo, no estás roto. Solo cargas una herida que nadie te enseñó a mirar. Pasa en la infancia, en un vínculo, en una pérdida.",
+   "emocion": "tristeza",
+   "objeto": "mochila pesada",
+   "pose": "agachado",
+   "prompt_visual": "cartoon man crouching carrying a heavy backpack, warm tones",
+   "broll": "heavy backpack walking",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Y la herida se nota. En la pareja que te asfixia, en el silencio que te duele, en esa alarma que se enciende sin razón.",
+   "emocion": "miedo",
+   "objeto": "corazón con curita",
+   "pose": "senalando",
+   "prompt_visual": "cartoon man pointing at a bandaged heart drawn on a board",
+   "broll": "couple silence sofa",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Primer paso: ponle nombre. Pregúntate desde cuándo te duele esto y en qué momentos se repite. Mirar un patrón no es culparte, es entenderte.",
+   "emocion": "sorpresa",
+   "objeto": "cuaderno abierto",
+   "pose": "letrero",
+   "prompt_visual": "cartoon man holding a sign with a notebook icon, curious face",
+   "broll": "writing in notebook",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Segundo paso: háblate como le hablarías a alguien que quieres. Con paciencia, sin prisa. Sanar es gradual, como subir una escalera, un escalón a la vez.",
+   "emocion": "alegria",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon man climbing a small staircase, hopeful warm light",
+   "broll": "climbing stairs sunrise",
+   "segundos": 11
+  },
+  {
+   "n": 6,
+   "texto": "Y si pesa demasiado, pedir ayuda profesional no es rendirte. Es cuidarte con las mejores manos.",
+   "emocion": "alegria",
+   "objeto": "mano tendida",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon man with open arms, a hand reaching toward him, soft glow",
+   "broll": "therapy session hands",
+   "segundos": 8
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: en tu cuaderno escribe una frase que empiece con «Esto me dolió, y hoy me lo reconozco». Tres minutos. Sin juzgarte. Cuéntame en comentarios cómo te sentiste. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y taza de café",
+   "pose": "saludando",
+   "prompt_visual": "cartoon man waving next to a notebook and a steaming coffee cup",
+   "broll": "coffee cup notebook morning",
+   "segundos": 11
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno, durante tres minutos, una frase que empiece con «Esto me dolió, y hoy me lo reconozco», sin juzgarte, y compártela en comentarios si quieres.",
+ "ganchos_alternativos": [
+  "¿Y si la paz que perdiste no se fue a ningún lado, sino que se quedó atrapada en una herida vieja que nunca miraste?",
+  "Dicen que el tiempo lo cura todo, pero hay dolores que el tiempo no toca: esos esperan a que tú los mires de frente.",
+  "Yo creía que mi inquietud era del trabajo. Pero era una herida de hace años pidiéndome atención. Quizá a ti también te pase."
+ ],
+ "palabras": 170,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

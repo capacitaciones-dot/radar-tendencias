@@ -1,0 +1,117 @@
+{
+ "titulo": "5 hábitos de sueño que haces mal antes de dormir",
+ "titulos_alternativos": [
+  "5 cosas que haces antes de dormir (y te roban energía)",
+  "Antes de que termine tu noche: 5 hábitos que arreglar"
+ ],
+ "descripcion": "Cinco hábitos sencillos antes de dormir para descansar mejor, bajar el estrés y rendir más en el trabajo. Sueño, salud y bienestar laboral en menos de un minuto. Si tienes síntomas persistentes, consulta a un profesional. Haz el reto de hoy y cuéntame cómo te fue.",
+ "hashtags": [
+  "#sueño",
+  "#salud",
+  "#bienestar",
+  "#hábitos",
+  "#estrés",
+  "#descanso",
+  "#CaféConPropósito"
+ ],
+ "miniatura": {
+  "texto": "5 ERRORES AL DORMIR",
+  "emocion": "sorpresa",
+  "objeto": "taza de café con reloj nocturno",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Esta noche vas a repetir cinco hábitos que te roban el descanso, y ni te das cuenta. Quédate: son fáciles de cambiar.",
+   "emocion": "sorpresa",
+   "objeto": "reloj de noche",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "wide-eyed cartoon barista pointing at a glowing midnight clock",
+   "broll": "tired person midnight",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Uno: el celular en la cama. La luz de la pantalla le dice a tu cerebro que aún es de día. Déjalo cargando lejos de la almohada.",
+   "emocion": "ira",
+   "objeto": "celular",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a phone glowing on a pillow",
+   "broll": "phone in bed",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Dos: el café tarde. Si te afecta, corta la cafeína unas seis horas antes de dormir. Tu taza también necesita horario.",
+   "emocion": "alegria",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista on a stool surrounded by coffee cups with a clock",
+   "broll": "coffee cup evening",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Tres: cenar pesado y tarde. Tu cuerpo trabaja digiriendo en vez de descansando. Cena ligero y con tiempo.",
+   "emocion": "asco",
+   "objeto": "plato de comida",
+   "pose": "agachado",
+   "prompt_visual": "cartoon barista crouching beside a heavy plate of food at night",
+   "broll": "late night dinner",
+   "segundos": 7
+  },
+  {
+   "n": 5,
+   "texto": "Cuatro: llevarte el trabajo a la mente. Antes de acostarte, escribe en un cuaderno lo pendiente de mañana. Sácalo de la cabeza.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a notebook sign with a to-do list",
+   "broll": "writing in notebook",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "Cinco: horarios locos. Dormirte y despertarte a distinta hora desordena tu reloj interno. Busca una hora fija, aunque sea cercana.",
+   "emocion": "aburrido",
+   "objeto": "reloj despertador",
+   "pose": "aburrido",
+   "prompt_visual": "bored cartoon barista slumped next to an alarm clock",
+   "broll": "alarm clock morning",
+   "segundos": 8
+  },
+  {
+   "n": 7,
+   "texto": "No necesitas cambiarlo todo. Si el insomnio persiste o te sientes agotado siempre, consulta a un profesional de la salud.",
+   "emocion": "alegria",
+   "objeto": "escalera pequeña",
+   "pose": "escalera",
+   "prompt_visual": "cartoon barista climbing a small staircase toward a moon",
+   "broll": "doctor consultation calm",
+   "segundos": 6
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: deja el celular fuera de la cama y escribe tres pendientes de mañana en tu cuaderno. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y celular",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "happy cartoon barista with open arms next to a notebook and a phone on a shelf",
+   "broll": "person writing before bed",
+   "segundos": 7
+  }
+ ],
+ "reto_de_hoy": "Deja el celular cargando fuera de la cama y anota en un cuaderno tres pendientes de mañana antes de acostarte.",
+ "ganchos_alternativos": [
+  "¿Sabes por qué duermes ocho horas y despiertas cansado? Puede ser lo que haces justo antes de acostarte. Te cuento cinco hábitos que lo arruinan, y se arreglan fácil.",
+  "Dormir poco no siempre es el problema: a veces es cómo te acuestas. Hoy te muestro cinco costumbres de la noche que sabotean tu descanso, y cómo cambiarlas ya.",
+  "Yo creía que dormía mal por el trabajo, hasta que revisé mis noches. Eran cinco hábitos tontos. Quédate, que seguro haces al menos dos."
+ ],
+ "palabras": 174,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

@@ -1,0 +1,99 @@
+{
+ "titulo": "Un chico de 17 años pasó 11 días sin dormir a propósito",
+ "titulos_alternativos": [
+  "Un estudiante apostó contra el sueño y los científicos miraban",
+  "Un adolescente aguantó 264 horas despierto por una feria de ciencias"
+ ],
+ "descripcion": "En diciembre de 1963, Randy Gardner, de 17 años, decidió pasar once días sin dormir para una feria de ciencias en San Diego. Un investigador de Stanford se sumó a mirar de cerca. Lo que pasó cuando por fin cerró los ojos sorprendió a más de uno.\nFuente: William Dement, The Promise of Sleep (1999); Stanford Medicine.\n¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo.",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#sueño",
+  "#salud",
+  "#bienestar",
+  "#descanso"
+ ],
+ "miniatura": {
+  "texto": "11 DÍAS SIN DORMIR",
+  "emocion": "sorpresa",
+  "objeto": "reloj despertador y taza de café",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Un chico de 17 años pasó once días sin dormir. Y los científicos miraban.",
+   "emocion": "asombro",
+   "objeto": "reloj despertador",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise next to a giant alarm clock at night, warm coffee shop colors",
+   "broll": "alarm clock night",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que entre diciembre de 1963 y enero de 1964, en San Diego, California, vivía un estudiante llamado Randy Gardner. Tenía 17 años y un proyecto para la feria de ciencias: no dormir.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno de apuntes",
+   "pose": "senalando",
+   "prompt_visual": "cartoon barista pointing at a notebook with a teen student silhouette, 1960s California bedroom, soft warm light",
+   "broll": "1960s teenager bedroom",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "No lo hizo solo. Sus amigos Bruce McAllister y Joe Marciano lo ayudaban a mantenerse despierto. Y pronto se sumó un investigador del sueño de Stanford, William Dement, para observarlo de cerca.",
+   "emocion": "complicidad",
+   "objeto": "taza de café",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon barista with open arms beside three friends keeping a teen awake, vintage 1960s room, coffee cups on table",
+   "broll": "1960s sleep laboratory",
+   "segundos": 15
+  },
+  {
+   "n": 4,
+   "texto": "Pasaron las horas, y luego los días. A Randy le fallaban la memoria, la concentración y el humor. Y muchos esperaban lo peor: un colapso mental grave. Llegó a las 264 horas, unos once días, con todos pendientes de él.",
+   "emocion": "tensión",
+   "objeto": "reloj de pared",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon barista looking tired and bored beside a wall clock spinning fast, dim night colors, scattered coffee cups",
+   "broll": "wall clock time lapse",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Y entonces, por fin, durmió. Unas 14 horas y 40 minutos. Nada más. No tuvo que devolver cada hora perdida: volvió a un ritmo normal. Eso sí, Dement desaconsejó repetirlo.",
+   "emocion": "alivio",
+   "objeto": "almohada",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon barista lying down sleeping peacefully on a big pillow, moon and stars, soft blue and warm tones",
+   "broll": "person sleeping peacefully",
+   "segundos": 8
+  },
+  {
+   "n": 6,
+   "texto": "El sueño no es una deuda que se paga hora por hora, pero tampoco es algo para ponerse a prueba. Si duermes mal seguido, habla con un profesional. ¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign with a question mark next to a steaming coffee cup, cozy cafe background",
+   "broll": "coffee cup morning",
+   "segundos": 12
+  }
+ ],
+ "pregunta_final": "¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "reto_de_hoy": "¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "ganchos_alternativos": [
+  "Once días sin una sola hora de sueño. Y no se volvió loco.",
+  "En 1963, un estudiante de 17 años le declaró la guerra al sueño. Y los científicos se sentaron a mirar.",
+  "264 horas despierto. Un adolescente, una feria de ciencias y un investigador de Stanford con cara de asombro."
+ ],
+ "palabras": 195,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-unestudiantepaso11diassi",
+ "visual": "broll"
+}

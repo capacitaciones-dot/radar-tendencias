@@ -1,0 +1,100 @@
+{
+ "titulo": "Tres hermanas daban vueltas a una mesa y vendieron dos copias",
+ "titulos_alternativos": [
+  "Tres hermanas caminaban en círculos y su libro vendió dos copias",
+  "Las Brontë paseaban alrededor de una mesa y nadie las compró"
+ ],
+ "descripcion": "Cuentan que tres hermanas en una casa parroquial de Yorkshire caminaban cada noche alrededor de la mesa del comedor, hablando de sus historias. Pagaron de su bolsillo un libro de poemas y casi nadie lo compró. Fuente: Elizabeth Gaskell, «The Life of Charlotte Brontë» (1857), y Charlotte Brontë, «Biographical Notice» (1850). ¿Seguirías creando con dos lectores o esperarías a tener aplausos? Te leo.",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#amor",
+  "#hermanas",
+  "#vinculos",
+  "#brontë",
+  "#equilibrate"
+ ],
+ "miniatura": {
+  "texto": "DOS COPIAS",
+  "emocion": "sorpresa",
+  "objeto": "mesa de comedor antigua con una taza de café",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Tres hermanas daban vueltas a una mesa cada noche, hablando de sus historias.",
+   "emocion": "curiosidad",
+   "objeto": "mesa de comedor",
+   "pose": "senalando",
+   "prompt_visual": "three sisters walking in circles around a dining table at night, warm candlelight, 19th century parsonage",
+   "broll": "old wooden dining table",
+   "segundos": 4
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que esto pasaba en la casa parroquial de Haworth, en Yorkshire. Ahí vivían Charlotte, Emily y Anne Brontë. Hablaban, caminaban, volvían a hablar.",
+   "emocion": "calidez",
+   "objeto": "cuaderno",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "stone parsonage house in Haworth, Yorkshire, moody sky, cozy lit window",
+   "broll": "Yorkshire moors",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Eso lo cuenta Elizabeth Gaskell en la biografía de Charlotte. No había público. Solo tres hermanas y una mesa. Y en 1846 decidieron pagar de su bolsillo un libro de poemas.",
+   "emocion": "ilusión",
+   "objeto": "libro de poemas",
+   "pose": "letrero",
+   "prompt_visual": "three sisters holding a small book of poems, candlelit room, period dress",
+   "broll": "candlelit writing desk",
+   "segundos": 15
+  },
+  {
+   "n": 4,
+   "texto": "Lo firmaron como Currer, Ellis y Acton Bell. Nombres que sonaban a hombre. Y esperaron. Y esperaron un poco más. Nadie hacía fila por ese libro.",
+   "emocion": "tensión",
+   "objeto": "seudónimos en la portada",
+   "pose": "aburrido",
+   "prompt_visual": "empty bookshop shelf with a single small book, dusty light, quiet waiting mood",
+   "broll": "vintage book cover",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Años después, Charlotte lo recordó. El libro vendió solo dos ejemplares. Dos. Pero al año siguiente, en 1847, salieron Jane Eyre, Cumbres borrascosas y Agnes Grey. Se siguen leyendo casi dos siglos después.",
+   "emocion": "sorpresa",
+   "objeto": "tres novelas",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "three antique novels stacked on a wooden table, soft golden light, surprise reveal",
+   "broll": "antique books stack",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Cuentan que los vínculos que te acompañan cuando nadie aplaude sostienen más de lo que parece. ¿Seguirías creando con dos lectores o esperarías a tener aplausos? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "ternura",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "warm cup of coffee on a wooden table next to an open notebook, soft evening light",
+   "broll": "coffee cup notebook",
+   "segundos": 11
+  }
+ ],
+ "pregunta_final": "¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "reto_de_hoy": "¿Seguirías creando con dos lectores o esperarías a tener aplausos?",
+ "ganchos_alternativos": [
+  "Su primer libro vendió dos copias, y aun así siguieron caminando alrededor de una mesa.",
+  "Tres hermanas pagaron su propio libro, y casi nadie lo compró.",
+  "Cuentan que tres hermanas daban vueltas a una mesa cada noche, y que eso valió la pena."
+ ],
+ "palabras": 160,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "amor-escribianalrededordeunam",
+ "visual": "broll"
+}
