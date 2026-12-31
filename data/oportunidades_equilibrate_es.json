@@ -1,167 +1,152 @@
 {
  "perfil": "equilibrate_es",
  "canal": "Equilíbrate · Amor",
- "generado": "2026-12-28T09:24:23",
+ "generado": "2026-12-31T09:06:08",
  "videos_leidos": 35,
- "comentarios_leidos": 748,
+ "comentarios_leidos": 752,
  "temas": [
   {
-   "tema": "Infidelidad: perdonar o irse (y cómo reaccionar al descubrirla)",
-   "menciones": 28,
-   "cita": "Es mejor reconocer e irse sin pedir perdón; si te perdonan, perdonar pero no volver",
-   "origen": "viral",
-   "titulo": "Te fueron infiel: 3 cosas antes de decidir",
-   "gancho": "Antes de gritar, perdonar o irte, hay una taza que tienes que servirte a ti primero.",
-   "reto": "Escribe en tu cuaderno qué necesitas tú, no qué quieres que haga el otro. Solo una línea.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Las llamadas constantes como control, no como amor",
-   "menciones": 6,
-   "cita": "Estas llamadas constantes son formas de control, no es por amor",
-   "origen": "viral",
-   "titulo": "Si te llama 10 veces al día, ¿es amor?",
-   "gancho": "Que te busquen todo el tiempo no siempre es cariño. A veces es una correa con buena voz.",
-   "reto": "Anota cuántas veces hoy sentiste alivio y cuántas ansiedad al ver su mensaje. Compara.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Que la pareja te haga perder tu personalidad",
-   "menciones": 5,
-   "cita": "Vemos a Penny perder poco a poco su personalidad mientras sigue su relación",
-   "origen": "viral",
-   "titulo": "Cuando el amor te borra poco a poco",
-   "gancho": "Nadie desaparece de golpe. Es una cucharada de ti por día que dejas de servirte.",
-   "reto": "Haz hoy una cosa pequeña que te gustaba antes de esa relación. Cinco minutos bastan.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Pareja que te respeta y te acepta tal como eres (sinceridad vs mentir para agradar)",
-   "menciones": 8,
-   "cita": "Leonard le miente diciendo que le parece bien en vez de dar su opinión real",
-   "origen": "viral",
-   "titulo": "Decir «está bien» cuando no lo está",
-   "gancho": "La mentira amable también cobra intereses. Y siempre los pagas tú.",
-   "reto": "Di hoy una opinión honesta y pequeña, con cariño. Una sola, sin drama.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Amistad y amor: ¿puede alguien entenderte sin ser tu pareja?",
-   "menciones": 9,
-   "cita": "Las almas gemelas no tienen por qué ser románticas",
-   "origen": "viral",
-   "titulo": "¿Y si tu alma gemela no es tu pareja?",
-   "gancho": "A veces la persona que mejor te entiende no es con quien duermes, sino con quien puedes ser tú.",
-   "reto": "Escríbele hoy a esa persona que te acepta tal cual y dale las gracias en una frase.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Criarse con golpes o gritos y cómo te marca de adulto",
+   "tema": "Compararme con los demás: a todos les va mejor que a mí",
    "menciones": 14,
-   "cita": "Mi mamá me golpeaba cada vez que se enojaba conmigo",
+   "cita": "Siento que todos avanzan menos yo… no todos somos iguales",
    "origen": "viral",
-   "titulo": "Lo que te gritaron de niño aún habla en ti",
-   "gancho": "Esa voz que te dice «no sirves» quizá nunca fue tuya. La heredaste con la taza.",
-   "reto": "Escribe una frase dura que te decían y réscríbela como se la dirías a un niño que quieres.",
+   "titulo": "Tu taza no se llena mirando la taza de otro",
+   "gancho": "Mientras miras el camino de otro, el tuyo se queda sin andar. Hablemos de eso.",
+   "reto": "Anota en tu cuaderno una cosa que hiciste bien esta semana y no la compares con nadie.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Soltería, soledad y buscar pareja con desesperación",
+   "menciones": 8,
+   "cita": "Tengo 41 años y sigo soltero y sin hijos",
+   "origen": "viral",
+   "titulo": "Soltero a los 40: no es lo que te falta",
+   "gancho": "Buscar pareja con prisa es abandonarte para llegar a alguien. Hay otra forma.",
+   "reto": "Escribe tres cosas que disfrutas hacer solo y haz una hoy.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Heridas de infancia: crianza a gritos o golpes y el perdón de los padres",
+   "menciones": 9,
+   "cita": "Mi mamá me golpeaba y gritaba cada vez que se enojaba",
+   "origen": "viral",
+   "titulo": "Lo que te gritaron de niño aún te habla hoy",
+   "gancho": "No es tu culpa lo que viviste, pero sí es tu decisión qué haces con eso.",
+   "reto": "Escribe una frase que te hubiera gustado oír de niño y léela en voz alta.",
    "formato": "largo",
    "urgencia": "alta"
   },
   {
-   "tema": "La hija mayor que cargó con ser mamá",
-   "menciones": 10,
-   "cita": "Tú eres la mayor, da el ejemplo",
+   "tema": "Ser la hija mayor: cargar con el rol de mamá",
+   "menciones": 8,
+   "cita": "Tú eres la mayor, debes dar el ejemplo",
    "origen": "viral",
    "titulo": "Hija mayor: ya puedes soltar el delantal",
-   "gancho": "Cuidaste a todos. ¿Quién te cuidó a ti? Eso también cuenta como pregunta de amor.",
-   "reto": "Pídele hoy a alguien una ayuda pequeña. Sí, pedir también es entrenarse.",
+   "gancho": "Cuidaste a todos. ¿Quién te cuidó a ti? Esa pregunta duele y libera.",
+   "reto": "Pide hoy una ayuda pequeña a alguien de tu familia.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Perdón de los padres: pedir perdón, no llamar, relación con mamá",
-   "menciones": 8,
-   "cita": "Jamás aceptaría un perdón de mi familia si me tratan así",
-   "origen": "viral",
-   "titulo": "¿Tienes que perdonar a tus padres?",
-   "gancho": "Perdonar no es volver a sentarte a la mesa donde te lastimaron. Es soltar la taza caliente.",
-   "reto": "Escribe una carta que no vas a enviar. Tres líneas: qué pasó, qué sentiste, qué necesitas.",
-   "formato": "largo",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Problemas con mamá y fingir que estás bien (comentario del propio canal)",
-   "menciones": 3,
-   "cita": "Las veces que dije que estaba bien pero no; lloré sin que nadie se entere",
-   "origen": "propio",
-   "titulo": "Dijiste «estoy bien» y no era cierto",
-   "gancho": "Llorar sin testigos también es una forma de pedir compañía. Hoy toca avisar.",
-   "reto": "Cuéntale hoy a una sola persona cómo estás de verdad. Con una frase alcanza.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Tener a alguien que te elija: soledad y autoestima",
-   "menciones": 4,
-   "cita": "A mí nadie me elige; no tengo una persona correcta",
-   "origen": "viral",
-   "titulo": "«Nadie me elige»: elígete tú primero",
-   "gancho": "Esperar que alguien te elija mientras tú te dejas para después es el café más frío del mundo.",
-   "reto": "Haz hoy una cosa por ti que harías por alguien que quieres: comida rica, paseo, descanso.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Amor propio tras la traición: creer que los infieles no cambian",
-   "menciones": 7,
-   "cita": "Los infieles jamás cambian",
-   "origen": "viral",
-   "titulo": "¿Un infiel cambia? La pregunta incorrecta",
-   "gancho": "Tal vez no importe si cambia. Importa si tú puedes quedarte sin dejar de ser tú.",
-   "reto": "Anota qué límite no negocias en pareja. Uno. Y léelo en voz alta.",
-   "formato": "largo",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Elegir tipo de pareja: quién complementa vs quién te entiende",
+   "tema": "Relación con mamá: llamarla, reconciliarse, no aceptar disculpas",
    "menciones": 5,
-   "cita": "Sheldon era el cerebro y Penny el corazón, ambos se complementan",
+   "cita": "Yo jamás aceptaría un perdón por parte de mi familia",
    "origen": "viral",
-   "titulo": "¿Complementarse o simplemente entenderse?",
-   "gancho": "No necesitas que te completen. Necesitas que te vean entero, aunque estés despeinado.",
-   "reto": "Haz una lista de 3 cualidades que quieres en una pareja y marca cuáles ya practicas tú.",
+   "titulo": "¿Llamar a mamá o proteger tu paz? Ambas",
+   "gancho": "Perdonar no es volver a abrir la puerta de par en par. Hay un punto medio.",
+   "reto": "Escribe qué necesitas de esa relación y qué no estás dispuesto a repetir.",
    "formato": "short",
-   "urgencia": "baja"
+   "urgencia": "media"
+  },
+  {
+   "tema": "Pensamientos intrusivos y mente que no descansa",
+   "menciones": 12,
+   "cita": "No son míos… ya no puedo parar, siento que me voy a volver loco",
+   "origen": "viral",
+   "titulo": "Tu cabeza no para: esto no eres tú",
+   "gancho": "No eres tus pensamientos. Eres quien sufre por tenerlos. Ahora, a respirar.",
+   "reto": "Pon la mano en el pecho y respira lento 5 veces. Si el ruido no cede, busca un profesional.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Culpa y miedo a haber cometido un pecado imperdonable",
+   "menciones": 10,
+   "cita": "Siempre vivía con miedo, no podía dormir por ese pensamiento",
+   "origen": "viral",
+   "titulo": "El miedo no es sentencia: suelta la culpa",
+   "gancho": "Quien se tortura por si falló, casi siempre está más cerca de sanar que de condenarse.",
+   "reto": "Di en voz alta: «Hoy me trato como trataría a un amigo» y duerme sin repasar.",
+   "formato": "short",
+   "urgencia": "alta"
+  },
+  {
+   "tema": "Deseo y hábitos que no puedo soltar: caigo en las noches",
+   "menciones": 7,
+   "cita": "Caigo en las noches cuando me siento triste",
+   "origen": "viral",
+   "titulo": "Caes de noche porque algo en ti duele",
+   "gancho": "A veces lo que repites no es vicio, es una tristeza buscando consuelo.",
+   "reto": "Esta noche, antes de caer, escribe en una línea qué estás sintiendo.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Soltar la carga y entregar lo que no puedo controlar",
+   "menciones": 8,
+   "cita": "Entrego esta carga y me libero",
+   "origen": "viral",
+   "titulo": "Suelta la taza caliente: no todo lo cargas tú",
+   "gancho": "Hay cosas que se arreglan cuando dejas de apretarlas con las dos manos.",
+   "reto": "Escribe una preocupación en un papel y guárdalo en un cajón hasta mañana.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Sentirse fuera de este mundo y sin rumbo",
+   "menciones": 4,
+   "cita": "Me siento fuera de este mundo, siento que nada es verdad",
+   "origen": "viral",
+   "titulo": "Si te sientes fuera del mundo, vuelve al cuerpo",
+   "gancho": "Cuando todo parece irreal, empieza por lo más cercano: tus pies y tu taza.",
+   "reto": "Nombra 5 cosas que ves, 4 que tocas y 3 que oyes. Si persiste, consulta a un profesional.",
+   "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "El año que pasó: lo que quiero dejar ir (cierre de año)",
+   "menciones": 3,
+   "cita": "Los problemas con mi mamá, las veces que dije estar bien",
+   "origen": "propio",
+   "titulo": "Lo que te llevas del año y lo que dejas",
+   "gancho": "Pasa tu año por un filtro de café: lo que queda en la taza es lo que importa.",
+   "reto": "Escribe una cosa que dejas atrás y una que te llevas, en un solo papel.",
+   "formato": "short",
+   "urgencia": "alta"
   }
  ],
  "objeciones_a_la_oferta": [
-  "Aunque quiero irme de una relación dañina, el miedo a quedarme solo/a me paraliza",
-  "Pienso que si perdono, me vuelven a lastimar",
-  "Siento que no merezco ser elegido/a",
-  "No sé si lo que siento es amor o costumbre",
-  "Mis padres nunca pidieron perdón y siento que no puedo avanzar",
-  "Si hablo honestamente en pareja, creo que se va a ir"
+  "Intento soltar pero siempre caigo y me da vergüenza",
+  "No me siento digno de perdón ni de cambiar",
+  "Ya fui a terapia u oré y nada cambia",
+  "Mi familia no merece mi perdón",
+  "Tengo miedo de no encontrar pareja nunca",
+  "No puedo parar el ruido de mi cabeza"
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Comentarios de rabia contra la persona infiel (cualquiera, desgraciada, no tiene perdón)",
-   "respuesta": "Entiendo el enojo, y es válido. Pero tu paz no depende de lo que merezca esa persona, sino de lo que tú decidas hoy. Respira y escribe qué necesitas tú."
+   "a": "Comentarios de gente que dice estar sufriendo o 'ya no puedo más'",
+   "respuesta": "Gracias por contarlo, no estás solo. Respira lento hoy. Y si pesa mucho, habla con un profesional o alguien de confianza. Tu paz importa."
   },
   {
-   "a": "Comentarios sobre infancia con golpes o gritos",
-   "respuesta": "Lo que viviste no fue tu culpa. Y hoy puedes elegir distinto: aunque no tuviste ese ejemplo, puedes aprender a ser tu propio refugio. Empieza con un paso chico."
+   "a": "Comentarios que cuentan su historia de infancia o crianza dura",
+   "respuesta": "Lo que viviste fue real y no fue tu culpa. Hoy puedes elegir distinto. Cuéntame: ¿qué frase te hubiera gustado oír de niño?"
   },
   {
-   "a": "Comentarios de hija mayor / cargar con todos",
-   "respuesta": "Cuidaste porque tocó, no porque fuera tu trabajo. Hoy puedes dejar de ser la mamá de todos y pedir ayuda sin culpa. Elige una cosa que sueltes esta semana."
-  },
-  {
-   "a": "Comentarios de «nadie me elige / no tengo a nadie»",
-   "respuesta": "Te leo. Antes de esperar que alguien te elija, ¿cómo te estás eligiendo tú hoy? Empieza por algo mínimo: una comida rica, un paseo, un descanso. Ese es el primer sí."
+   "a": "Comentarios de soltería o de comparación con los demás",
+   "respuesta": "Tu camino no es una carrera. Antes de buscar a alguien, no te abandones tú. Tu reto de hoy: una cosa que disfrutes solo."
   }
  ],
  "fuentes": [
@@ -187,7 +172,7 @@
    "origen": "viral",
    "video_id": "DB8sDgibHhA",
    "titulo": "¿La Ley Dignidad les dará la residencia a los padres con hijos ciudadanos?",
-   "n": 44
+   "n": 48
   },
   {
    "origen": "viral",
@@ -199,19 +184,13 @@
    "origen": "viral",
    "video_id": "lEadT7u8YNo",
    "titulo": "El mismo niño criado a GOLPES vs criado con AMOR… así es a los 30",
-   "n": 71
+   "n": 83
   },
   {
    "origen": "viral",
    "video_id": "nBgCBE_Fbd8",
    "titulo": "Despiertas en el Cuerpo de un Padre Alcohólico y Tienes 1 Año para Salvar a Tu Familia",
-   "n": 43
-  },
-  {
-   "origen": "viral",
-   "video_id": "R-onf503WzU",
-   "titulo": "RELACIONES PELIGROSAS — Un reality show sobre adulterio, traición y mentiras | La familia Hmelevskiy",
-   "n": 94
+   "n": 44
   },
   {
    "origen": "viral",
@@ -221,15 +200,21 @@
   },
   {
    "origen": "viral",
-   "video_id": "B2snUjz4Cuc",
-   "titulo": "RELACIONES PELIGROSAS — Un reality show sobre adulterio, traición y mentiras | La familia Sokolov",
-   "n": 70
+   "video_id": "bF2BUrfWaBY",
+   "titulo": "Jesús, ¿por qué a todos les va mejor que a mí?",
+   "n": 51
   },
   {
    "origen": "viral",
-   "video_id": "lYRllkdc3Iw",
-   "titulo": "RELACIONES PELIGROSAS — Un reality show sobre adulterio, traición y mentiras | La familia Pozov",
-   "n": 24
+   "video_id": "YzzwjcUmB2Y",
+   "titulo": "¿Blasfemé contra el Espíritu Santo sin querer?",
+   "n": 68
+  },
+  {
+   "origen": "viral",
+   "video_id": "GbHa1n9BHXE",
+   "titulo": "Durante 7 Días Les Dije Que Me Dolía La Cabeza… Mi Familia No Me Creyó, Así Que Busqué Ayuda Solo",
+   "n": 3
   },
   {
    "origen": "viral",
@@ -239,21 +224,27 @@
   },
   {
    "origen": "viral",
-   "video_id": "ggD7xdR8kP8",
-   "titulo": "Famosos Españoles Que SON MADRE E HIJO (Y No Lo Sabías)",
-   "n": 12
-  },
-  {
-   "origen": "viral",
-   "video_id": "mbKNhtF1av4",
-   "titulo": "RELACIONES PELIGROSAS — Un reality show sobre adulterio, traición y mentiras | La familia Chursin",
-   "n": 33
-  },
-  {
-   "origen": "viral",
    "video_id": "Dn7ruTcIqmg",
    "titulo": "Lo criaron a gritos… y así es a los 30",
    "n": 6
+  },
+  {
+   "origen": "viral",
+   "video_id": "HnHUjb5qKsI",
+   "titulo": "Jesús, mi cabeza no me deja descansar",
+   "n": 20
+  },
+  {
+   "origen": "viral",
+   "video_id": "RrO0Pzz3--Q",
+   "titulo": "El Libro de 1925 Que Fue PROHIBIDO por Provocar Milagros Espontáneos",
+   "n": 66
+  },
+  {
+   "origen": "viral",
+   "video_id": "rQptErKd7z4",
+   "titulo": "👩‍🦳¡INSISTE EN QUE LA ESCUCHES! 💫Canalización Espiritual✨",
+   "n": 98
   },
   {
    "origen": "viral",
@@ -263,27 +254,27 @@
   },
   {
    "origen": "viral",
-   "video_id": "sEj3iZQ_loQ",
-   "titulo": "Haz estas 6 cosas en silencio (y no se lo cuentes a nadie)",
-   "n": 3
-  },
-  {
-   "origen": "viral",
    "video_id": "jZgXnobQeHo",
    "titulo": "Dejé que una Chica Sin Hogar Viviera en Mi Apartamento",
    "n": 19
   },
   {
    "origen": "viral",
-   "video_id": "WnWhPazp6oo",
-   "titulo": "¡Penny NUNCA existió! La oscura teoría de The Big Bang Theory",
-   "n": 93
+   "video_id": "TCQAkwPUMtI",
+   "titulo": "La Misteriosa Conexión Entre el Sueño y la Muerte Según la Tradición Tibetana",
+   "n": 15
   },
   {
    "origen": "viral",
-   "video_id": "MKsMp5v5Nhs",
-   "titulo": "Por qué Penny y Sheldon eran las VERDADERAS almas gemelas",
-   "n": 30
+   "video_id": "PSsMbiFCi4A",
+   "titulo": "Jesús, no puedo dejar la lujuria",
+   "n": 25
+  },
+  {
+   "origen": "propio",
+   "video_id": "oualuZJOnIw",
+   "titulo": "Si ya no sientes mariposas con tu pareja, NO es que se acabó el amor 🦋❤️ #shorts",
+   "n": 0
   },
   {
    "origen": "propio",
@@ -367,12 +358,6 @@
    "origen": "propio",
    "video_id": "zrjPuefR68Q",
    "titulo": "Te rompieron el corazón… y no es una forma de hablar ❤️‍🩹 #shorts",
-   "n": 0
-  },
-  {
-   "origen": "propio",
-   "video_id": "B04W_wsvtHU",
-   "titulo": "Qué le pasa a tu cuerpo cuando te ROMPEN el corazón (minuto a minuto)",
    "n": 0
   }
  ]

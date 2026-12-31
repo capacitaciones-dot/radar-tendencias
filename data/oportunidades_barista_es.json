@@ -1,86 +1,86 @@
 {
  "perfil": "barista_es",
  "canal": "El Barista del Ser · Historias",
- "generado": "2026-12-28T09:25:32",
+ "generado": "2026-12-31T09:07:16",
  "videos_leidos": 15,
- "comentarios_leidos": 5,
+ "comentarios_leidos": 3,
  "temas": [
   {
-   "tema": "El sabor del café frente a su aroma (sentidos y percepción)",
-   "menciones": 1,
-   "cita": "El café no sabe a lo que huele. Pruébenlo con los ojos cerrados.",
-   "origen": "propio",
-   "titulo": "Cierra los ojos: tu café no sabe a lo que huele",
-   "gancho": "Tapa tu nariz, cierra los ojos y descubre qué sabe de verdad tu taza.",
-   "reto": "Hoy toma tu primer sorbo con los ojos cerrados y escribe una palabra sobre lo que sentiste.",
-   "formato": "short",
-   "urgencia": "alta"
-  },
-  {
-   "tema": "Leer las señales de los demás (el caballo y las expresiones)",
+   "tema": "Cómo leer las señales invisibles de las personas (microexpresiones)",
    "menciones": 1,
    "cita": "El caballo leyendo las expresiones",
    "origen": "propio",
-   "titulo": "El caballo no sabía sumar: sabía leerte la cara",
-   "gancho": "Un animal resolvía sumas sin saber contar. Lo que lee de ti dice más que tus palabras.",
-   "reto": "Hoy, en una conversación, observa la cara de la otra persona antes de responder.",
+   "titulo": "El caballo que leía tu cara (y tú también lo haces)",
+   "gancho": "Un caballo 'sumaba' leyendo gestos; tú también reaccionas a señales que ni notas.",
+   "reto": "Hoy, en una conversación, fíjate en un gesto del otro antes de responder. Anótalo en tu cuaderno.",
    "formato": "short",
    "urgencia": "alta"
   },
   {
-   "tema": "Pedir explicaciones claras y sencillas",
+   "tema": "Curiosidad por la ciencia del café (por qué la leche no hace espuma)",
    "menciones": 1,
-   "cita": "Que bien explicado ❤",
+   "cita": "Si le hechas agua en polvo al agua se vuelve en agua",
    "origen": "propio",
-   "titulo": "Lo que nadie te explicó de tu café de la mañana",
-   "gancho": "Explicado en una taza: por qué sientes lo que sientes después del primer sorbo.",
-   "reto": "Hoy cuéntale a alguien algo que aprendiste, con tus palabras y en menos de un minuto.",
+   "titulo": "Tu leche no hace espuma y no es culpa del espumador",
+   "gancho": "A veces el problema no es la herramienta, es lo que le echas. En el café y en la vida.",
+   "reto": "Prepara hoy un café con atención: cambia una sola variable y observa qué cambia.",
    "formato": "short",
-   "urgencia": "media"
+   "urgencia": "alta"
   },
   {
-   "tema": "Curiosidad por la ciencia cotidiana y los datos que sorprenden",
-   "menciones": 1,
-   "cita": "Si le hechas agua en polvo al agua se vuelve en agua 🤯",
-   "origen": "propio",
-   "titulo": "Tres cosas de tu cocina que no son lo que crees",
-   "gancho": "Lo que das por sabido en tu cocina probablemente tiene un truco que nunca viste.",
-   "reto": "Hoy cuestiona una cosa que siempre diste por hecha y búscala.",
-   "formato": "short",
-   "urgencia": "media"
-  },
-  {
-   "tema": "Humor y complicidad con la comunidad (referencias a juegos de café)",
+   "tema": "Conexión con el mundo cafetero: gamers que aman el café",
    "menciones": 1,
    "cita": "Los que jugamos Good Coffee:",
    "origen": "propio",
-   "titulo": "Si sirves café aunque sea en un juego, esto es para ti",
-   "gancho": "Servir café, aunque sea de mentira, dice algo real de cómo cuidas a otros.",
-   "reto": "Hoy prepárale algo a alguien, aunque sea un vaso de agua, y mira su cara.",
+   "titulo": "Si juegas Good Coffee, ya eres medio barista",
+   "gancho": "Jugar a preparar café te enseña lo mismo que la vida real: paciencia y paso a paso.",
+   "reto": "Hoy prepara un café de verdad con calma, sin pantalla, y comenta cómo te sentiste.",
    "formato": "short",
+   "urgencia": "media"
+  },
+  {
+   "tema": "Pedir explicación del truco o trampa detrás de lo que parece magia",
+   "menciones": 1,
+   "cita": "El caballo leyendo las expresiones",
+   "origen": "propio",
+   "titulo": "El truco del caballo: lo que tú también haces sin darte cuenta",
+   "gancho": "Nadie descubría el truco porque el truco era la atención. ¿Dónde pones tú la tuya?",
+   "reto": "Elige un momento de hoy y obsérvate 2 minutos: ¿qué señales estás leyendo de los demás?",
+   "formato": "largo",
    "urgencia": "baja"
   }
  ],
  "objeciones_a_la_oferta": [
-  "Con solo 5 comentarios (casi todos de 0 o 1 like) no hay objeciones reales detectables: es una muestra muy pequeña.",
-  "La gente reacciona a datos curiosos y a la explicación clara, no hay señales todavía de dudas sobre salud, dinero o amor.",
-  "Nadie pregunta aún por los libros ni por el coaching: falta invitar con naturalidad desde el video."
+  "No hay objeciones explícitas en estos 3 comentarios: son reacciones de curiosidad o humor, sin dudas ni resistencias.",
+  "Posible objeción implícita: «es solo curiosidad, no veo cómo me sirve en mi vida» (hay que conectar cada historia con salud, dinero o amor)."
  ],
  "respuestas_sugeridas": [
   {
-   "a": "Comentario que aporta un dato curioso o una explicación propia",
-   "respuesta": "¡Qué buen dato! Eso es justo lo que pasa con una taza: lo simple esconde cosas. ¿Qué otro truco de tu cocina quisieras que revisemos juntos?"
+   "a": "Comentario corto que resume el video (ej. «el caballo leyendo las expresiones»)",
+   "respuesta": "Exacto. Y lo curioso es que tú haces lo mismo todos los días con las personas que quieres. ¿Te animas al reto de hoy?"
   },
   {
-   "a": "Elogio corto o emoji (como «Que bien explicado»)",
-   "respuesta": "Gracias, de taza a taza. Si hoy aprendiste algo, hazlo tuyo: cuéntaselo a alguien y ese es tu Reto de hoy."
+   "a": "Comentario de humor o sorpresa (ej. «se vuelve en agua 🤯»)",
+   "respuesta": "Jaja, la ciencia de la cocina sorprende. Te dejo un reto con tu café de hoy: cambia una variable y cuéntame qué pasó."
   },
   {
-   "a": "Comentario de comunidad o de juego (como «Los que jugamos Good Coffee»)",
-   "respuesta": "Aquí hay barista de verdad y de mentira, y todos son bienvenidos. ¿Cuál es tu café favorito, el real o el del juego?"
+   "a": "Comentario de comunidad o identificación (ej. «los que jugamos Good Coffee»)",
+   "respuesta": "Bienvenido, colega barista. Si ya cuidas el café en el juego, hoy cuídalo en tu taza real. Cuéntame cómo te va."
   }
  ],
  "fuentes": [
+  {
+   "origen": "propio",
+   "video_id": "qr0-_OL3Wg0",
+   "titulo": "El café más caro del mundo casi nunca es el que mejor sabe ☕ #shorts",
+   "n": 0
+  },
+  {
+   "origen": "propio",
+   "video_id": "rBQOh65DOp4",
+   "titulo": "Cuando tu café pierde el olor, NO es por la marca ☕ #shorts",
+   "n": 0
+  },
   {
    "origen": "propio",
    "video_id": "oICsR83d1jc",
@@ -158,18 +158,6 @@
    "video_id": "18Q3HFMZzS0",
    "titulo": "Cuando la leche de tu café no hace espuma, NO es por el espumador #shorts",
    "n": 2
-  },
-  {
-   "origen": "propio",
-   "video_id": "umCcPkW1LS0",
-   "titulo": "¿A qué vas a oler tú cuando ya no estés? #shorts",
-   "n": 1
-  },
-  {
-   "origen": "propio",
-   "video_id": "gtasrbxoHp8",
-   "titulo": "El café no te da energía: te esconde el cansancio ☕ #shorts",
-   "n": 1
   }
  ]
 }
