@@ -1,0 +1,117 @@
+{
+ "titulo": "Cuando te eliges a ti, la calma vuelve",
+ "titulos_alternativos": [
+  "Cuando sanas por dentro, el amor se acomoda",
+  "Cuando dejas de abandonarte, vuelve tu paz"
+ ],
+ "descripcion": "Si has sentido que perdiste la calma por heridas del pasado, este video es para ti. Germancho te cuenta, con una taza de café de por medio, por qué el amor propio y el amor de pareja empiezan por no abandonarte. Sanación emocional, paz interior y vínculos más sanos, sin recetas mágicas. Quédate hasta el final y haz el reto de hoy.",
+ "hashtags": [
+  "#amorpropio",
+  "#sanacionemocional",
+  "#pazinterior",
+  "#relaciones",
+  "#bienestaremocional",
+  "#germancho",
+  "#equilibrate"
+ ],
+ "miniatura": {
+  "texto": "Vuelve a tu paz",
+  "emocion": "tristeza",
+  "objeto": "taza de café con un corazón de vapor",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Buscas paz en otra persona, pero la perdiste cuando te dejaste a ti en segundo lugar.",
+   "emocion": "tristeza",
+   "objeto": "taza de café humeante",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon character lying down next to a steaming coffee cup",
+   "broll": "woman alone window",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "Tranquila, o tranquilo: no estás solo en esto. Muchos sentimos que la calma se fue hace años y no sabemos en qué momento.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno cerrado",
+   "pose": "saludando",
+   "prompt_visual": "friendly cartoon character waving gently holding a closed notebook",
+   "broll": "person sitting sofa thoughtful",
+   "segundos": 8
+  },
+  {
+   "n": 3,
+   "texto": "Una herida no se va porque la ignores. Se queda esperando, como una taza fría que nadie se atreve a tocar.",
+   "emocion": "tristeza",
+   "objeto": "taza fría sobre la mesa",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon character staring at a cold untouched coffee cup on a table",
+   "broll": "cold coffee cup table",
+   "segundos": 8
+  },
+  {
+   "n": 4,
+   "texto": "Primero, ponle nombre a lo que duele. Decir «esto me dolió» no te debilita. Te devuelve el control.",
+   "emocion": "sorpresa",
+   "objeto": "cuaderno abierto con una pluma",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign next to an open notebook with a pen",
+   "broll": "writing in journal",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Después, mira el patrón. Quizá repites en tu pareja lo que aprendiste de niño: dar de más, callar, esperar migajas. Verlo ya es empezar a cambiarlo.",
+   "emocion": "sorpresa",
+   "objeto": "espejo pequeño",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a small mirror reflecting a heart",
+   "broll": "couple walking apart",
+   "segundos": 11
+  },
+  {
+   "n": 6,
+   "texto": "Y sanar es escalón por escalón. Respirar, escribir, perdonar a tu ritmo y pedir ayuda profesional si el peso es muy grande. Eso también es amor propio.",
+   "emocion": "alegria",
+   "objeto": "escalera con una taza en cada peldaño",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a small staircase with coffee cups on each step",
+   "broll": "climbing stairs sunrise",
+   "segundos": 11
+  },
+  {
+   "n": 7,
+   "texto": "Recuerda: tu pareja es un espejo, no una solución. La paz que buscas afuera se construye primero en tu mesa, contigo.",
+   "emocion": "alegria",
+   "objeto": "dos tazas en una mesa",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character sitting on a stool with two coffee cups on a table, warm light",
+   "broll": "morning coffee calm",
+   "segundos": 8
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: en tu cuaderno escribe una cosa que te duele y una frase amable para ti. Tres minutos, nada más. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cheerful cartoon character with open arms beside a notebook and pencil",
+   "broll": "hand writing notebook",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Toma tu cuaderno, escribe una cosa que hoy te duele y debajo una frase amable dirigida a ti. Tres minutos, sin corregir nada.",
+ "ganchos_alternativos": [
+  "¿Y si la calma que tanto extrañas no se la perdiste a nadie, sino que te la quitaste tú al dejarte a un lado?",
+  "Dicen que la paz llega cuando encuentras a la persona correcta. Yo creo lo contrario: llega cuando dejas de abandonarte.",
+  "Yo pasé años sirviendo café a todos y dejándome la taza vacía. Ahí entendí por qué había perdido la paz."
+ ],
+ "palabras": 179,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

@@ -1,0 +1,108 @@
+{
+ "titulo": "5 hábitos para dormir mejor antes de que acabe el año",
+ "titulos_alternativos": [
+  "5 cosas que haces de noche y te roban el sueño",
+  "Antes de diciembre: 5 hábitos que tu cuerpo te agradece"
+ ],
+ "descripcion": "Cinco hábitos sencillos para cuidar tu sueño, tu estrés y tu energía antes de que lleguen las fiestas de fin de año. Cuerpo, mente y trabajo son un solo sistema: empieza por lo pequeño. Esto no reemplaza al médico; si tienes síntomas, consulta a un profesional. Haz el reto de hoy y cuéntame en comentarios cómo te fue.",
+ "hashtags": [
+  "#SoyIntegral",
+  "#Salud",
+  "#Sueño",
+  "#Bienestar",
+  "#CaféConPropósito",
+  "#HábitosSaludables",
+  "#EstrésLaboral",
+  "#RetoDeHoy"
+ ],
+ "miniatura": {
+  "texto": "5 HÁBITOS NOCTURNOS",
+  "emocion": "sorpresa",
+  "objeto": "taza de café con un reloj marcando medianoche",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Quedan semanas para que se acabe el año. Tu cuerpo ya está pidiendo ayuda. Te dejo cinco hábitos, tranquilo, no es para asustarte: es para que te adelantes.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con los días tachados",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon character jumping in surprise next to a calendar with crossed-out days, warm tones",
+   "broll": "calendar pages flipping",
+   "segundos": 9
+  },
+  {
+   "n": 2,
+   "texto": "Uno: una hora fija para acostarte. Tu cuerpo ama la rutina más que tus buenas intenciones. Ponle alarma a dormir, no solo a despertar.",
+   "emocion": "alegria",
+   "objeto": "reloj despertador",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at an alarm clock on a nightstand, cozy bedroom",
+   "broll": "alarm clock bedside night",
+   "segundos": 9
+  },
+  {
+   "n": 3,
+   "texto": "Dos: apaga la pantalla antes de dormir. Sé que el celular es tu último café del día. Déjalo cargando lejos de la cama.",
+   "emocion": "aburrido",
+   "objeto": "celular cargando",
+   "pose": "aburrido",
+   "prompt_visual": "bored cartoon character holding a phone glowing in a dark room",
+   "broll": "scrolling phone in bed",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Tres: la última taza de café, temprano. Después de la tarde, tu cuerpo necesita calma, no otro empujón. Cambia la taza por una infusión.",
+   "emocion": "alegria",
+   "objeto": "taza de infusión humeante",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista character sitting on stool with several cups, steaming herbal tea",
+   "broll": "pouring tea cup evening",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Cuatro: escribe en tu cuaderno lo que te preocupa. Lo que no sale de la cabeza, se queda a dormir contigo. Ponlo en papel y ciérralo.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno abierto con lápiz",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching over a notebook writing with a pencil, lamp light",
+   "broll": "writing journal night lamp",
+   "segundos": 10
+  },
+  {
+   "n": 6,
+   "texto": "Cinco: cuando llegue el estrés del trabajo, sube una escalera. Literal: muévete cinco minutos. El cuerpo suelta lo que la mente aprieta.",
+   "emocion": "alegria",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a small ladder with a smile, bright office background",
+   "broll": "walking up stairs office",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: elige solo uno de los cinco y hazlo esta noche. Uno. No cinco. Y si el insomnio persiste, consulta a un profesional. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "taza con la palabra reto",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign that says reto de hoy, smiling, coffee cup beside",
+   "broll": "person drinking coffee smiling",
+   "segundos": 10
+  }
+ ],
+ "reto_de_hoy": "Elige un solo hábito de los cinco, ponle una alarma en el celular y cúmplelo esta noche; mañana cuéntame en comentarios cuál elegiste.",
+ "ganchos_alternativos": [
+  "¿Cuántas noches llevas durmiendo mal y diciéndote que mañana sí? Te dejo cinco hábitos para cambiar eso antes de que acabe el año. Sin miedo, con plan.",
+  "Dicen que el sueño se arregla con más horas en la cama. Error: se arregla con lo que haces antes de acostarte. Te cuento cinco hábitos, y ninguno cuesta dinero.",
+  "Yo tomaba café a las ocho de la noche y me preguntaba por qué no dormía. Tardé años en entenderlo. Te ahorro el camino con cinco hábitos para tus noches."
+ ],
+ "palabras": 177,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
