@@ -1,0 +1,108 @@
+{
+ "titulo": "5 cosas de tu cuerpo que octubre te pide revisar",
+ "titulos_alternativos": [
+  "5 hábitos que conviene afinar antes de que acabe el año",
+  "Tu cuerpo ya te está avisando: 5 señales antes de noviembre"
+ ],
+ "descripcion": "Se acaba el año y tu cuerpo llega cargado: sueño corto, estrés y horas sentado. Cinco ajustes pequeños de salud y bienestar laboral para revisar antes de noviembre. Esto no reemplaza al médico: si hay síntomas, consulta a un profesional. Haz el reto de hoy y cuéntamelo en comentarios.",
+ "hashtags": [
+  "#SoyIntegral",
+  "#Germancho",
+  "#CafeConProposito",
+  "#Salud",
+  "#Bienestar",
+  "#Sueño",
+  "#EstresLaboral",
+  "#HabitosSaludables"
+ ],
+ "miniatura": {
+  "texto": "5 AJUSTES ANTES DE NOVIEMBRE",
+  "emocion": "sorpresa",
+  "objeto": "taza de café con un calendario en octubre",
+  "pose": "senalando"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Octubre se está acabando, y tu cuerpo lleva meses pidiéndote cinco cosas que no le has dado.",
+   "emocion": "sorpresa",
+   "objeto": "calendario con octubre casi vacío",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise next to a calendar almost at month end",
+   "broll": "calendar pages flipping",
+   "segundos": 7
+  },
+  {
+   "n": 2,
+   "texto": "No es para que te asustes. Es para que te adelantes, antes de que el cansancio de fin de año te alcance.",
+   "emocion": "alegria",
+   "objeto": "taza humeante",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "friendly cartoon barista with open arms holding a steaming coffee cup",
+   "broll": "steaming coffee cup",
+   "segundos": 7
+  },
+  {
+   "n": 3,
+   "texto": "Uno: el sueño. Fija una hora para apagar pantallas. Tu cama no es una oficina ni un cine.",
+   "emocion": "tristeza",
+   "objeto": "cama con un celular encima",
+   "pose": "triste_acostado",
+   "prompt_visual": "tired cartoon character lying on bed with phone glowing on the pillow",
+   "broll": "person scrolling phone bed",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Dos: el agua. Si tu día es puro café, pon un vaso de agua al lado de cada taza. El cuerpo también tiene sed.",
+   "emocion": "alegria",
+   "objeto": "vaso de agua junto a una taza",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista sitting on a stool with a glass of water beside coffee cups",
+   "broll": "pouring glass of water",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Tres: el cuerpo en la silla. Cada hora, de pie dos minutos. Estírate, camina, respira hondo. Tu espalda te lo agradece.",
+   "emocion": "aburrido",
+   "objeto": "silla de oficina",
+   "pose": "aburrido",
+   "prompt_visual": "bored cartoon worker slumped on an office chair near a desk",
+   "broll": "office worker stretching",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "Cuatro: el estrés. Anota en tu cuaderno lo que te pesa. Lo que se escribe, pesa menos. Y cinco: pide ayuda profesional si algo persiste.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching, writing in a small notebook with a pencil",
+   "broll": "writing in notebook",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Reto de hoy: pon una alarma para apagar las pantallas esta noche y toma un vaso de agua ahora. Menos de cinco minutos. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "alarma de celular y un vaso de agua",
+   "pose": "letrero",
+   "prompt_visual": "cartoon barista holding a sign next to a phone alarm and a glass of water",
+   "broll": "setting phone alarm",
+   "segundos": 10
+  }
+ ],
+ "reto_de_hoy": "Pon una alarma para apagar las pantallas esta noche y toma un vaso de agua ahora mismo.",
+ "ganchos_alternativos": [
+  "¿Cuándo fue la última vez que dormiste bien, de verdad? Octubre se acaba y tu cuerpo ya te pasó cuenta de cobro.",
+  "Dato incómodo: cuidas más tu celular que tu sueño. Lo cargas cada noche, pero a ti te dejas en 20 por ciento.",
+  "El año pasado, en noviembre, me dolía la espalda, dormía mal y vivía con prisa. Me dije: la próxima vez me adelanto. Esta es esa vez."
+ ],
+ "palabras": 155,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}

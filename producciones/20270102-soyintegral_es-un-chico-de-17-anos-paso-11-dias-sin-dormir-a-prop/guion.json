@@ -1,0 +1,99 @@
+{
+ "titulo": "Un chico de 17 años pasó 11 días sin dormir a propósito",
+ "titulos_alternativos": [
+  "Un estudiante apostó a no dormir 11 días y Stanford miraba",
+  "Un adolescente aguantó 264 horas despierto… y no enloqueció"
+ ],
+ "descripcion": "En 1963, Randy Gardner, de 17 años, pasó once días sin dormir para una feria de ciencias en San Diego, y un investigador de Stanford fue a observarlo. Muchos esperaban lo peor. Lo que pasó después sorprendió a todos. Fuente: William Dement, The Promise of Sleep (1999); Stanford Medicine. ¿Dormir es una necesidad o un hábito que se puede entrenar?",
+ "hashtags": [
+  "#historia",
+  "#curiosidades",
+  "#salud",
+  "#sueño",
+  "#bienestar",
+  "#habitos"
+ ],
+ "miniatura": {
+  "texto": "11 DÍAS SIN DORMIR",
+  "emocion": "sorpresa",
+  "objeto": "taza de café",
+  "pose": "salto_sorpresa"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Un chico de 17 años pasó once días sin dormir. Y los científicos miraban.",
+   "emocion": "sorpresa",
+   "objeto": "taza de café",
+   "pose": "salto_sorpresa",
+   "prompt_visual": "cartoon barista character jumping in surprise next to a giant clock and a steaming coffee cup, night sky background",
+   "broll": "sleepless night bed",
+   "segundos": 3
+  },
+  {
+   "n": 2,
+   "texto": "Cuentan que entre diciembre de 1963 y enero de 1964, en San Diego, California, un estudiante llamado Randy Gardner quiso hacer algo distinto para su feria de ciencias. Tenía 17 años y una idea muy terca.",
+   "emocion": "curiosidad",
+   "objeto": "cuaderno",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign reading San Diego 1963, teenage boy silhouette with science fair poster in background",
+   "broll": "1960s San Diego",
+   "segundos": 10
+  },
+  {
+   "n": 3,
+   "texto": "Su idea era simple: no dormir. Sus amigos Bruce McAllister y Joe Marciano se turnaron para mantenerlo despierto. Y un investigador del sueño de Stanford, William Dement, se sumó para observarlo de cerca.",
+   "emocion": "asombro",
+   "objeto": "reloj despertador",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at a group of three friends and a scientist with clipboard watching a teenager, 1960s bedroom lab",
+   "broll": "1960s sleep laboratory",
+   "segundos": 15
+  },
+  {
+   "n": 4,
+   "texto": "Pasaron los días y el cuerpo empezó a cobrar la cuenta. A Randy le fallaba la memoria, le costaba concentrarse y el humor se le ponía raro. Muchos esperaban que se quebrara por completo. Doscientas sesenta y cuatro horas, casi once días.",
+   "emocion": "tension",
+   "objeto": "reloj despertador",
+   "pose": "aburrido",
+   "prompt_visual": "cartoon character looking tired and slumped next to a huge alarm clock, dim night lighting, coffee cups piling up",
+   "broll": "alarm clock night",
+   "segundos": 10
+  },
+  {
+   "n": 5,
+   "texto": "Y entonces, el giro. Cuando por fin se durmió, no necesitó devolver cada hora perdida. Durmió unas catorce horas con cuarenta minutos, y volvió a un ritmo normal. Eso sí: Dement desaconsejó repetirlo.",
+   "emocion": "alivio",
+   "objeto": "cama",
+   "pose": "triste_acostado",
+   "prompt_visual": "cartoon character lying peacefully in bed under a blanket, morning sunlight, empty coffee cup on the nightstand",
+   "broll": "person sleeping morning",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "El sueño no es una deuda que se paga hora por hora, pero tampoco es algo para ponerse a prueba. Si duermes mal seguido, habla con un profesional. Y dime: ¿dormir es una necesidad o un hábito que se puede entrenar? Te leo. Suscríbete: mañana hay otra historia.",
+   "emocion": "calidez",
+   "objeto": "taza de café",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon barista character sitting on a stool with two cups, one labeled necesidad and one labeled habito, cozy cafe",
+   "broll": "coffee cup morning",
+   "segundos": 13
+  }
+ ],
+ "pregunta_final": "¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo.",
+ "reto_de_hoy": "¿Dormir es una necesidad o un hábito que se puede entrenar? Te leo.",
+ "ganchos_alternativos": [
+  "A los 17 años, Randy Gardner decidió no dormir. Once días después, todavía estaba cuerdo.",
+  "Todos esperaban que se volviera loco. Randy pasó 264 horas despierto y no pasó.",
+  "Un estudiante apostó contra el sueño en una feria de ciencias. Y un científico de Stanford fue a verlo."
+ ],
+ "palabras": 206,
+ "canal": "soyintegral",
+ "color": "#2E8B57",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "formato": "historia",
+ "historia_id": "salud-unestudiantepaso11diassi",
+ "visual": "broll"
+}

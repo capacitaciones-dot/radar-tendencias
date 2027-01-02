@@ -1,0 +1,118 @@
+{
+ "titulo": "Cuando dejas de huirle al dolor, vuelve tu paz",
+ "titulos_alternativos": [
+  "Cuando te escuchas, el amor deja de doler tanto",
+  "Cuando sanas por dentro, el amor se siente en calma"
+ ],
+ "descripcion": "Si sientes que perdiste la calma en el amor y no sabes por qué, este video es para ti. Germancho te cuenta cómo el amor propio, sanar heridas emocionales y volver a ti pueden devolverte la paz interior en tus vínculos. La pareja es un espejo, no una solución. Hoy te dejo un reto de menos de 5 minutos: hazlo y cuéntame en comentarios.",
+ "hashtags": [
+  "#AmorPropio",
+  "#SanacionEmocional",
+  "#PazInterior",
+  "#Equilibrate",
+  "#BienestarEmocional",
+  "#Relaciones",
+  "#CafeConProposito",
+  "#Germancho"
+ ],
+ "miniatura": {
+  "texto": "Recupera tu paz",
+  "emocion": "tristeza",
+  "objeto": "taza de café humeante",
+  "pose": "triste_acostado"
+ },
+ "escenas": [
+  {
+   "n": 1,
+   "texto": "Perdiste tu calma en el amor, y no fue porque amaras demasiado. Fue porque dejaste de cuidarte a ti.",
+   "emocion": "tristeza",
+   "objeto": "taza vacía",
+   "pose": "triste_acostado",
+   "prompt_visual": "sad cartoon character lying down beside an empty coffee cup, soft warm tones",
+   "broll": "woman sitting alone window",
+   "segundos": 8
+  },
+  {
+   "n": 2,
+   "texto": "Hola, soy Germancho. Hoy no vengo a decirte cómo conquistar a nadie. Vengo a hablarte de cómo volver a ti.",
+   "emocion": "alegria",
+   "objeto": "taza",
+   "pose": "saludando",
+   "prompt_visual": "friendly cartoon barista waving holding a coffee cup",
+   "broll": "pouring coffee cup morning",
+   "segundos": 7
+  },
+  {
+   "n": 3,
+   "texto": "Primero, ponle nombre a lo que duele. Esa tristeza que llamas cansancio o que le echas a la rutina también cuenta. No la minimices.",
+   "emocion": "tristeza",
+   "objeto": "cuaderno",
+   "pose": "senalando",
+   "prompt_visual": "cartoon character pointing at an open notebook with a small sad heart drawn on it",
+   "broll": "writing in journal",
+   "segundos": 9
+  },
+  {
+   "n": 4,
+   "texto": "Después, mira de dónde viene. Muchas veces el dolor de hoy tiene raíces viejas: una pérdida, un vínculo, una casa donde no te sentiste vista.",
+   "emocion": "sorpresa",
+   "objeto": "escalera",
+   "pose": "escalera",
+   "prompt_visual": "cartoon character climbing a tall stair that goes down into memories, simple line art",
+   "broll": "old family photos table",
+   "segundos": 9
+  },
+  {
+   "n": 5,
+   "texto": "Y cuidado: una herida sin atender se cuela en tus vínculos. Pides amor con miedo, pones límites con culpa, confías a medias.",
+   "emocion": "miedo",
+   "objeto": "taza rota",
+   "pose": "agachado",
+   "prompt_visual": "cartoon character crouching beside a cracked coffee cup, muted colors",
+   "broll": "couple distance sofa",
+   "segundos": 9
+  },
+  {
+   "n": 6,
+   "texto": "La pareja es un espejo, no una solución. No te va a devolver lo que tú dejaste de darte. Ese trabajo empieza en tu mesa, contigo.",
+   "emocion": "alegria",
+   "objeto": "espejo pequeño",
+   "pose": "brazos_abiertos",
+   "prompt_visual": "cartoon character with open arms next to a small hand mirror on a table with a coffee cup",
+   "broll": "woman looking mirror smile",
+   "segundos": 9
+  },
+  {
+   "n": 7,
+   "texto": "Sanar no es olvidar. Es respirar, escucharte y tratarte con la ternura que le darías a alguien que quieres. Y si pesa mucho, pide ayuda profesional.",
+   "emocion": "alegria",
+   "objeto": "mano sobre el pecho",
+   "pose": "butaco_tazas",
+   "prompt_visual": "cartoon character seated on a stool with cups, one hand on chest, calm expression",
+   "broll": "hand on heart breathing",
+   "segundos": 9
+  },
+  {
+   "n": 8,
+   "texto": "Reto de hoy: escribe en tu cuaderno una frase que empiece con «Hoy me merezco...» y léela en voz alta. Cuéntame cuál fue. Suscríbete: mañana hay otro reto.",
+   "emocion": "alegria",
+   "objeto": "cuaderno y lápiz",
+   "pose": "letrero",
+   "prompt_visual": "cartoon character holding a sign that says Reto de hoy next to a notebook and pencil",
+   "broll": "hand writing notebook coffee",
+   "segundos": 9
+  }
+ ],
+ "reto_de_hoy": "Escribe en tu cuaderno una frase que empiece con «Hoy me merezco...» y léela en voz alta una vez. Toma menos de 5 minutos.",
+ "ganchos_alternativos": [
+  "¿Y si no perdiste la calma por amar demasiado, sino por dejar de cuidarte a ti? Esa pregunta cambia todo lo que sigue.",
+  "Creíste que tu paz dependía de que esa persona se quedara. Pero no: la paz se fue el día que tú te fuiste de ti.",
+  "Hace años yo pedía amor con la taza vacía. Cuando por fin me serví a mí primero, me di cuenta de dónde se había ido mi calma."
+ ],
+ "palabras": 190,
+ "canal": "equilibrate",
+ "color": "#E8705F",
+ "tipo_contenido": "atraccion",
+ "nivel": "club",
+ "visual": "ilustracion"
+}
